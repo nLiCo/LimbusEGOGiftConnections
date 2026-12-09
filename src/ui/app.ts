@@ -103,8 +103,10 @@ export function mount(root: HTMLElement, opts: AppOptions): AppHandle {
       say(''); render();
     }),
     on<MouseEvent>($('tabs'), 'click', (e) => {
-      const t = (e.target as Element).closest<HTMLElement>('.tab'); if (!t) return;
-      state.cur = t.dataset.id!; sel = []; say(''); render(); save();
+      const t = (e.target as Element).closest<HTMLButtonElement>('.nav'); if (!t || t.disabled) return;
+      const i = puzzles.findIndex((rp) => rp.puzzle.id === state.cur);
+      const n = puzzles.length;
+      state.cur = puzzles[(i + Number(t.dataset.step) + n) % n]!.puzzle.id; sel = []; say(''); render(); save();
     }),
     on($('sub'), 'click', submit),
     on($('clr'), 'click', () => { sel = []; render(); }),
@@ -131,7 +133,7 @@ export function mount(root: HTMLElement, opts: AppOptions): AppHandle {
       catch { say('복사가 막혀 있다. 위 결과를 직접 선택해 복사해 줘.'); }
     }),
     on<KeyboardEvent>(document, 'keydown', (e) => {
-      if (e.key === 'Enter' && sel.length === 4 && !(e.target as Element).closest?.('.tab,.btn')) submit();
+      if (e.key === 'Enter' && sel.length === 4 && !(e.target as Element).closest?.('.nav,.btn')) submit();
     }),
     // 불러오지 못한 아이콘은 숨긴다 (error는 버블링하지 않아 캡처로 받는다)
     on<Event>(root, 'error', (e) => {

@@ -1,0 +1,177 @@
+{
+  "id": "06-kalkkeut",
+  "no": 6,
+  "title": "칼끝",
+  "groups": [
+    {
+      "level": 0,
+      "label": "이름에 '검'",
+      "note": "검은 장부와 본국검보에도 검이 있음",
+      "members": [
+        "One with the Blade",
+        "Broken Greatsword",
+        "Flagroot Cane Sword",
+        "Someone's Azure Blade"
+      ],
+      "predicate": {
+        "strict": {
+          "nameHas": "검"
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "육참골단 테마팩 고유 기프트",
+      "note": "절경은 낡은 칼자루(BokGak)와 조각난 칼날로 만드는 융합 결과라 테마팩 고유가 아님",
+      "members": [
+        "Ragged Bamboo Hat (MD)",
+        "Rusted Hilt (MD)",
+        "Fractured Blade",
+        "Black Ledger"
+      ],
+      "predicate": {
+        "strict": {
+          "themePack": "육참골단"
+        },
+        "loose": {
+          "members": [
+            "Ragged Bamboo Hat (MD)",
+            "Rusted Hilt (MD)",
+            "Fractured Blade",
+            "Black Ledger",
+            "Resplendence"
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "융합으로만 나옴",
+      "note": "탁마·절경은 육참골단 BokGak의 낡은 칼자루로 만든다. 본국검보에도 검",
+      "members": [
+        "Cultivation",
+        "Cultivation: Cut, File, Carve, Polish",
+        "Resplendence",
+        "The Book of the Homeland Swordplay [本國劍譜]"
+      ],
+      "predicate": {
+        "strict": {
+          "fusionOnly": true
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "E.G.O 자원을 얻는 기프트",
+      "note": "검은 장부도 E.G.O 자원을 얻지만 육참골단 고유",
+      "members": [
+        "Child within a Flask",
+        "Perversion",
+        "Value Disposal",
+        "Devouring Cube (MD)"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Child within a Flask",
+            "Perversion",
+            "Value Disposal",
+            "Devouring Cube (MD)"
+          ]
+        },
+        "loose": {
+          "members": [
+            "Child within a Flask",
+            "Perversion",
+            "Value Disposal",
+            "Devouring Cube (MD)",
+            "Black Ledger"
+          ]
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "snapshot": {
+    "One with the Blade": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "신검합일"
+    },
+    "Broken Greatsword": {
+      "tier": "IV",
+      "keyword": "slash",
+      "nameKo": "깨어진 대검"
+    },
+    "Flagroot Cane Sword": {
+      "tier": "II",
+      "keyword": "slash",
+      "nameKo": "창포검"
+    },
+    "Someone's Azure Blade": {
+      "tier": "II",
+      "keyword": "poise",
+      "nameKo": "누군가의 푸른 검"
+    },
+    "Ragged Bamboo Hat (MD)": {
+      "tier": "IV",
+      "keyword": "poise",
+      "nameKo": "해진 삿갓"
+    },
+    "Rusted Hilt (MD)": {
+      "tier": "III",
+      "keyword": "slash",
+      "nameKo": "녹슨 칼자루"
+    },
+    "Fractured Blade": {
+      "tier": "III",
+      "keyword": "bleed",
+      "nameKo": "조각난 칼날"
+    },
+    "Black Ledger": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "검은 장부"
+    },
+    "Cultivation": {
+      "tier": "IV",
+      "keyword": "slash",
+      "nameKo": "탁마"
+    },
+    "Cultivation: Cut, File, Carve, Polish": {
+      "tier": "IV",
+      "keyword": "rupture",
+      "nameKo": "절차탁마(切磋琢磨)"
+    },
+    "Resplendence": {
+      "tier": "IV",
+      "keyword": "bleed",
+      "nameKo": "절경"
+    },
+    "The Book of the Homeland Swordplay [本國劍譜]": {
+      "tier": "IV",
+      "keyword": "slash",
+      "nameKo": "본국검보[本國劍譜]"
+    },
+    "Child within a Flask": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "플라스크 속의 아이"
+    },
+    "Perversion": {
+      "tier": "I",
+      "keyword": "none",
+      "nameKo": "도착증"
+    },
+    "Value Disposal": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "가치처분"
+    },
+    "Devouring Cube (MD)": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "먹어치우는 큐브"
+    }
+  }
+}

@@ -281,18 +281,76 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
   - 세트 3 헬스치킨 묶음 (T7 합친 뒤): `puzzles/03-pi.json` `groups[2].predicate.strict`를 `members`에서 `{ "themePack": "헬스치킨" }`으로 바꾸고 `--stamp`로 다시 찍었다. `members`와 스냅샷은 그대로라 퍼즐 해시와 진행 저장도 그대로다. 판에 있는 16장 중 이 조건에 맞는 것은 이 네 장뿐이다(날카로운 실과 바늘은 판에 없음).
   - 확인: `npm run typecheck`, `npm test`, `npm run build`, `npm run puzzles:check`(3세트 통과) 통과. `fetch-sources.ts`는 2026-12-09에 실제로 돌려 위 스냅샷을 받았다. `data:fetch` 전체는 다시 돌리지 않았다(위키·추출본 스냅샷이 다시 쓰이므로).
 
-### T8. 새 세트 3개 — 대기 (선행: T7, T12)
+### T8. 새 세트 3개 — 완료 (선행: T7, T12)
 
 - 범위: `puzzles/` 새 파일 3개, `docs/PUZZLES.md` 갱신
 - 지식형 묶음(출처·효과) 위주. 후보는 `docs/PUZZLES.md` 아래쪽
 - 효과·출처 라벨은 근거(설명문 문장, 위키 문서)를 PR에 적는다.
 - 완료: `puzzles:check` 통과, 사람이 직접 한 판씩 풀어 보고 승인
+- 결과 (2026-12-09~10, 사람이 개발 서버에서 세 세트를 풀어 보고 2026-12-10 승인):
+  - 만든 것: `puzzles/04-buljosim.json`(불조심), `05-halin.json`(할인 행사), `06-kalkkeut.json`(칼끝). `no` 4·5·6, 세 파일 모두 `verifiedAt` 2026-12-09로 찍었다. 표와 함정은 `docs/PUZZLES.md` "검증된 세트" 4~6.
+  - `docs/PUZZLES.md`: 융합 레시피 3개(캐스크 스피리츠·기쁜 봉제인형·과충전된 배터리)를 `fusionOf` 값으로 고치고, 쓴 후보에 [사용]을 붙였다. 테마팩 후보 4계열 절은 위 T12 소속표를 따르도록 했다.
+  - 묶음 종류: 출처 6개(테마팩 3, 융합 3), 효과 3개, 키워드 + 이름 함정 2개(세트 4 화상, '불'이지만 화상 아님), 이름 패턴 1개(세트 6 '검', level 0). 효과 라벨은 판 위 16장의 `descKo`를 모두 훑어, 라벨 문구에 맞는 카드가 묶음 밖에 있으면 다른 묶음이 반드시 가져가게 하고 `loose`에 적었다 (D-027).
+  - 쓰다가 바꾼 것
+    - 세트 4: 밝게 빛나는 등불(키워드 무)은 설명에 "[Combustion] 얻음"이 있어 '화상은 아님' 라벨이 다툼거리가 된다. 선불 시간 영수증으로 바꿨다.
+    - 세트 5: 자율 작동식 관절은 이름('관절')이 판의 의체관절 서보모터와 겹쳐, 힌트 두 장에 둘 수 있는 이름 깨끗한 융합 카드가 모자랐다. C형 정리 요원 장비 세트로 바꿨다.
+    - 세트 6: 장관(`Sublimity (MD)`)은 PUZZLE_DESIGN.md "데이터 함정"에 적힌 기프트라 같은 계열 융합인 절경으로 바꿨다.
+    - 테마팩 묶음이 있는 세트에는 그 테마팩의 BokGak판에만 있는 기프트(엇낀 시간 등)를 두지 않았다 (D-028).
+  - 라벨 근거
+    - 세트 4 '화상 기프트', '이름엔 '불', 화상은 아님': 검증기가 `keyword: burn` / `nameHas: 불` + `notKeyword: burn`으로 판정한다. 화상 7장 중 잔불·재점화 플러그는 LCB 묶음, 훔쳐온 불꽃은 융합 묶음이 가져간다. '불' 이름 6장 중 잔불·훔쳐온 불꽃은 화상이다. '불' 넷의 `descKo`에는 [Combustion]이 없다.
+    - 세트 4 'LCB 정기검진 테마팩 고유 기프트': `themePacks`에 `LCB 정기검진`이 있다(통상 작전용 장비 9778·작전 승인 카드 9779·잔불 9776·재점화 플러그 9774). 판의 다른 12장에는 없다. 위키 https://limbuscompany.wiki.gg/wiki/LCB_Regular_Check-up_Theme_Pack 의 "Unique E.G.O Gifts" 절에 Regular Operational Gear, Operation Authorization Card, Embers, Re-ignition Plug가 있다(2026-12-09 확인). 고위험 작전용 장비는 그 절에 없다.
+    - 세트 5 '워프특급 살인사건 테마팩 고유 기프트': `themePacks`에 `워프특급 살인사건`(의체관절 서보모터 9738·심장 리액트 모듈 9737·휴대용 역장 배터리 9735·일반석 할인 바우처 9732). 위키 https://limbuscompany.wiki.gg/wiki/Murder_on_the_WARP_Express_Theme_Pack "Unique E.G.O Gifts" 절에 Prosthetic Joint Servos, Cardiovascular Reactive Module, Portable Barrier Battery, Economy Class Discount Voucher가 있다(2026-12-09).
+    - 세트 6 '육참골단 테마팩 고유 기프트': `themePacks`에 `육참골단`(해진 삿갓 9719·녹슨 칼자루 9713·조각난 칼날 9714·검은 장부 9712). 위키 https://limbuscompany.wiki.gg/wiki/Yield_My_Flesh_to_Claim_Their_Bones_Theme_Pack "Unique E.G.O Gifts" 절에 Ragged Bamboo Hat, Rusted Hilt, Fractured Blade, Black Ledger가 있다(2026-12-09).
+    - '융합으로만 나옴' (세트 4·5·6): 12개 모두 `fusionOf`가 있고 `themePacks`가 없다. `data/raw/wiki-egogiftlist-2026-12-09.lua`에 결과마다 항목이 하나뿐이고 경로는 `'''Fuse E.G.O Gifts:'''` 하나다. 위키 문서는 https://limbuscompany.wiki.gg/wiki/Module:EgoGiftList/data (스냅샷 원본)와 https://limbuscompany.wiki.gg/wiki/List_of_E.G.O_Gifts/Fusion (융합 표, 12개 이름이 모두 원문에 있음, 2026-12-09)이다. 기프트별 문서는 위키에 없다. `/wiki/<영어 이름>`은 12개 모두 404였고, 위키 검색(`api.php` `list=search`)에서도 그런 문서가 나오지 않았다 (D-026).
+      - 세트 4: 그림자 괴물 = Snuffed Lantern, Snuffed Candlestick (335행), 진원점 = Gemstone Oscillator, Wobbling Keg (169행), 고위험 작전용 장비 = Regular Operational Gear, Operation Authorization Card (354행), 훔쳐온 불꽃 = Burning Intellect, Decamillennial Hearthflame, Charred Disk (161행)
+      - 세트 5: 하츠 파워드 쥬얼 = Cardiovascular Reactive Module, Crystallized Blood (317행), C형 정리 요원 장비 세트 = W Corp. Standard Issue Cap, E-Type Dimensional Dagger, Portable Barrier Battery (396행), 과충전된 배터리 = Biogenerative Battery, Crystallized Blood (315행), 영구동력 서보모터 = Cardiovascular Reactive Module, Prosthetic Joint Servos (316행)
+      - 세트 6: 탁마 = Worn Hilt, Broken Blade (358행), 절차탁마 = Virtue - Zhi (智), Virtue - Yong (勇), Virtue - Ren (仁) (391행), 절경 = Worn Hilt, Fractured Blade (357행), 본국검보 = Overused Whetstone, Red Tassel, Unadorned Sword-guard (433행)
+    - 세트 5 '상점 비용 30% 감소' (`descKo`): 리뉴얼 굿즈 "상점에서 E.G.O 기프트 강화 비용 30% 감소", 프레스티지 카드 "상점에서 E.G.O 기프트 구매 비용 30% 감소", 체험형 플랜 가이드 "상점에서 스킬 교체 비용 30% 감소 (스킬 관측 비용 제외)", 사전 예약 할인권 "상점에서 일반 새로 고침 비용 30% 감소". 판의 다른 12장 설명에는 '상점'·'비용'이 없다. 일반석 할인 바우처는 "턴 종료 시, 속도가 5 이하인 가장 느린 인격이 다음 턴에 [Agility] 1 얻음."
+    - 세트 5 '코스트가 늘어나는 기프트' (`descKo`): 생존의 이정표 "층 보스 클리어 시, (80 + 해당 전투에 참여한 인격 수 x 5)만큼 코스트 추가로 획득", 황금색 항아리 "전투 승리 시 획득하는 코스트 20% 증가", 게걸스러운 망치 "전투 승리 시, (사망한 적의 수 x 3)만큼 코스트 획득.", 봉이 인형 "층 클리어 시 보유한 코스트가 1.5배씩 늘어남". 판의 다른 12장 설명에는 '코스트'가 없다. 봉이 인형 문장 때문에 '얻는' 대신 '늘어나는'으로 썼다.
+    - 세트 6 'E.G.O 자원을 얻는 기프트' (`descKo`): 플라스크 속의 아이 "전투 승리시 가장 적게 보유한 E.G.O 자원 2종을 2개씩 얻음", 도착증 "해당 스킬 속성의 E.G.O 자원을 다음 턴 시작 시 얻음", 가치처분 "전투 중 아군 사망 시, 모든 E.G.O 자원을 2개씩 얻음", 먹어치우는 큐브 "아군 사망 시 해당 아군의 1,2 스킬 속성의 E.G.O 자원 1개씩 얻음". 판에서 그 밖에 'E.G.O 자원'이 나오는 카드는 검은 장부("무작위 E.G.O 자원을 획득")뿐이다. 육참골단 묶음이 반드시 가져가고, `loose`에 함정으로 적었다.
+    - 세트 6 '이름에 '검'': `nameHas: 검`. 판에 6장(신검합일·깨어진 대검·창포검·누군가의 푸른 검·검은 장부·본국검보)이고 뒤의 둘은 육참골단·융합 묶음이 가져간다.
+  - `puzzles:check` (검사 → `--stamp` → 다시 검사):
+
+    ```
+    01-gamjeon.json: 통과
+    02-manggajin.json: 통과
+    03-pi.json: 통과
+      경고: 죄악 속성 sloth 기프트가 정확히 4개다: Jolly Plushie(기쁜 봉제인형), Arrested Hymn(억류된 찬송), Bloody Mist(피안개), Blood, Sweat, and Tears(고혈)
+      경고: 죄악 속성 lust 기프트가 정확히 4개다: Tango Marinade (MD)(탱고 닭양념장), Contaminated Needle & Thread (MD)(오염된 실과 바늘), Bloody Gadget(블러디 가젯), Blood-red Mane (MD)(핏빛 갈기)
+    04-buljosim.json: 통과
+    05-halin.json: 통과
+      경고: 죄악 속성 pride 기프트가 정확히 4개다: Trial Plan Guide(체험형 플랜 가이드), Hearts-powered Jewel(하츠 파워드 쥬얼), Overcharged Battery(과충전된 배터리), Portable Barrier Battery(휴대용 역장 배터리)
+      경고: 죄악 속성 gluttony 기프트가 정확히 4개다: Pre-order Discount(사전 예약 할인권), Cardiovascular Reactive Module(심장 리액트 모듈), Economy Class Discount Voucher(일반석 할인 바우처), Milepost of Survival(생존의 이정표)
+    06-kalkkeut.json: 통과
+    퍼즐 6개 검사: 통과 6, 실패 0
+    ```
+
+    새 경고는 세트 5의 오만 4개와 탐식 4개다. 둘 다 네 장이 세 묶음에 흩어져 있고, 죄악 속성은 묶음 기준이 아니라서 그대로 둔다 (D-005).
+  - 확인 (리뷰 반영 뒤 마지막, 2026-12-10): `npm run puzzles:check` 6세트 통과, `npm run typecheck`, `npm test`(16파일 376개, D-022 힌트 두 장 검사 포함), `npm run build`(JS 51.60 kB, gzip 13.88 kB) 통과. 화살표 UI는 Orca 내장 브라우저 360px에서 여섯 세트를 넘겨 보며 가로 넘침이 없음(`scrollWidth` = `clientWidth` = 360)을, 1024px에서 정상 배치를 확인했다.
+  - 화면 확인 (Orca 내장 브라우저, 개발 서버): 세트 4·5·6 모두 카드 16장과 아이콘 16개가 뜨고 콘솔 오류는 없다.
+  - 코드 리뷰 반영 (2026-12-09, 사람 지시)
+    - 360px 넘침: 탭이 6개가 되자 360px 폭에서 가로로 넘쳤다(문서 `scrollWidth` 464 > `clientWidth` 360). 사람 지시로 세트 탭 목록을 "‹ 지금 세트 제목 ›" 한 줄로 바꿨다 (D-029). 고친 파일은 `src/ui/views.ts`(`tabsHTML`), `src/ui/app.ts`(화살표 클릭, Enter 제외 대상), `src/styles.css`, `src/ui/app.test.ts`(탭 목록 대신 제목·화살표로 검사, 양 끝 순환·세트 하나일 때 화살표 끔 테스트 추가)다. T6 범위 파일이지만 사람이 이 브랜치에서 하라고 했다.
+    - 세트 5: III티어가 상점 묶음 넷뿐이라 티어만으로 그 묶음이 갈렸다. 워프 묶음의 생체 발전형 배터리(II)를 휴대용 역장 배터리(III, 같은 테마팩)로 바꿨다. 힌트 두 장은 그대로이고, 과충전된 배터리와의 '배터리' 이름 짝도 남는다. 다시 찍었다. 휴대용 역장 배터리는 C형 정리 요원 장비 세트의 재료이기도 하다.
+    - 해설 수정: 세트 4 화상 묶음에 재점화 플러그 추가, 세트 6 절경 재료를 '낡은 칼자루(BokGak)와 조각난 칼날'로, PUZZLES.md 탐식 경고 '세 묶음'.
+    - D-026을 확정으로 바꿨다.
+    - 리뷰 2번 (사람이 A안 선택, 2026-12-10): 세트 5 융합 묶음의 처음 두 장(하츠 파워드 쥬얼·C형 정리 요원 장비 세트)은 판 위 워프 기프트를 재료로 만든 융합이라, 워프 묶음(당시 더 높은 `level`)을 가리켰다. `loose`에 없어 D-022 검사가 못 잡았다. 워프 묶음을 `level` 1·`groups[1]`, 융합 묶음을 `level` 2·`groups[2]`로 맞바꿔, 융합 힌트가 나올 때는 워프 묶음이 이미 풀려 있게 했다. 카드는 그대로다. 융합 해설을 `loose`와 맞게 고치고, 2026-12-10에 다시 찍었다. 세트 6 탁마는 육참골단 묶음이 더 낮은 `level`이라 그대로 둔다. 기준은 `docs/PUZZLE_DESIGN.md` 함정 절에 적었다.
+    - 같은 기준으로 세트 4·6의 다른 힌트 두 장도 봤다. 더 높은 `level`의 안 푼 묶음처럼 보이는 카드는 없다. 세트 4 LCB 묶음의 통상 작전용 장비·작전 승인 카드는 융합 묶음 고위험 작전용 장비의 재료지만, 융합 결과처럼 보이지는 않는다.
+  - 사람이 볼 것: 세 세트 모두 테마팩 묶음과 융합 묶음이 하나씩 들어가 형식이 비슷하다. 플레이 뒤 한 세트를 다른 종류로 바꾸라고 하면 바꾼다. 난이도(`level`)는 작성자 추정이다.
 
 ## 4단계 (사람이 고른 뒤 시작)
 
 - T9. 배포 — `docs/DECISIONS.md` O-1 결정 후
 - T10. 힌트 (같은 묶음 카드 두 장 공개, D-014) — 완료 (아래 절)
 - T11. 데일리 모드 — 날짜로 세트 고정, 세트가 충분히 쌓인 뒤
+- T13. 판 만드는 방법론 정리 — 배포(T9) 뒤, 세트를 늘리는 작업의 하나로 한다 (2026-12-10 사람 지시)
+  - T8에서 손으로 한 과정을 문서와 도구로 남긴다. 다룰 것:
+    - 묶음 후보 고르기(출처·효과 우선)
+    - 판 전체의 티어·키워드·죄악 개수 맞추기. 예: 세트 5는 III티어가 한 묶음에만 몰려 티어로 그 묶음이 갈렸다.
+    - 효과 라벨을 판 위 16장 설명과 대조하기 (D-027)
+    - 힌트 두 장과 `level` 순서 (`docs/PUZZLE_DESIGN.md` 함정 절)
+    - BokGak 전용 기프트 피하기 (D-028)
+    - 근거 모으기(설명문 인용, 테마팩·융합 위키 문서, D-026)
+  - T8에서 쓴 일회용 스크립트(이름→wikiKey 변환, 판 위 설명문 훑기, 개수 세기)를 `scripts/`의 작성 도우미로 만들지 이때 정한다.
 
 ### T10. 힌트 — 완료 (2026-12-09)
 
@@ -305,3 +363,4 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
   - 테스트: `progress.test.ts`(최저 level 선택, 맞힘·실수 불변, 두 번째 막힘, 풀린 묶음 건너뛰기, 같은 level 배열 순서, 끝난 세트 무시, 남은 묶음 하나면 무시, 공유 💡), `storage.test.ts`(복원, 필드 없는 옛 저장본 유지, 잘못된 값 초기화), `app.test.ts`(두 장 표시, 두 번째 막힘, 섞기·선택 뒤 유지, 새로고침 복원, 다음 level, 맞힌 뒤 표시 사라짐, 세트별 따로, 끝난 세트·남은 묶음 하나일 때 비활성, 클리어·💡, 이 세트 다시, 옛 저장본).
   - 확인: `npm run typecheck`, `npm test`(16파일 396개), `npm run build`(JS 30.30 kB, gzip 9.50 kB), `npm run puzzles:check`(3세트 통과) 통과. 개발 서버를 Orca 내장 브라우저 360·400·760px에서 띄워 힌트 전후 모두 문서 `scrollWidth` = `clientWidth`, 요소 오른쪽 끝 최대값 = `clientWidth`(345·385·745), 네 버튼이 한 줄(360px에서 제출 오른쪽 끝 312px)인 것을 확인했다. 힌트를 쓰고 진 끝 화면도 같은 세 폭에서 넘침이 없었다.
   - 코드 리뷰(2026-12-10) 반영: 남은 묶음이 하나면 힌트 버튼을 끈다, 끝 화면용 변수 이름을 `usedHint`로 바꿨다, 범위에 `docs/PRD.md`를 적었다. 힌트 카드를 선택하면 붉은 선택 테두리가 흰 점선에 덮이는 것은 사람이 화면에서 보고 정하기로 해 두었다. 실수로 누르는 것을 막는 확인 단계는 두지 않았다.
+  - main(T8, f5f325e) 합침 (2026-12-10): `src/styles.css` 600px 이하 줄은 T8의 `.tabs{width:100%}`와 T10의 `.bar .btn{padding:8px 14px}`를 둘 다 살렸다. DECISIONS는 D-026~D-029 다음에 D-030, TASKS는 4단계 목록에 T13 다음 T10 절. `app.test.ts`의 세트 이동은 T8 도우미 `step(1)`로 바꿨다. 합친 뒤 `npm run typecheck`, `npm test`(16파일 401개), `npm run build`(JS 52.58 kB, gzip 14.24 kB), `npm run puzzles:check`(6세트 통과) 통과. 360·400·760px에서 처음·힌트 뒤·힌트 쓰고 진 끝 화면·6번 세트 모두 `scrollWidth` = `clientWidth`, 요소 오른쪽 끝 최대값 = `clientWidth`, 아래 네 버튼 한 줄.
