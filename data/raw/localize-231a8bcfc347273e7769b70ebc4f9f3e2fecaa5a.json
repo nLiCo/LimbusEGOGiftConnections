@@ -1,0 +1,3579 @@
+{
+  "gifts": [
+    {
+      "id": 1001,
+      "nameKo": "신도의 가면",
+      "nameEn": "Mask of a Devotee",
+      "descKo": "모든 아군의 방어 레벨 +5"
+    },
+    {
+      "id": 1002,
+      "nameKo": "허름한 붕대",
+      "nameEn": "Shoddy Dressing",
+      "descKo": "모든 아군 최대 체력 +10%"
+    },
+    {
+      "id": 1003,
+      "nameKo": "짓물린 파편",
+      "nameEn": "Festered Fragment",
+      "descKo": "턴 시작 시 체력이 50% 미만인 아군의 체력 5 회복"
+    },
+    {
+      "id": 1004,
+      "nameKo": "피 묻은 신도의 가면",
+      "nameEn": "Bloodied Mask of a Devotee",
+      "descKo": "모든 아군의 공격 레벨 +5, 방어 레벨 +5"
+    },
+    {
+      "id": 1005,
+      "nameKo": "흑단 브로치",
+      "nameEn": "Ebony Brooch",
+      "descKo": "매 전투에서 3턴동안 모든 적에게 속박 2 부여"
+    },
+    {
+      "id": 1006,
+      "nameKo": "종말의 부조",
+      "nameEn": "Etched Doomsday",
+      "descKo": "매 전투의 첫 턴마다 모든 적에게 화상 1(5회 발동) 부여"
+    },
+    {
+      "id": 1011,
+      "nameKo": "장난감 주먹",
+      "nameEn": "Toy Fist",
+      "descKo": "모든 아군의 가하는 피해량 +10%"
+    },
+    {
+      "id": 1012,
+      "nameKo": "장난감 발",
+      "nameEn": "Toy Foot",
+      "descKo": "모든 아군의 속도 +1"
+    },
+    {
+      "id": 1013,
+      "nameKo": "장난감 나사",
+      "nameEn": "Toy Screw",
+      "descKo": "모든 아군의 최대 체력 +10%"
+    },
+    {
+      "id": 1014,
+      "nameKo": "무지개 태엽",
+      "nameEn": "Rainbow Mainspring",
+      "descKo": "매 턴 시작 시 현재 체력이 가장 낮은 아군 1명이 보호 2를 얻음"
+    },
+    {
+      "id": 1015,
+      "nameKo": "녹슨 태엽",
+      "nameEn": "Rusty Mainspring",
+      "descKo": "매 턴 시작 시 현재 체력이 가장 낮은 아군 1명이 보호 1을 얻음"
+    },
+    {
+      "id": 1016,
+      "nameKo": "긴급 시술 장치",
+      "nameEn": "Emergency Surgical Kit",
+      "descKo": "전투에서 체력이 0이 되는 피해를 입을 때, 체력이 1 미만으로 감소하지 않음\n다음 턴에 체력을 최대로 회복하고, 시술 3을 얻음\n전투 종료 시 체력이 남아있어도 사망함.(던전 내 1회 발동 후 소멸)"
+    },
+    {
+      "id": 1018,
+      "nameKo": "꿈틀거리는 리본",
+      "nameEn": "Writhing Ribbon",
+      "descKo": "색욕 속성 스킬로 합 승리 시 다음 턴에 속박, 취약 1 부여"
+    },
+    {
+      "id": 1021,
+      "nameKo": "어느 표지",
+      "nameEn": "A Sign",
+      "descKo": "크로머에 맞서고자 하는 싱클레어의 마음. 획이 3번 그어지면..."
+    },
+    {
+      "id": 1022,
+      "nameKo": "어느 표지",
+      "nameEn": "A Sign",
+      "descKo": "크로머에 맞서고자 하는 싱클레어의 마음. 획이 3번 그어지면..."
+    },
+    {
+      "id": 1023,
+      "nameKo": "어느 표지",
+      "nameEn": "A Sign",
+      "descKo": "크로머에 맞서고자 하는 싱클레어의 마음. 획이 3번 그어지면..."
+    },
+    {
+      "id": 1024,
+      "nameKo": "어느 표지",
+      "nameEn": "A Sign",
+      "descKo": "크로머에 맞서고자 하는 싱클레어의 마음. 획이 3번 그어지면..."
+    },
+    {
+      "id": 1032,
+      "nameKo": "횃불 더미",
+      "nameEn": "Torch Stack",
+      "descKo": "다음 3번의 전투 동안 신속 3을 얻은 상태로 전투 시작.\n전투 3회 종료 후 소멸"
+    },
+    {
+      "id": 1033,
+      "nameKo": "옛 창고의 열쇠",
+      "nameEn": "Old Warehouse’s Key",
+      "descKo": "특정 선택지에서 사용 가능. 사용 시 소멸."
+    },
+    {
+      "id": 1034,
+      "nameKo": "핏빛 갈기",
+      "nameEn": "Blood-red Mane",
+      "descKo": "색욕 속성 스킬을 가진 수감자에게만 적용\n이번 턴에 공격으로 피해를 받지 않았으면, 다음 턴에 신속 2, 수비 위력 증가 2를 얻음\n이번 턴에 공격으로 피해를 받았으면, 다음 턴에 속박 2, 공격 위력 증가 2를 얻음"
+    },
+    {
+      "id": 1037,
+      "nameKo": "N사의 인장",
+      "nameEn": "N Corp. Seal",
+      "descKo": "특정 선택지에서 사용 가능. 사용 시 소멸"
+    },
+    {
+      "id": 1038,
+      "nameKo": "순수함의 증표",
+      "nameEn": "Token of Innocence",
+      "descKo": "해당 의식을 진행한 인격의 분노 속성 스킬 위력 +2"
+    },
+    {
+      "id": 1039,
+      "nameKo": "눈물의 증표",
+      "nameEn": "Token of Tears",
+      "descKo": "해당 의식을 진행한 인격의 우울 속성 스킬 위력 +2"
+    },
+    {
+      "id": 1040,
+      "nameKo": "빛나는 두개골",
+      "nameEn": "Sparkling Skull",
+      "descKo": "이전 턴에 피해를 10 이상 받았으면, 턴 시작 시 체력 5-15 회복"
+    },
+    {
+      "id": 1041,
+      "nameKo": "피 흘리는 손",
+      "nameEn": "Hemorrhagic Hand",
+      "descKo": "턴 시작 시 체력이 25% 미만이 공격 위력 증가 2 얻음"
+    },
+    {
+      "id": 1042,
+      "nameKo": "조롱하는 혓바닥",
+      "nameEn": "Sniggering Tongue",
+      "descKo": "합 승리 시 가하는 피해량 +10%"
+    },
+    {
+      "id": 1043,
+      "nameKo": "속죄의 증표",
+      "nameEn": "Token of Atonement",
+      "descKo": "해당 의식을 진행한 인격의 색욕 속성 스킬 위력 +2"
+    },
+    {
+      "id": 1044,
+      "nameKo": "의식의 자격",
+      "nameEn": "Ritualist’s Right",
+      "descKo": "모든 아군이 색욕 속성으로 받는 피해량 20% 감소"
+    },
+    {
+      "id": 1046,
+      "nameKo": "초록빛 허물",
+      "nameEn": "Green Skin",
+      "descKo": "피격 시 아군 1명의 체력이 1 미만이 될 때, 해당 캐릭터가 체력을 최대 체력의 50%만큼 회복함\n(던전 내 1회 발동 후 소멸)"
+    },
+    {
+      "id": 1048,
+      "nameKo": "투구",
+      "nameEn": "Topfhelm",
+      "descKo": "수비 스킬의 위력 +1"
+    },
+    {
+      "id": 1049,
+      "nameKo": "망치",
+      "nameEn": "Hammer",
+      "descKo": "스킬로 진동 부여 시 50% 확률로 1 추가 부여"
+    },
+    {
+      "id": 1050,
+      "nameKo": "못",
+      "nameEn": "Nagel",
+      "descKo": "스킬로 출혈 부여 시 50% 확률로 1 추가 부여"
+    },
+    {
+      "id": 1051,
+      "nameKo": "못과 망치의 책",
+      "nameEn": "Nagel und Hammer Scriptures",
+      "descKo": "오만 속성 스킬 사용 시 정신력 -5, 오만 속성 스킬의 가하는 피해량 +5%"
+    },
+    {
+      "id": 1052,
+      "nameKo": "뜨거운 육즙 다리살",
+      "nameEn": "Hot ‘n Juicy Drumstick",
+      "descKo": "스킬로 적에게 [Combustion] 부여 시 [Combustion] 횟수 5 증가."
+    },
+    {
+      "id": 1053,
+      "nameKo": "목이 뻑뻑 가슴살",
+      "nameEn": "Dry-to-the-Bone Breast",
+      "descKo": "스킬로 적에게 [Burst] 부여 시 [Burst] 횟수 5 증가."
+    },
+    {
+      "id": 1054,
+      "nameKo": "탱고 닭양념장",
+      "nameEn": "Tango Marinade",
+      "descKo": "대상보다 속도가 높다면, 합 위력 (속도/2)만큼 증가 (최대 3)."
+    },
+    {
+      "id": 1055,
+      "nameKo": "오염된 실과 바늘",
+      "nameEn": "Contaminated Needle & Thread",
+      "descKo": "매 턴마다 처음으로 적에게 피해를 입힌 스킬에 적용.\n\n(피해량/3)만큼 [Laceration] 위력을 부여."
+    },
+    {
+      "id": 1056,
+      "nameKo": "날카로운 실과 바늘",
+      "nameEn": "Sharp Needle & Thread",
+      "descKo": "매 턴마다 처음으로 적에게 피해를 입힌 스킬의 (피해량/2)만큼 추가 고정 피해를 입힘."
+    },
+    {
+      "id": 2001,
+      "nameKo": "작은 앰플",
+      "nameEn": "Small Ampule",
+      "descKo": "턴 시작 시 체력이 40% 미만인 아군이 있으면 체력을 최대 체력의 100%만큼 회복 (한 층 당 1회 발동)"
+    },
+    {
+      "id": 2002,
+      "nameKo": "허물어진 알 조각",
+      "nameEn": "Piece of Crumbled Egg",
+      "descKo": "매 전투의 1턴 시작 시 현재 보유한 E.G.O 자원 중 무작위 속성 1개의 개수 + 2"
+    },
+    {
+      "id": 2003,
+      "nameKo": "싸늘한 환상 ",
+      "nameEn": "Cold Illusion",
+      "descKo": "탐식 속성 스킬의 피해량 + 10%"
+    },
+    {
+      "id": 2004,
+      "nameKo": "날카로운 환상",
+      "nameEn": "Sharp Illusion",
+      "descKo": "오만 속성 스킬의 피해량 + 10%"
+    },
+    {
+      "id": 2005,
+      "nameKo": "향긋한 환상",
+      "nameEn": "Fragrant Illusion",
+      "descKo": "나태 속성 스킬의 피해량 + 10%"
+    },
+    {
+      "id": 2006,
+      "nameKo": "별의 흔적",
+      "nameEn": "Trace of Stars",
+      "descKo": "정신력이 0 미만일 때 우울, 나태 속성 스킬의 최종 위력 +1"
+    },
+    {
+      "id": 2007,
+      "nameKo": "알싸한 꽃봉오리",
+      "nameEn": "Pungent Bud",
+      "descKo": "스킬로 침잠 부여 시 50% 확률로 침잠 위력 1 추가 부여"
+    },
+    {
+      "id": 2008,
+      "nameKo": "뜨거운 눈물",
+      "nameEn": "Hot Tears",
+      "descKo": "분노 속성으로 받는 피해 -10%\n피격 시 다음 턴에 공격 위력 증가 1을 얻음 (수감자 당 턴 당 1회 발동)"
+    },
+    {
+      "id": 2009,
+      "nameKo": "식은 눈물",
+      "nameEn": "Cooled Tear",
+      "descKo": "피격 시 다음 턴에 보호 1을 얻음 (수감자 당 턴 당 1회 발동)"
+    },
+    {
+      "id": 2010,
+      "nameKo": "파편의 기억",
+      "nameEn": "Memories of Fragments",
+      "descKo": "오만, 질투 속성 스킬로 합 진행 시 합 위력 +1"
+    },
+    {
+      "id": 2011,
+      "nameKo": "찢겨진 봄의 조각",
+      "nameEn": "Piece of a Torn Spring",
+      "descKo": "오만 속성으로 받는 피해 -10% \n\n<i>\"나는 파릇하게 흩날리고 싶었으며, 서걱거리는 마음에 씨앗이 박히는 듯한 일렁임을 느끼곤 했지.\"</i>"
+    },
+    {
+      "id": 2012,
+      "nameKo": "찢겨진 여름의 조각",
+      "nameEn": "Piece of a Torn Summer",
+      "descKo": "탐식 속성으로 받는 피해 -10%\n\n<i>\"날씨의 변덕스러움을 헤아리려 하는 것은 의미가 없다고 생각하였기에. 잔잔해질 날을 기다리며, 고개를 내어다 볼 뿐이었지.\"</i>"
+    },
+    {
+      "id": 2013,
+      "nameKo": "찢겨진 가을의 조각",
+      "nameEn": "Piece of a Torn Autumn",
+      "descKo": "우울 속성으로 받는 피해 -10%\n\n<i>\"비스듬히 바라보다 스며들면 그만일 것이라는게, 안일함이었다는 생각을… 이제야 하게 되오.\"</i>"
+    },
+    {
+      "id": 2014,
+      "nameKo": "찢겨진 겨울의 조각",
+      "nameEn": "Piece of a Torn Winter",
+      "descKo": "나태 속성으로 받는 피해 -10% \n\n<i>\"구인회의 폭발은 모든 것을 산산이 조각내었고, 나의 모든 것 역시 멈추게 만들었소.\"</i>"
+    },
+    {
+      "id": 2015,
+      "nameKo": "부서진 인연의 조각",
+      "nameEn": "Piece of a Broken Bond",
+      "descKo": "이상의 모든 스킬의 최종 위력 +2.\n아군 사망한 경우, 턴 종료 시 남은 아군이 다음 턴에 신속, 공격 위력 증가 1을 얻음(턴 당 1회)\n\n<i>\"행적을 돌이켜 보니… 우리 모두가 많은 걸 잃고 있었소.\"</i>"
+    },
+    {
+      "id": 2016,
+      "nameKo": "돌이키는 기억의 조각",
+      "nameEn": "Piece of Reversing Memories",
+      "descKo": "이상의 레벨이 35레벨로 상승.\n이상의 인격 동기화 단계, E.G.O 환상해석 단계가 3단계로 상승\n\n<i>\"우리는 야심가도, 탐욕가도 아니며 그저 기술을 사랑했던 아해에 불과했지.\"</i>"
+    },
+    {
+      "id": 2017,
+      "nameKo": "목 조르는 밧줄",
+      "nameEn": "Noose",
+      "descKo": "이스마엘의 레벨이 40레벨로 상승\n이스마엘 인격의 동기화 단계, 에고의 환상해석 단계가 4단계로 상승\n이스마엘은 매 전투마다 [AaCePaBa]을 얻음."
+    },
+    {
+      "id": 2018,
+      "nameKo": "역방향 매듭",
+      "nameEn": "Reverse Knot",
+      "descKo": "우울 속성 스킬로 합 승리 시 정신력이 가장 낮은 아군 1명의 정신력 5 회복"
+    },
+    {
+      "id": 2019,
+      "nameKo": "녹아내린 LCCB 사원증",
+      "nameEn": "Melted LCCB Employee Badge",
+      "descKo": "오만 속성 스킬로 받는 피해 -10%"
+    },
+    {
+      "id": 2020,
+      "nameKo": "절박 매듭",
+      "nameEn": "Desperate's Knot",
+      "descKo": "질투, 분노, 우울 속성 스킬의 피해량 +10%\n해당 속성 스킬의 공명 수가 6 이상이면 해당 속성의 스킬의 피해량 10% 추가 증가"
+    },
+    {
+      "id": 2021,
+      "nameKo": "인어 기름",
+      "nameEn": "Mermaid Oil",
+      "descKo": "[Vibration]을 부여하는 스킬의 진동 부여 값 +1"
+    },
+    {
+      "id": 2022,
+      "nameKo": "교차 매듭",
+      "nameEn": "Crossed Knot",
+      "descKo": "턴 종료 시 이번 턴에 체력이 최대 체력의 15% 이상 감소하였을 때, 다음 턴에 공격 위력 증가 2를 얻음"
+    },
+    {
+      "id": 2023,
+      "nameKo": "강박 매듭",
+      "nameEn": "Compulsive's Knot",
+      "descKo": "정신력이 0 미만일 때 질투, 분노, 우울 속성의 최종 위력 +1"
+    },
+    {
+      "id": 2024,
+      "nameKo": "녹슨 갈고리",
+      "nameEn": "Rusted Hook",
+      "descKo": "[Laceration]이 부여된 적에게 스킬의 첫번째 코인 앞면 적중 시 호흡 1을 얻음"
+    },
+    {
+      "id": 2025,
+      "nameKo": "보급 탄창",
+      "nameEn": "Standard Issue Mag",
+      "descKo": "[Bullet]을 보유한 캐릭터의 탄환 최대 값 +3"
+    },
+    {
+      "id": 2026,
+      "nameKo": "풀리지 않는 매듭",
+      "nameEn": "Unbreakable Knot",
+      "descKo": "이스마엘의 모든 스킬의 최종 위력 +2\n아군이 사망한 경우, 턴 종료 시 남은 아군이 다음 턴에 신속, 공격 위력 증가 1을 얻음 (턴 당 1회)"
+    },
+    {
+      "id": 2027,
+      "nameKo": "검은 장부",
+      "nameEn": "Black Ledger",
+      "descKo": "스테이지 첫 턴 시작 시, 등장한 적의 수만큼 무작위 E.G.O 자원을 획득.\n\n전투에 참여한 인격 중 검계 또는 흑운회 소속이 4인 이상일 경우 (출격 인원을 기준으로 함) 효과가 강화되어, 무작위가 아닌 제일 적게 보유한 E.G.O 자원을 획득."
+    },
+    {
+      "id": 2028,
+      "nameKo": "녹슨 칼자루",
+      "nameEn": "Rusted Hilt",
+      "descKo": "아군이 턴 시작 시 참격 위력 증가 1 얻음.\n\n검계 또는 흑운회 소속일 경우 효과가 강화되어 참격 위력 증가 2 얻음."
+    },
+    {
+      "id": 2029,
+      "nameKo": "조각난 칼날",
+      "nameEn": "Fractured Blade",
+      "descKo": "이번 전투 동안 공격 스킬 효과로 적에게 [Laceration] 위력 또는 특수 출혈을 처음으로 부여할 경우, [Laceration] 횟수 2 추가로 부여 (전투 당 1회).\n\n흑운회 소속일 경우 효과가 강화되어 적에게 처음으로 피해를 주었을 경우, [Laceration] 위력 4, [Laceration] 횟수 4 추가로 부여."
+    },
+    {
+      "id": 2030,
+      "nameKo": "부서진 칼날",
+      "nameEn": "Broken Blade",
+      "descKo": "아군이 적에게 치명타 피해를 입힐 때, 보유한 ([Breath] 위력/3)만큼 추가 오만 피해를 입힘.\n\n검계 소속일 경우 효과가 강화되어, 보유한 ([Breath] 위력/2)만큼 추가 오만 피해를 입힘."
+    },
+    {
+      "id": 2031,
+      "nameKo": "붉은 색술",
+      "nameEn": "Red Tassel",
+      "descKo": "적의 참격 내성이 1.5 이하인 경우, 참격 내성 +0.3."
+    },
+    {
+      "id": 2032,
+      "nameKo": "장관",
+      "nameEn": "Sublimity",
+      "descKo": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 참격 위력 증가 2 얻음, 가하는 참격 피해량 +35%.\n\n흑운회 소속 인격이 턴 시작 시 대상에게 처음으로 피해를 주었을 경우, [Laceration] 위력 4, [Laceration] 횟수 4 추가로 부여 (턴당 1회)."
+    },
+    {
+      "id": 2033,
+      "nameKo": "부동",
+      "nameEn": "Unbending",
+      "descKo": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 참격 위력 증가 2 얻음, 가하는 참격 피해량 +35%.\n\n검계 소속 인격이 적에게 치명타 피해를 입힐 때, 보유한 [Breath] 위력만큼 추가 오만 피해를 입힘."
+    },
+    {
+      "id": 2034,
+      "nameKo": "해진 삿갓",
+      "nameEn": "Ragged Bamboo Hat",
+      "descKo": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +50%\n\n검계 소속일 경우, [Breath] 상태일 때 치명타 발동 확률이 100%로 고정됨.\n\n검계 소속일 경우 효과가 강화되어 치명타로 가하는 피해량이 1.5배 증가"
+    },
+    {
+      "id": 2035,
+      "nameKo": "낡은 도포",
+      "nameEn": "Old Dopo Robe",
+      "descKo": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +50%\n\n검계 소속일 경우 스킬 1의 코인 위력 +1, 해당 스킬이 단일 코인인 경우에는 코인 위력 +3.\n\n[검계 우두머리 뫼르소 전용 효과] '육참' 스킬 합 최종 위력 -12, '골단' 스킬의 가하는 피해량 +50%."
+    },
+    {
+      "id": 2036,
+      "nameKo": "은빛 시계 케이스",
+      "nameEn": "Silver Watch Case",
+      "descKo": "[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬(E.G.O 스킬 제외)로 적에게 피해를 입힐 때, 가하는 피해량 +10%.\n\n해당 스킬로 적에게 이번 턴 동안 처음으로 [VibrationExplosion]을 적용하였다면, 다음 턴에 [Vibration] 횟수 2 부여 (턴 당 1회)."
+    },
+    {
+      "id": 2037,
+      "nameKo": "빛바랜 시계 케이스",
+      "nameEn": "Faded Watch Case",
+      "descKo": "자신보다 속도가 높은 적과 합을 진행할 때, 합 위력 +1.\n\n자신보다 속도가 높은 적에게 피해를 가할 때, 다음 턴에 대상에게 [Vibration] 위력 3, [Vibration] 횟수 2 부여 (턴 당 1회)."
+    },
+    {
+      "id": 2038,
+      "nameKo": "경고장",
+      "nameEn": "Warning Notice",
+      "descKo": "턴 종료 시, 속도가 제일 빠른 적 1명에게 다음 턴에 [Binding] 1 부여 (환상체일 경우, 부위 하나).\n\n대상이 [Vibration] 또는 특수 진동을 보유한 경우, 효과가 강화되어 [Binding] 2 부여.\n\n아군이 [Binding]을 보유한 대상을 공격할 때, 가하는 피해량 +(5 + [[Binding] 수치x2.5])% (최대 15%)."
+    },
+    {
+      "id": 2039,
+      "nameKo": "에칭 시계침",
+      "nameEn": "Etched Clock Hands",
+      "descKo": "웨이브 첫 턴 시작 시, 속도가 제일 낮은 적 3명에게 (9-현재 속도)만큼 [Vibration] 위력 부여 (최소 3).\n\n턴 시작 시 [Vibration] 또는 특수 진동을 12 이상 보유한 적을 대상으로 가하는 피해량 +10%."
+    },
+    {
+      "id": 2040,
+      "nameKo": "녹슨 시계침",
+      "nameEn": "Rusted Clock Hands",
+      "descKo": "웨이브 첫 턴 시작 시, 속도가 제일 높은 적 1명에게 (9-현재 속도)만큼 [Vibration] 위력(최소 3)과 그 수치의 절반만큼 [Vibration] 횟수를 부여(올림하여 처리, 환상체일 경우 부위 하나).\n\n턴 시작 시 [Vibration] 또는 특수 진동을 12 이상 보유한 적에게 받는 피해량 -10%."
+    },
+    {
+      "id": 2041,
+      "nameKo": "낙수의 잔",
+      "nameEn": "Chalice of Trickle-down",
+      "descKo": "[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬(E.G.O 스킬 제외)을 보유한 아군이 적과 합하여 승리 시, [Vibration] 위력 2, [Vibration] 횟수 2 부여 (턴 당 2회).\n\n유로지비 소속 인격일 경우 효과가 강화되어, [Vibration] 위력 3, [Vibration] 횟수 3 부여 (턴 당 3회)\n\n해당 인격이 자신보다 공격 레벨이 높은 적과 합 진행 시 합 위력 +2, 합하여 승리 시 가하는 피해량 +20%."
+    },
+    {
+      "id": 2042,
+      "nameKo": "선불 시간 영수증",
+      "nameEn": "Prepaid Time Receipt",
+      "descKo": "자신보다 속도가 2 이상 높은 적에게 가하는 피해량 +(5 + 속도 차이x2.5)% (최대 15%).\n\n턴 종료 시 이번 턴 동안 자신보다 속도가 2 이상 높은 적에게 공격 스킬(E.G.O 스킬 제외)을 사용하여 한 번이라도 피해를 입혔다면, 다음 턴에 대상에게 [Binding] 2, [ResultReduction] 1을 부여 (턴 당 1회)."
+    },
+    {
+      "id": 2043,
+      "nameKo": "회중시계 : 타입 L",
+      "nameEn": "Pocket Watch : Type L",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 코인 위력 +2, 피해량 +25%.\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 공격 스킬(E.G.O 스킬 포함)을 사용하여 적을 [Switch_Vibration]할 경우, 변환되는 [Vibration] 위력과 [Vibration] 횟수 값이 1.5배로 적용(다른 유형으로 변환되는 경우에만 적용)되고 다음 턴에 [DefenseDown] 5를 부여 (턴 당 1회).\n\n턴 시작 시, 속도가 제일 낮은 적 3명에게 (12-현재 속도)만큼 [Vibration] 위력 부여 (최소 6, 웨이브 당 최대 1회)."
+    },
+    {
+      "id": 2044,
+      "nameKo": "회중시계 : 타입 E",
+      "nameEn": "Pocket Watch : Type E",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 코인 위력 +2, 피해량 +25%.\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 자신보다 속도가 2 이상 느린 적에게 피해를 입힐 때 가하는 피해량 +(대상이 보유한 [Vibration] 위력, 최대 25)%, 피해를 입힐 때마다 [DefenseDown] 2 부여 (최대 6).\n\n턴 시작 시, 속도가 제일 높은 적 1명에게 (12-현재 속도)만큼 [Vibration] 위력(최소 6)과 그 수치의 절반만큼 [Vibration] 횟수를 부여(올림하여 처리, 환상체일 경우 부위 하나, 웨이브 당 최대 1회)."
+    },
+    {
+      "id": 2045,
+      "nameKo": "회중시계 : 타입 Y",
+      "nameEn": "Pocket Watch : Type Y",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 코인 위력 +2, 피해량 +25%.\n\n유로지비 소속 인격일 경우 효과가 강화되어 스킬 3의 코인 위력 +2, 피해량 +(25 + 대상이 보유한 [Vibration] 위력과 [Vibration] 횟수의 합, 최대 100)%.\n\n유로지비 소속 인격이 턴 시작 시, 자신의 [Vibration] 횟수 3 증가."
+    },
+    {
+      "id": 2046,
+      "nameKo": "회중시계 : 타입 P",
+      "nameEn": "Pocket Watch : Type P",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 코인 위력 +2, 피해량 +25%.\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 합을 진행할 때, 자신보다 속도가 2 이상 높은 적과 진행할 경우 합 위력 +2, 가하는 피해량 +(대상이 보유한 [Vibration] 위력, 최대 50)%.\n\n 턴 시작 시, 속도가 제일 느린 아군 셋이 속도가 느린 순으로 [AttackUp] 5, [AttackUp] 3, [AttackUp] 2를 얻음."
+    },
+    {
+      "id": 2047,
+      "nameKo": "깨어진 꿈",
+      "nameEn": "A Broken Dream",
+      "descKo": "에고 기프트 획득 시 던전 내에서 아래의 효과 적용\n• 돈키호테의 레벨이 50레벨로 상승\n• 돈키호테 인격의 동기화 단계, E.G.O의 환상해석 단계가 4단계로 상승\n(레벨, 동기화, 환상해석 단계가 더 높은 경우 유지함.)"
+    },
+    {
+      "id": 2048,
+      "nameKo": "라만차랜드 자유이용권",
+      "nameEn": "La Manchaland All-day Pass",
+      "descKo": "[Laceration], 특수 출혈과 [Burst]의 합이 10 이상 부여된 적에게 공격 적중 시 [Breath] 위력 1을 얻고, 자신의 [Breath] 횟수 1 증가 (스킬당 최대 3회 발동)"
+    },
+    {
+      "id": 2049,
+      "nameKo": "라만차랜드 일반이용권",
+      "nameEn": "La Manchaland Standard Pass",
+      "descKo": "스테이지 1턴 시작 시 모든 캐릭터가 [Laceration] 위력 4, [Laceration] 횟수 4를 얻음."
+    },
+    {
+      "id": 2050,
+      "nameKo": "승리의 증표",
+      "nameEn": "Token of Victory",
+      "descKo": "스킬 피해로 적 처치 시 현재 정신력이 가장 낮은 아군 1명의 정신력 8 회복.\n공격 종료 시 [Laceration], 특수 출혈과 [Burst]의 합이 10 이상 부여된 적이 사망한 경우, 다음 턴에 처치한 캐릭터가 [AttackUp] 2 얻음. (턴 당 3회 발동)"
+    },
+    {
+      "id": 2051,
+      "nameKo": "고해 채찍",
+      "nameEn": "Self-flagellation Whip",
+      "descKo": "현재 체력 비율이 가장 높은 아군 1명이 공격 스킬 사용 시 [Laceration]을 10 얻고, [AttackUp] 3, [DefenseUp] 3 얻음.(턴 당 최대 1회)"
+    },
+    {
+      "id": 2052,
+      "nameKo": "퍼레이드의 가면",
+      "nameEn": "Mask of the Parade",
+      "descKo": "연속 전투에서 새로운 적이 등장하면, 전투 시작 시 해당 적에게 [Laceration] 5, [Laceration] 횟수 3 부여."
+    },
+    {
+      "id": 2053,
+      "nameKo": "먹어치우는 큐브",
+      "nameEn": "Devouring Cube",
+      "descKo": "아군 사망 시 해당 아군의 1,2,3스킬 속성의 E.G.O 자원 1개씩과 무작위 E.G.O 자원 1개 획득\n공격 종료 시 적이 사망했다면, 무작위 E.G.O 자원 1개 획득 (스킬당 최대 1회)"
+    },
+    {
+      "id": 2054,
+      "nameKo": "끝없는 허기",
+      "nameEn": "Endless Hunger",
+      "descKo": "스테이지 1턴 시작 시 전투에 배치된 인격의 정신력이 5 감소하고, 해당 인격이 3턴동안 [Enhancement] 1 얻음.\n혈귀 인격인 경우, 정신력 10 감소. 3턴동안 [Enhancement] 2를 얻고, 스킬, 코인의 효과로 [Laceration] 위력, 횟수를 부여할 때 부여량 +1"
+    },
+    {
+      "id": 2055,
+      "nameKo": "작은 꿈",
+      "nameEn": "A Little Dream",
+      "descKo": "오만 속성의 스킬로 합 승리 시 정신력 5 회복.\n해당 스킬로 합 승리 후 적중 시 대상의 [Laceration] 횟수, [Burst] 횟수 1 증가 (스킬 당 최대 4회)"
+    },
+    {
+      "id": 2056,
+      "nameKo": "허황된 꿈",
+      "nameEn": "A Hollow Dream",
+      "descKo": "[Laceration] 또는 특수 출혈이 부여된 대상에게 공격 적중 시 체력 2-5 회복.\n[BloodDinner]을 소모하는 스킬의 코인 위력 +1"
+    },
+    {
+      "id": 2057,
+      "nameKo": "다시 꾸는 꿈",
+      "nameEn": "The Dream Begins Anew",
+      "descKo": "돈키호테의 모든 스킬의 최종 위력 +2\n아군이 사망한 경우, 남은 아군이 정신력을 15 회복하고, 턴 종료 시 다음 턴에 [Enhancement] 1을 얻음 (최대 [Enhancement] 획득량 : 3)"
+    },
+    {
+      "id": 2058,
+      "nameKo": "늘어붙은 쇠말뚝",
+      "nameEn": "Grimy Iron Stake",
+      "descKo": "단일 코인 스킬을 사용하여 적에게 적중 시, 대상에게 [Laceration] 위력 1 부여하고 다음 턴까지 [DefenseDown] 2 부여.\n\n대상이 [Laceration]또는 특수 출혈에 걸린 상태일 경우, 효과가 강화되어 [Laceration] 위력 3 부여."
+    },
+    {
+      "id": 2059,
+      "nameKo": "가시 올가미",
+      "nameEn": "Barbed Lasso",
+      "descKo": "턴 종료 시, 모든 적에게 현재 속도만큼 [Burst] 위력을 부여.\n\n색욕 완전 공명을 발동하였다면 전투 시작 시, 무작위 적 하나에게 [Burst] 위력 3, [Burst] 횟수 3 부여."
+    },
+    {
+      "id": 2060,
+      "nameKo": "카르밀라",
+      "nameEn": "Carmilla",
+      "descKo": "집중 전투 방식이 아닌 전투 스테이지 입장 시, 모든 적에게 최대 체력 20%만큼 고정 피해를 입힘."
+    },
+    {
+      "id": 2061,
+      "nameKo": "동전",
+      "nameEn": "Coin",
+      "descKo": "보유한 동전당 홍루의 가하는 피해량 +0.5%\n\n<i><color=#a16a3b>2차 가주 심사의 진행을 위한 물건. 동전을 모두 잃어버리거나 빼앗긴 후보자는 그 즉시 탈락한다.</color></i>"
+    },
+    {
+      "id": 2062,
+      "nameKo": "낡은 출입증",
+      "nameEn": "Worn Entry Card",
+      "descKo": "부서지고 낡은 출입증이다.\n어딘가의 문을 여는 데 쓸 수 있지 않을까?"
+    },
+    {
+      "id": 2063,
+      "nameKo": "천왕보심단",
+      "nameEn": "Heavenly King's Heartmending Pill",
+      "descKo": "턴 종료 시 정신력이 가장 낮은 아군 1명의 정신력 10 회복."
+    },
+    {
+      "id": 2064,
+      "nameKo": "정연환",
+      "nameEn": "Tranquil Lotus Bolus",
+      "descKo": "턴 종료 시 체력 비율이 제일 낮은 아군 1명의 체력을 대상의 최대 체력 5%만큼 회복 (소수점 버림)."
+    },
+    {
+      "id": 2065,
+      "nameKo": "혈화환",
+      "nameEn": "Sanguine Blossom Bolus",
+      "descKo": "턴 시작 시 체력이 감소한 아군 중 현재 체력 비율이 가장 낮은 아군 1명의 피해량이 (대상의 잃은 체력 비율/4)%만큼 증가 (소수점 버림)."
+    },
+    {
+      "id": 2066,
+      "nameKo": "강인환",
+      "nameEn": "Tenacity Bolus",
+      "descKo": "턴 시작 시 최대 체력이 가장 높은 아군 1명이 (이번 전투 동안 적에게 스킬 공격으로 피해를 받은 횟수)만큼 [DefenseUp] 얻음 (최대 6)."
+    },
+    {
+      "id": 2067,
+      "nameKo": "거울 속의 꽃",
+      "nameEn": "Flower in the Mirror",
+      "descKo": "매 턴 시작 시 [Burst]이 없는 모든 적에게 [Burst] 위력 3 부여, [Burst] 횟수 1 증가 (집중 전투일 경우, 모든 부위에 적용).\n\n<i><color=#a16a3b>흐르는 물 지는 꽃 둘 다 무정하여라.</color></i>"
+    },
+    {
+      "id": 2068,
+      "nameKo": "저주 받은 고문서",
+      "nameEn": "Accursed Codex",
+      "descKo": "스테이지 첫 턴 시작 시 전투에 참여한 모든 인격의 정신력이 5 감소하고, 해당 인격이 3턴 동안 [ShamrockResultUp], [ShamrockDamageUp] 1 얻음. "
+    },
+    {
+      "id": 2069,
+      "nameKo": "광기가 깃든 고문서",
+      "nameEn": "Madness-inscribed Codex",
+      "descKo": "스테이지 첫 턴 시작 시 전투에 참여한 모든 인격의 정신력이 5 감소하고, 해당 인격이 이번 전투 동안 [ShamrockResultUp], [ShamrockDamageUp] 1 얻음.\n합 패배 시 정신력이 5 감소하고 해당 스킬의 마지막 코인이 [SuperCoin]으로 변경됨.(E.G.O 스킬 제외, 인격마다 턴당 1회 발동)."
+    },
+    {
+      "id": 2070,
+      "nameKo": "물 속의 달",
+      "nameEn": "Moon in the Water",
+      "descKo": "파열 위력이 5 이상 부여된 적에게 공격 적중 시 호흡 위력 1을 얻고, 자신의 호흡 횟수 1 증가 (스킬당 최대 3회).\n\n<i><color=#a16a3b>흐르는 물 지는 꽃 둘 다 무정하여라.</color></i>"
+    },
+    {
+      "id": 2071,
+      "nameKo": "꽃무덤",
+      "nameEn": "Flower Mound",
+      "descKo": "[Burst]을 부여하는 스킬의 합 위력 +1, 피해량 +10%\n공격 종료 시 [Burst] 위력을 15 이상 보유한 대상이 사망했으면, 대상을 처치한 인격이 다음 턴에 [AttackUp] 2 얻음 (스킬당 최대 3회 발동).\n\n<i><color=#a16a3b>싸늘한 달빛 아래 꽃의 혼을 묻네</color></i>"
+    },
+    {
+      "id": 2072,
+      "nameKo": "전격부",
+      "nameEn": "Lightning Axe",
+      "descKo": "전투 중 누적으로 자신의 [Charge] 횟수 10을 소모할 때마다, [Charge] 1 얻음.\n턴 종료 시, [Charge]이 2 이상이면, 다음 턴에 [ParryingResultUp] 1 얻음.\n[Charge] 횟수를 5 이상 소모한 스킬 적중 시 [Burst] 위력 1 부여 (스킬당 3회)"
+    },
+    {
+      "id": 2073,
+      "nameKo": "심파부",
+      "nameEn": "Heartrender Talisman",
+      "descKo": "주살 효과가 부여된 적에게 가하는 탐식 속성 스킬의 피해량 +10%.\n전투 시작시 정신력이 -15 이하인 인격이 사용하는 스킬의 마지막 코인이 [SuperCoin]으로 변경됨 (인격마다 턴당 1회, 가장 왼쪽 슬롯에 사용한 스킬부터 적용, E.G.O 스킬 제외)."
+    },
+    {
+      "id": 2074,
+      "nameKo": "절혈도",
+      "nameEn": "Bloodsevering Blade",
+      "descKo": "체력이 감소한 상태일 때 합 위력 +1.\n해당 인격이 공격 적중 시, 적중한 대상의 ([Laceration] 위력 + [Laceration] 횟수)당 피해량 +1% (최대 20%)"
+    },
+    {
+      "id": 2075,
+      "nameKo": "금강환",
+      "nameEn": "Jin Gang Bolus",
+      "descKo": "전투 중 피해를 입으면, 다음 턴 동안 스킬 최종 위력 +1, 가하는 피해량 +10% (스스로 피해를 받는 경우에도 발동).\n체력이 1이 되는 피해를 받았을 때, 최대 체력의 50%만큼 체력을 회복하고, 이번 전투 동안 해당 인격이 턴 시작 시 [Enhancement] 2 얻음 (전투당 1회)."
+    },
+    {
+      "id": 2076,
+      "nameKo": "빛바랜 포스터",
+      "nameEn": "Faded Poster",
+      "descKo": "[편성 1번, 8번 전용 효과]\n공격 종료 시 대상이 사망했으면, [Breath] 위력 2 얻고 [Breath] 횟수 2 증가.\n이번 전투 동안 자신의 공격 종료 시 사망한 적 1명당 공격 레벨 +1 (최대 3)."
+    },
+    {
+      "id": 2077,
+      "nameKo": "깊게 패인 손톱자국",
+      "nameEn": "Deep Claw Marks",
+      "descKo": "대기 해제된 아군이 3턴 동안 [ParryingResultUp] 1 얻음."
+    },
+    {
+      "id": 2078,
+      "nameKo": "공멸일의 기억",
+      "nameEn": "The Memory of Kong Family Annihilation",
+      "descKo": "홍루의 레벨이 55레벨로 상승\n홍루 인격의 동기화 단계, E.G.O의 환상해석 단계가 4단계로 상승.\n\n<i><color=#a16a3b>' 공멸일을 기억하라.\n공씨 가문은 그 죄가 한없이 무거워 멸문하였다.\n홍원의 계율을 지키지 않은 업, 가련하지도 않고 우스울 뿐이니.\n이렇듯 응보는 반드시 도래한다.'</color></i>"
+    },
+    {
+      "id": 2079,
+      "nameKo": "붉은 출입증",
+      "nameEn": "Red Entry Card",
+      "descKo": "부서지고 낡은 붉은색 출입증이다.\n어딘가의 문을 여는 데 쓸 수 있지 않을까?"
+    },
+    {
+      "id": 2080,
+      "nameKo": "낡은 칼자루",
+      "nameEn": "Worn Hilt",
+      "descKo": "아군이 턴 시작 시 [ScarletResultUp] 1 얻음.\n\n검계 또는 흑운회 소속일 경우 효과가 강화되어 [ScarletResultUp] 2, [SlashResultUp] 1 얻음."
+    },
+    {
+      "id": 2081,
+      "nameKo": "절경",
+      "nameEn": "Resplendence",
+      "descKo": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 [ScarletResultUp] 2, [SlashResultUp] 1 얻음.\n\n흑운회 소속 인격이 사용하는 기본 공격 스킬의 코인 위력 +(4/코인 수, 최소 1), [Laceration] 위력 부여량 +1, [Laceration] 횟수 부여량 +1, 피해량 +(80/코인 수)%.\n\n흑운회 소속 인격의 첫 흐트러짐 구간을 무효로 하고, 체력이 최대 체력의 50% 미만이면 턴 시작 시 [Protection] 2 얻음. 이번 턴에 적에게 피해를 받은 흑운회 소속 인격이 다음 턴에 [Agility] 2 얻음."
+    },
+    {
+      "id": 2082,
+      "nameKo": "탁마",
+      "nameEn": "Cultivation",
+      "descKo": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 [SlashResultUp] 2 얻음, 가하는 피해량 +35%.\n\n검계 소속 인격이 적에게 치명타 피해를 입힐 때, 보유한 ([Breath] 위력/2)만큼 추가 오만 피해를 입힘.\n\n검계 소속 인격이 턴 종료 시 [Breath] 위력을 30 이상 보유하였다면, [Breath] 위력을 10 소모하여 다음 턴에 [SlashDamageUp] 2 얻음."
+    },
+    {
+      "id": 9001,
+      "nameKo": "지옥나비의 꿈",
+      "nameEn": "Hellterfly’s Dream",
+      "descKo": "[Combustion] 또는 특수 화상에 걸린 적에게 스킬 효과로 [Combustion] 위력 또는 특수 화상을 부여할 경우, 모든 적에게 [Combustion] 위력 3 무작위로 나누어 부여.\n\n분노 완전 공명을 발동하였다면 전투 시작 시, 모든 적에게 [Combustion] 위력 5 무작위로 나누어 부여."
+    },
+    {
+      "id": 9002,
+      "nameKo": "도착증",
+      "nameEn": "Perversion",
+      "descKo": "공격 스킬을 사용하여 적을 하나 이상 처치하였다면 해당 스킬 속성의 E.G.O 자원을 다음 턴 시작 시 얻음.\n\n분노 속성 공격 스킬을 사용할 경우, 효과가 강화되어 해당 아군이 보유한 모든 공격 스킬 속성의 E.G.O 자원을 다음 턴 시작 시 얻음."
+    },
+    {
+      "id": 9003,
+      "nameKo": "재에서 재로",
+      "nameEn": "Ashes to Ashes",
+      "descKo": "전투 시작 시 모든 적(환상체일 경우, 모든 부위)이 [Combustion] 또는 특수 화상에 걸린 경우, 적 전체(환상체일 경우, 모든 부위)에게 [Combustion] 위력 2 부여."
+    },
+    {
+      "id": 9004,
+      "nameKo": "혈액 포집팩",
+      "nameEn": "Phlebotomy Pack",
+      "descKo": "스킬을 사용하여 적에게 적중 시, 해당 아군이 잃은 체력의 12.5%만큼 체력을 회복(인격마다 턴 당 1회 발동).\n\n분노 속성 스킬을 사용할 경우, 효과가 강화되어 잃은 체력의 25%만큼 체력을 회복."
+    },
+    {
+      "id": 9005,
+      "nameKo": "상처붙이",
+      "nameEn": "Wound Clerid",
+      "descKo": "[Laceration] 위력 또는 특수 출혈을 부여하는 스킬을 사용하여 적에게 적중 시, 대상에게 [Laceration] 위력 4 부여."
+    },
+    {
+      "id": 9006,
+      "nameKo": "커피와 종이학",
+      "nameEn": "Coffee and Cranes",
+      "descKo": "턴 시작 시, 직전 턴에 사용한 공격 스킬 속성에 해당하지 않는 나머지 모든 속성의 E.G.O 자원 중 무작위 하나 +1.\n\n사용한 공격 스킬 속성 중 색욕이 존재할 경우, 효과가 강화되어 이전 턴에 사용한 공격 스킬 속성에 해당하지 않는 나머지 모든 속성의 E.G.O 자원 전부 +1."
+    },
+    {
+      "id": 9007,
+      "nameKo": "주홍 나방떼",
+      "nameEn": "Eclipse of Scarlet Moths",
+      "descKo": "턴 시작 시, 처음으로 적에게 피해를 입힌 공격 스킬의 피해량 절반만큼 무작위 대상 하나에게 고정 피해를 입힘.\n\n색욕 속성의 공격 스킬을 사용할 경우, 효과가 강화되어 무작위 대상 둘에게 고정 피해를 입힘."
+    },
+    {
+      "id": 9008,
+      "nameKo": "늘어붙은 쇠말뚝",
+      "nameEn": "Grimy Iron Stake",
+      "descKo": "단일 코인 스킬을 사용하여 적에게 적중 시, 대상에게 [Laceration] 위력 1 부여하고 다음 턴까지 [DefenseDown] 2 부여.\n\n대상이 [Laceration]또는 특수 출혈에 걸린 상태일 경우, 효과가 강화되어 [Laceration] 위력 3 부여."
+    },
+    {
+      "id": 9009,
+      "nameKo": "작열우모",
+      "nameEn": "Fiery Down",
+      "descKo": "[Combustion] 위력 또는 특수 화상을 부여하는 스킬 또는 색욕 속성의 스킬을 사용하여 적에게 적중 시, 대상에게 [Combustion] 위력 3 부여.\n\n턴 시작 시 [Combustion] 위력 20 이상을 보유한 적의 경우, [Combustion] 위력이 2배로 증가."
+    },
+    {
+      "id": 9010,
+      "nameKo": "블러디 가젯",
+      "nameEn": "Bloody Gadget",
+      "descKo": "턴 시작 시, 무작위 아군 하나가 [AttackDmgUp] 2 얻음.\n\n색욕 속성 공격 스킬을 보유한 아군에게 우선으로 적용되며, 이 경우에는 [AttackDmgUp] 1 추가로 얻음."
+    },
+    {
+      "id": 9011,
+      "nameKo": "여우비",
+      "nameEn": "Sunshower",
+      "descKo": "나태 완전 공명을 발동하였거나 공격 가중치가 2 이상인 스킬을 사용하는 경우 발동.\n\n전투 시작 시, 아군 전체의 스킬 위력 +2."
+    },
+    {
+      "id": 9012,
+      "nameKo": "오늘의 표정",
+      "nameEn": "Today’s Expression",
+      "descKo": "타격 스킬 또는 나태 속성 스킬로 공격 종료시 적이 사망했으면, 해당 아군이 이번 턴을 제외한 다음 턴부터 2턴 동안 타격 스킬 위력 +2."
+    },
+    {
+      "id": 9013,
+      "nameKo": "부적 묶음",
+      "nameEn": "Talisman Bundle",
+      "descKo": "스킬을 사용하여 적에게 적중 시 12 이상의 체력 피해를 입혔다면, 대상에게 [Burst] 위력 2 부여.\n\n참격 스킬을 사용할 경우, 효과가 강화되어 [Burst] 위력 4 부여."
+    },
+    {
+      "id": 9014,
+      "nameKo": "녹슨 기념 주화",
+      "nameEn": "Rusty Commemorative Coin",
+      "descKo": "전투 시작 시 처음으로 사용된 아군의 단일 코인 공격 스킬로 대상이 되는 적이 아무도 사망하지 않았다면, 해당 스킬을 한 번 더 사용함.\n\n단일 코인 공격 스킬 또는 나태 속성의 스킬로 적을 처치한 경우, 다음 턴 동안 해당 아군의 스킬 위력 +1."
+    },
+    {
+      "id": 9015,
+      "nameKo": "고혈",
+      "nameEn": "Blood, Sweat, and Tears",
+      "descKo": "흐트러짐 상태의 적에게 스킬을 사용하여 가하는 피해량 +10%.\n\n진동 위력, 진동 횟수를 부여하거나, 진폭 변환, 진동 폭발, 진폭 얽힘 효과를 보유한 스킬 또는 나태 속성 스킬을 사용할 경우, 효과가 강화되어 피해량 +20%."
+    },
+    {
+      "id": 9016,
+      "nameKo": "초록빛 결실",
+      "nameEn": "Green Spirit",
+      "descKo": "흐트러짐 상태가 아닌 적에게 탐식 속성 스킬을 사용하여 적중하였거나 또는 스킬 효과로 [Vibration] 위력을 부여할 경우, 모든 적(환상체일 경우, 모든 부위)에게 [Vibration] 위력 4 무작위로 나누어 부여."
+    },
+    {
+      "id": 9017,
+      "nameKo": "문자 석판",
+      "nameEn": "Lithograph",
+      "descKo": "적이 흐트러짐 상태에 빠질 때마다 아군 중 가장 체력이 적은 인격이 최대 체력의 5%만큼 체력을 회복.\n\n회복 효과를 받는 인격이 탐식 속성 공격 스킬을 보유한 경우, 효과가 강화되어 최대 체력의 10%만큼을 회복."
+    },
+    {
+      "id": 9018,
+      "nameKo": "장미 면류관",
+      "nameEn": "Crown of Roses",
+      "descKo": "턴 시작 시, 무작위 적 하나(환상체일 경우, 모든 부위)에게 [Burst] 위력 4 부여.\n\n탐식 완전 공명을 발동하였다면 전투 시작 시, 모든 적에게 [Burst] 위력 2 부여."
+    },
+    {
+      "id": 9019,
+      "nameKo": "끈적거리는 진액",
+      "nameEn": "Sticky Muck",
+      "descKo": "관통 스킬 또는 탐식 속성의 스킬을 사용하여 적에게 적중 시, 대상에게 [DefenseDown] 2 부여."
+    },
+    {
+      "id": 9020,
+      "nameKo": "흰 목화",
+      "nameEn": "White Gossypium",
+      "descKo": "턴 시작 시 흐트러짐 상태인 적들이 있을 경우, 대상은 흐트러짐 상태에서 풀려나는 대신 (8+흐트러짐 단계x4)만큼 [Laceration] 위력을 얻고 그 수치의 절반만큼 이번 턴과 다음 턴 동안 대상에게 [AttackDown] 부여(동일한 적에게는 전투 당 1회 발동하며, 흐트러짐 상태에서 풀려나지 않는 특정 적에게는 발동하지 않음)."
+    },
+    {
+      "id": 9021,
+      "nameKo": "쪽빛 지포라이터",
+      "nameEn": "Blue Zippo Lighter",
+      "descKo": "턴 시작 시, 우울 속성 E.G.O 자원 +1, 나머지 속성의 E.G.O 자원 중 무작위 2종 +1."
+    },
+    {
+      "id": 9022,
+      "nameKo": "환상통",
+      "nameEn": "Phantom Pain",
+      "descKo": "공격 가중치가 1인 스킬을 사용할 경우, 가하는 피해량 +15%.\n\n우울 완전 공명을 발동하였다면 전투 시작 시, 모든 아군이 [AttackUp] 2 얻음."
+    },
+    {
+      "id": 9023,
+      "nameKo": "벼락가지",
+      "nameEn": "Thunderbranch",
+      "descKo": "스킬 효과로 [Burst] 위력을 부여할 때마다 대상에게 [Burst] 위력 1, [Burst] 횟수 1 부여."
+    },
+    {
+      "id": 9024,
+      "nameKo": "녹아내린 눈알",
+      "nameEn": "Melted Eyeball",
+      "descKo": "[VibrationExplosion]된 적에게 다음 턴에 [AttackDown] 5와 [DefenseDown] 5 부여. (턴 당 최대 3회)"
+    },
+    {
+      "id": 9025,
+      "nameKo": "잿빛 코트",
+      "nameEn": "Grey Coat",
+      "descKo": "공격 가중치가 2 이상인 스킬을 사용하여 적에게 적중 시, 가하는 피해량 +20%.\n\n공격 가중치가 2 이상인 스킬 또는 우울 속성 스킬을 사용하여 적에게 적중 시, 입힌 피해량의 20%만큼 해당 아군이 체력을 회복."
+    },
+    {
+      "id": 9026,
+      "nameKo": "대기만성형 타투",
+      "nameEn": "Late-bloomer’s Tattoo",
+      "descKo": "단일 코인 스킬 또는 오만 속성의 스킬을 사용하여 적에게 적중 시, 다음 턴에 해당 아군이 [AttackUp] 2, [DefenseUp] 2 얻음(최대 5)."
+    },
+    {
+      "id": 9027,
+      "nameKo": "가장 낮은 별",
+      "nameEn": "Lowest Star",
+      "descKo": "타격 스킬 또는 오만 속성 스킬을 사용하여 적에게 적중 시, 대상에게 2만큼의 정신력 고정 피해를 입힘.\n\n정신력이 0 미만인 아군이 가하는 피해량 +10%"
+    },
+    {
+      "id": 9028,
+      "nameKo": "편견",
+      "nameEn": "Prejudice",
+      "descKo": "스테이지 첫 턴 시작 시, 가장 체력이 적은 아군이 최대 체력의 15%만큼 체력을 회복.\n\n오만 완전 공명을 발동하였다면 전투 시작 시, 가장 체력이 적은 아군이 잃은 체력의 12.5%만큼 체력을 회복."
+    },
+    {
+      "id": 9029,
+      "nameKo": "작고 나쁠 인형",
+      "nameEn": "Little and To-be-Naughty Plushie",
+      "descKo": "전투 시작 단계에서 [Laceration] 또는 특수 출혈에 걸린 적에게 가하는 피해량 +10%\n\n전투 시작 단계에서 [Laceration] 또는 특수 출혈에 걸린 적에게 대상에게 받는 피해량 -20%\n\n오만 속성 공격 스킬을 보유한 아군의 경우, 효과가 강화되어 [Laceration] 또는 특수 출혈에 걸린 적에게 가하는 피해량 +20%\n\n오만 속성 공격 스킬을 보유한 아군의 경우, 효과가 강화되어 [Laceration] 또는 특수 출혈에 걸린 적에게 받는 피해량 -30%."
+    },
+    {
+      "id": 9030,
+      "nameKo": "수집하는 해골",
+      "nameEn": "Gathering Skulls",
+      "descKo": "관통 스킬 또는 오만 속성 스킬로 공격 종료시 적이 사망했으면, 해당 아군이 이번 턴을 제외한 다음 턴부터 2턴 동안 관통 스킬 위력 +2."
+    },
+    {
+      "id": 9031,
+      "nameKo": "닉시 다이버전스",
+      "nameEn": "Nixie Divergence",
+      "descKo": "스테이지 첫 턴 시작 시, 적 전체(환상체일 경우, 모든 부위)에게 [Vibration] 위력 4, [Vibration] 횟수 4 부여.\n\n질투 속성 스킬을 사용하여 적에게 적중 시, 대상에게 [Vibration] 위력 2 부여."
+    },
+    {
+      "id": 9032,
+      "nameKo": "꿈을 꾸는 전기양",
+      "nameEn": "Dreaming Electric Sheep",
+      "descKo": "참격 스킬 또는 질투 속성 스킬로 공격 종료시 적이 사망했으면, 해당 아군이 이번 턴을 제외한 다음 턴부터 2턴 동안 참격 스킬 위력 +2.\n\n질투 완전 공명을 발동하였다면, 전투 시작 시 모든 아군이 [AttackUp] 2, [DefenseUp] 2 얻음."
+    },
+    {
+      "id": 9033,
+      "nameKo": "근무용 통상 배터리",
+      "nameEn": "Standard-duty Battery",
+      "descKo": "스킬을 사용하여 적에게 적중 시, 대상에게 [Burst] 위력 3 부여.\n\n질투 속성 스킬을 사용할 경우, 효과가 강화되어 대상에게 [Burst] 위력 5 부여."
+    },
+    {
+      "id": 9034,
+      "nameKo": "일점타격논리회로",
+      "nameEn": "Pinpoint Logic Circuit",
+      "descKo": "[Combustion] 위력 또는 특수 화상을 부여하는 스킬 또는 질투 속성 스킬을 사용하여 적에게 적중 시, 대상에게 해당 스킬의 코인 수 절반만큼 추가로 [Combustion] 위력 부여(소수는 올림하여 계산).\n- [중첩 발동 불가] 입주 신고 히스클리프 E.G.O의 패시브 「회로 연결」 발동 시, 이 효과가 발동하지 않음\n\n적중시 대상의 [Combustion] 위력이 99면, [IDMicroChip] 1 부여 (적당 1회, 턴당 3회)"
+    },
+    {
+      "id": 9035,
+      "nameKo": "저주 인형",
+      "nameEn": "Voodoo Doll",
+      "descKo": "턴 시작 시, 적 전체에게 3만큼 질투 피해를 입힘.\n\n대상의 체력이 33% 미만이면 [ResultReduction] 1 부여."
+    },
+    {
+      "id": 9036,
+      "nameKo": "카르밀라",
+      "nameEn": "Carmilla",
+      "descKo": "집중 전투 방식이 아닌 전투 스테이지 입장 시, 모든 적에게 최대 체력 20%만큼 고정 피해를 입힘."
+    },
+    {
+      "id": 9037,
+      "nameKo": "플라스크 속의 아이",
+      "nameEn": "Child within a Flask",
+      "descKo": "스테이지 시작 시, 모든 속성의 E.G.O 자원 +1\n전투 승리시 가장 적게 보유한 E.G.O 자원 2종을 2개씩 얻음"
+    },
+    {
+      "id": 9038,
+      "nameKo": "환상 사냥",
+      "nameEn": "Illusory Hunt",
+      "descKo": "집중 전투 방식의 전투 스테이지 입장 시, 아군 전체에게 [AttackDmgUp] 2 부여."
+    },
+    {
+      "id": 9039,
+      "nameKo": "귀로",
+      "nameEn": "Homeward",
+      "descKo": "전투 스테이지 입장 시, 전투에 참여한 모든 아군이 최대 체력의 12%만큼 체력을 회복."
+    },
+    {
+      "id": 9040,
+      "nameKo": "내일의 운세",
+      "nameEn": "Tomorrow’s Fortune",
+      "descKo": "전투 보상 카드의 첫 번째 카드가 등장할 수 있는 가장 높은 등급으로 변경됨."
+    },
+    {
+      "id": 9041,
+      "nameKo": "적색 지령",
+      "nameEn": "Red Order",
+      "descKo": "아군이 스킬 효과로 적에게 [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여할 때마다 해당 인격이 다음 턴에 공격 레벨이 1 증가 (최대 3).\n\n우울 또는 분노 속성 공격 스킬을 보유한 아군의 경우, 효과가 강화되어 [Sinking] 위력 또는 [Sinking] 횟수를 부여할 때마다 다음 턴에 공격 레벨이 2 증가 (최대 4)."
+    },
+    {
+      "id": 9042,
+      "nameKo": "연기와 철조망",
+      "nameEn": "Smokes and Wires",
+      "descKo": "아군이 스킬 효과로 적에게 부여하는 [Laceration] 위력 수치가 2배로 적용.\n\n턴 종료 시 [Laceration] 또는 특수 출혈에 걸린 적들이 다음 턴에 속도가 2만큼 감소."
+    },
+    {
+      "id": 9043,
+      "nameKo": "사원증",
+      "nameEn": "Employee Card",
+      "descKo": "분노 완전 공명을 발동하였거나 [Charge] 횟수 또는 특수 충전을 획득하거나 부여하는 스킬을 사용할 경우, 다음 턴 시작 시 모든 아군이 [Charge] 횟수 3 증가 (턴 당 1회 발동)."
+    },
+    {
+      "id": 9044,
+      "nameKo": "진동형 팔찌",
+      "nameEn": "Oscillating Bracelet",
+      "descKo": "스킬을 사용하여 적에게 적중 시, 다음 턴에 대상에게 [Vibration] 위력 1 부여.\n\n분노 속성 스킬을 사용할 경우, 효과가 강화되어 [Vibration] 위력 2 부여."
+    },
+    {
+      "id": 9045,
+      "nameKo": "불꽃의 편린",
+      "nameEn": "Glimpse of Flames",
+      "descKo": "턴 종료 시, [Combustion] 상태인 적에게 대상이 보유한 [Combustion] 횟수의 절반 만큼을 소모하여 ([Combustion] 위력 x 소모한 [Combustion] 횟수)만큼 추가 분노 피해를 입힘.(화상 횟수 최대 5 소모)\n\n불꽃의 편린 효과로 소모한 [Combustion] 횟수만큼, 다음 턴 동안 대상의 방어 레벨이 감소 (최대 3)."
+    },
+    {
+      "id": 9046,
+      "nameKo": "물부리",
+      "nameEn": "Cigarette Holder",
+      "descKo": "턴 시작 시, [Breath] 상태인 아군이 [ResultEnhancement] 1 얻음.\n\n[Breath] 횟수를 5 이상 보유한 아군의 경우, 효과가 강화되어 [ResultEnhancement] 2 얻음."
+    },
+    {
+      "id": 9047,
+      "nameKo": "가시 올가미",
+      "nameEn": "Barbed Lasso",
+      "descKo": "턴 종료 시, 모든 적에게 현재 속도만큼 [Burst] 위력을 부여.\n\n색욕 완전 공명을 발동하였다면 전투 시작 시, 무작위 적 하나에게 [Burst] 위력 3, [Burst] 횟수 3 부여."
+    },
+    {
+      "id": 9048,
+      "nameKo": "녹슨 커터 나이프",
+      "nameEn": "Rusted Cutting Knife",
+      "descKo": "흐트러짐 상태가 아닌 적에게 스킬 효과로 [Laceration] 위력 또는 특수 출혈을 부여할 때마다 대상에게 [Laceration] 위력 1, [Laceration] 횟수 1 부여.\n\n색욕 속성 스킬을 사용할 경우, 효과가 강화되어 [Laceration] 위력 3, [Laceration] 횟수 1 부여."
+    },
+    {
+      "id": 9049,
+      "nameKo": "가시밭길",
+      "nameEn": "Thorny Path",
+      "descKo": "[Sinking] 위력 또는 특수 침잠을 부여하는 스킬을 사용하여 적에게 적중 시 체력 피해를 입혔다면, 턴 종료 시 대상에게 [Sinking] 위력 3, [Sinking] 횟수 2 부여 (동일한 적에게는 턴 당 1회 발동).\n\n우울 또는 색욕 완전 공명을 발동하였다면 전투 시작 시, 모든 적(환상체일 경우, 무작위 부위 하나)에게 [Sinking] 위력 2, [Sinking] 횟수 3 부여."
+    },
+    {
+      "id": 9050,
+      "nameKo": "붉게 물든 목화",
+      "nameEn": "Red-stained Gossypium",
+      "descKo": "스테이지 첫 턴 시작 시, 모든 적(환상체일 경우, 모든 부위)에게 [Laceration] 위력 1, [Laceration] 횟수 15 부여.\n\n턴 시작 시 [Laceration] 상태인 적의 공격 레벨과 방어 레벨이 이번 턴 동안 ([Laceration] 위력 / 3)만큼 감소 ([Laceration] 위력 30 스택 시, 효과 최대)."
+    },
+    {
+      "id": 9051,
+      "nameKo": "돌무덤",
+      "nameEn": "Stone Tomb",
+      "descKo": "아군이 스킬 효과로 획득하는 [Breath] 위력 수치가 1.5배로 적용.\n\n아군이 나태 속성 스킬을 사용하여 적을 처치하였다면, 다음 턴 시작 시 [Breath] 위력 2, [Breath] 횟수 2 얻음 (턴 당 1회)."
+    },
+    {
+      "id": 9052,
+      "nameKo": "휴대용 전지 소켓",
+      "nameEn": "Portable Battery Socket",
+      "descKo": "턴 시작 시, 무작위 아군 둘이 [Charge] 횟수 2 증가 (스킬을 사용하여 [Charge] 횟수 또는 특수 충전을 획득하는 인격을 우선으로 지정).\n\n나태 완전 공명을 발동하였다면 전투 시작 시, 무작위 아군 중 한 명이 [Charge] 횟수 3 증가."
+    },
+    {
+      "id": 9053,
+      "nameKo": "먼지에서 먼지로",
+      "nameEn": "Dust to Dust",
+      "descKo": "웨이브 첫 턴 시작 시, 모든 적(환상체일 경우, 무작위 부위 하나)에게 [Combustion] 위력 5, [Combustion] 횟수 3 부여.\n\n나태 완전 공명을 발동하였다면 전투 시작 시, 모든 적(환상체일 경우, 무작위 부위 하나)에게 [Combustion] 위력 3, [Combustion] 횟수 2 부여."
+    },
+    {
+      "id": 9054,
+      "nameKo": "녹아내린 시계태엽",
+      "nameEn": "Melted Spring",
+      "descKo": "턴 시작 시 [Sinking] 상태인 적의 공격 레벨과 방어 레벨이 이번 턴 동안 3만큼 감소."
+    },
+    {
+      "id": 9055,
+      "nameKo": "폭우",
+      "nameEn": "Downpour",
+      "descKo": "턴 시작 시, 모든 적(환상체일 경우, 모든 부위)에게 [Vibration] 위력을 (현재 턴 x 2) 부여, [Vibration] 횟수 2 부여.\n\n턴 종료 시, 모든 적(환상체일 경우, 모든 부위)에게 [VibrationExplosion] 효과 부여."
+    },
+    {
+      "id": 9056,
+      "nameKo": "네잎클로버",
+      "nameEn": "Four-leaf Clover",
+      "descKo": "전투 시작 단계에서 [Breath] 상태인 아군이 적에게 치명타 공격 적중 시, 다음 턴 시작 시 [Breath] 위력 5 얻고 [Breath] 횟수 2 증가 (턴 당 1회 발동).\n\n탐식 속성 스킬을 사용할 경우, 효과가 강화되어 다음 턴 시작 시 [Breath] 위력 7 얻고 [Breath] 횟수 3 증가."
+    },
+    {
+      "id": 9057,
+      "nameKo": "야간투시경",
+      "nameEn": "Nightvision Goggles",
+      "descKo": "턴 시작 시, [Charge] 횟수가 15 이상인 인격이 있을 경우 발동. (특수 충전을 포함)\n\n전투 시작 시, 해당 인격이 [Charge] 횟수를 3 소모하고 이번 턴 동안 공격 레벨이 5 증가."
+    },
+    {
+      "id": 9058,
+      "nameKo": "디스크 파편",
+      "nameEn": "Disk Fragment",
+      "descKo": "턴 시작 시, 이전 턴에 사용한 탐식 속성 이외의 E.G.O 스킬 횟수 만큼 무작위 E.G.O 자원 +1.\n\n탐식 속성 E.G.O 스킬을 사용할 경우, 효과가 강화되어 사용한 탐식 속성 E.G.O 스킬 횟수 만큼 무작위 E.G.O 자원 +3."
+    },
+    {
+      "id": 9059,
+      "nameKo": "한겨울 밤의 악몽",
+      "nameEn": "Midwinter Nightmare",
+      "descKo": "스킬을 사용하여 적에게 적중 시 체력 피해를 입혔다면, 대상에게 [Sinking] 위력 3 부여.\n\n탐식 속성 스킬을 사용할 경우, 효과가 강화되어 대상에게 [Sinking] 위력 5 부여."
+    },
+    {
+      "id": 9060,
+      "nameKo": "쾌감",
+      "nameEn": "Thrill",
+      "descKo": "턴 시작 시, 적 전체(환상체일 경우, 모든 부위)에게 [Burst] 위력 3, [Burst] 횟수 3 부여.\n\n턴 종료 시, 모든 적(환상체일 경우, 모든 부위)이 (파열 위력 x 파열 횟수)만큼 탐식 피해를 입음. (파열 횟수 최대 5까지 적용)"
+    },
+    {
+      "id": 9061,
+      "nameKo": "유골 부스러기",
+      "nameEn": "Skeletal Crumbs",
+      "descKo": "전투 시작 단계에서 [Sinking] 상태인 적에게 가하는 피해량 +12.5%, 대상에게 받는 피해량 -12.5%.\n\n우울 속성 공격 스킬을 보유한 아군은 효과가 강화되어, [Sinking] 상태인 적에게 가하는 피해량 +20%, 대상에게 받는 피해량 -20%."
+    },
+    {
+      "id": 9062,
+      "nameKo": "이력서",
+      "nameEn": "Curriculum Vitae",
+      "descKo": "턴 종료 시, [Charge] 횟수와 특수 충전을 합하여 7 이상 보유한 아군이 다음 턴에 [Agility] 1 얻음.\n\n우울 속성 공격 스킬을 보유한 아군의 경우, 효과가 강화되어 다음 턴에 [Agility] 2, [ResultEnhancement] 1 얻음."
+    },
+    {
+      "id": 9063,
+      "nameKo": "추억의 펜던트",
+      "nameEn": "Pendant of Nostalgia",
+      "descKo": "전투 시작 시, 무작위 아군 하나가 [Breath] 위력 3 얻음 (공격 스킬을 사용하여 [Breath] 횟수를 획득하는 인격을 우선으로 지정).\n\n우울 속성 공격 스킬을 보유한 아군에게 우선으로 적용되며, 이 경우에는 [Breath] 위력 3 얻고 [Breath] 횟수 2 증가."
+    },
+    {
+      "id": 9064,
+      "nameKo": "부서진 리볼버",
+      "nameEn": "Broken Revolver",
+      "descKo": "턴 시작 시, [Burst] 상태인 적(환상체일 경우, 부위)의 공격 레벨과 방어 레벨이 이번 턴 동안 2만큼 감소."
+    },
+    {
+      "id": 9065,
+      "nameKo": "미적 감각",
+      "nameEn": "Artistic Sense",
+      "descKo": "정신력 감소로 인하여 부정적 효과(사기저하, 패닉)를 얻은 적에게 입히는 피해량 35% 증가.\n\n[Sinking] 위력을 부여하거나 횟수를 증가시키는 스킬일 경우, 추가로 피해량 10% 증가 (특수 <noparse>침잠</noparse> 포함)\n\n정신력이 없는 적에게 [Sinking] 효과가 적용될 경우, 우울 속성 피해를 입히는 대신 이를 포함한 죄악 속성 중 가장 효과적인 속성 피해로 변경."
+    },
+    {
+      "id": 9066,
+      "nameKo": "네뷸라이저",
+      "nameEn": "Nebulizer",
+      "descKo": "스테이지 첫 턴 시작 시, 모든 아군이 [Breath] 위력 4 얻고 [Breath] 횟수 4 증가.\n\n오만 완전 공명을 발동하였다면 전투 시작 시, 모든 아군이 [Breath] 위력 2 얻고 [Breath] 횟수 2 증가.\n- [중첩 발동 불가] 흉통 료슈 E.G.O의 패시브 「숨」 발동 시, 이 효과가 발동하지 않음"
+    },
+    {
+      "id": 9067,
+      "nameKo": "특별 계약",
+      "nameEn": "Special Contract",
+      "descKo": "전투 중 스킬을 사용하여 피해를 입힐 때 적이 흐트러질 경우, 대상의 최대 체력 33%만큼 (환상체일 경우, 해당 부위) 고정 체력 피해를 입히고 다음 턴에 [Vulnerable] 2 부여 (전투 당 1회 발동)."
+    },
+    {
+      "id": 9068,
+      "nameKo": "성대한 환대",
+      "nameEn": "Grand Welcome",
+      "descKo": "스테이지 시작 시, 오만 속성 E.G.O 자원 +5.\n\n적 사망 시, 오만 속성 E.G.O 자원 +2, 나머지 속성의 E.G.O 자원 중 무작위 2종 +1."
+    },
+    {
+      "id": 9069,
+      "nameKo": "손목 보호대",
+      "nameEn": "Wrist Guards",
+      "descKo": "턴 시작 시, [Charge] 횟수와 특수 충전을 합하여 5 이상 보유한 아군이 [AttackDmgUp] 1 얻음.\n\n오만 속성 공격 스킬을 보유한 아군의 경우, 효과가 강화되어 [AttackDmgUp] 2 얻음."
+    },
+    {
+      "id": 9070,
+      "nameKo": "명경지수",
+      "nameEn": "Clear Mirror, Calm Water",
+      "descKo": "아군이 치명타로 가하는 피해량이 1.2배에서 1.7배로 증가.\n\n치명타가 발생하여 [Breath] 횟수를 소모하였을 경우, 해당 인격이 다음 턴에 [AttackUp] 10 얻음 (인격 별로 턴 당 1회 발동)."
+    },
+    {
+      "id": 9071,
+      "nameKo": "그을린 원반",
+      "nameEn": "Charred Disk",
+      "descKo": "[Combustion] 상태인 적이 사망하였을 경우(환상체일 경우, 본체 사망 시), 남은 [Combustion] 위력 수치의 절반만큼을 다음 턴 시작 시 [Combustion] 위력 수치가 제일 적은 적 중 하나에게 부여.\n\n턴 시작 시 [Combustion] 상태인 적에게 이번 턴 동안 공격 레벨 감소 4 부여."
+    },
+    {
+      "id": 9072,
+      "nameKo": "피뢰침",
+      "nameEn": "Lightning Rod",
+      "descKo": "스테이지 시작 시, 모든 아군의 [Charge] 횟수 3 증가.\n\n질투 속성 공격 스킬을 보유하고 있는 아군이 전투에 둘 이상 참여한 경우, 효과가 강화되어 모든 아군의 [Charge] 횟수 5 증가."
+    },
+    {
+      "id": 9073,
+      "nameKo": "엔도르핀 키트",
+      "nameEn": "Endorphin Kit",
+      "descKo": "스킬 효과로 [Breath] 위력을 획득할 때마다 대상이 [Breath] 위력 1, [Breath] 횟수 1 얻음.\n\n질투 속성 스킬을 사용할 경우, 효과가 강화되어 [Breath] 위력 2, [Breath] 횟수 2 얻음."
+    },
+    {
+      "id": 9074,
+      "nameKo": "머리 없는 초상화",
+      "nameEn": "Headless Portrait",
+      "descKo": "전투 시작 시, 정신력이 0 미만인 모든 적(환상체일 경우, 무작위 부위 하나)에게 [Sinking] 위력 2 부여.\n\n질투 속성 스킬을 사용할 때마다 다음 턴에 모든 적(환상체일 경우, 무작위 부위 하나)에게 [Sinking] 위력 1 나누어 부여."
+    },
+    {
+      "id": 9075,
+      "nameKo": "충전식 장갑",
+      "nameEn": "Charge-type Gloves",
+      "descKo": "[Charge] 횟수 최대치 +10.\n\n스테이지 시작 시, 모든 아군의 [Charge] 횟수 5 증가.\n\n턴 시작 시, 모든 아군의 [Charge] 횟수 2 증가.\n\n[1번 편성 전용 효과] 스테이지 시작시, [ChoSuperCharge] 1 얻음"
+    },
+    {
+      "id": 9076,
+      "nameKo": "휴대용 구급상자",
+      "nameEn": "First-aid Kit",
+      "descKo": "턴 시작 시, 체력이 50% 이하인 아군 한 명의 체력을 최대 체력의 25%만큼 회복 (단, 사망 시에는 발동하지 않으며 전투 당 1회 발동)."
+    },
+    {
+      "id": 9077,
+      "nameKo": "진통제",
+      "nameEn": "Painkiller",
+      "descKo": "턴 시작 시 흐트러짐 상태인 아군이 있을 경우, 최대 체력의 12.5%만큼 회복하고 이번 턴 동안 [Protection] 3 얻음."
+    },
+    {
+      "id": 9078,
+      "nameKo": "게걸스러운 망치",
+      "nameEn": "Voracious Hammer",
+      "descKo": "전투 승리 시, (사망한 적의 수 x 3)만큼 코스트 획득."
+    },
+    {
+      "id": 9079,
+      "nameKo": "황금색 항아리",
+      "nameEn": "Golden Urn",
+      "descKo": "전투 승리 시 획득하는 코스트 20% 증가 (시작 버프, 다른 E.G.O 기프트의 영향을 받지 않음)."
+    },
+    {
+      "id": 9080,
+      "nameKo": "생존의 이정표",
+      "nameEn": "Milepost of Survival",
+      "descKo": "층 보스 클리어 시, (80 + 해당 전투에 참여한 인격 수 x 5)만큼 코스트 추가로 획득 (전투 클리어 시 코스트 증가 효과는 적용되지 않음)."
+    },
+    {
+      "id": 9081,
+      "nameKo": "믿음",
+      "nameEn": "Faith",
+      "descKo": "더하기 코인을 굴리는 스킬을 사용할 경우, 다음 턴 시작 시 해당 아군의 정신력이 최댓값으로 적용 (침식된 대상은 적용되지 않음)."
+    },
+    {
+      "id": 9082,
+      "nameKo": "인연 조각",
+      "nameEn": "Piece of Relationship",
+      "descKo": "획득 시, 편성 인격의 레벨 5 증가."
+    },
+    {
+      "id": 9083,
+      "nameKo": "달의 기억",
+      "nameEn": "Lunar Memory",
+      "descKo": "모든 적(환상체일 경우, 모든 부위)의 물리 내성과 속성 내성이 취약으로 변경됨."
+    },
+    {
+      "id": 9084,
+      "nameKo": "오래된 조각상",
+      "nameEn": "Ancient Effigy",
+      "descKo": "턴 시작 시, 속도가 제일 빠른 아군 중 하나를 지정하고 다음 턴에 대상에게 [Agility] 5 부여\n\n다음 턴 시작 시, 오래된 조각상 효과를 받는 아군을 제외한 나머지 아군 중 속도가 제일 빠른 아군 하나를 지정하여 기프트 효과를 다시 적용 (대상으로 지정할 다른 아군이 없을 경우, 효과 소멸)\n\n자신의 속도가 10 이상이면, 대상과의 (속도 차이/2)만큼 <noparse>공격 레벨 증가</noparse> (최대 5, 소수점 버림)"
+    },
+    {
+      "id": 9085,
+      "nameKo": "비밀 유지 서약서",
+      "nameEn": "Non-disclosure Agreement",
+      "descKo": "턴 시작 시, 무작위 아군 하나의 가하는 피해량이 10% 증가, 최대 체력의 49%만큼의 보호막 부여 (비밀 유지 서약서 효과 해제 전까지 유지)\n\n해당 아군이 스킬을 사용하여 적에게 적중 시 체력 피해를 줄 때마다 가하는 피해량이 10%씩 증가하여 최대 40%까지 증가\n\n대상이 체력 피해를 받을 경우 해당 기프트의 효과가 해제되고 다음 턴 시작 시, 다시 무작위 다른 아군 하나에게 기프트 효과를 다시 적용 (증가한 피해량 효과만큼 적용, 대상으로 지정할 다른 아군이 없을 경우, 효과 소멸)"
+    },
+    {
+      "id": 9086,
+      "nameKo": "잔향",
+      "nameEn": "Reverberation",
+      "descKo": "턴 종료 시, [Vibration] 위력을 10 이상 보유한 적(환상체일 경우, 해당 부위)에게 다음 턴에 [Binding] 2 부여. 대상이 [Vibration] 위력을 20 이상 보유한 경우, 효과가 강화되어 [Binding] 2, [Paralysis] 1 부여."
+    },
+    {
+      "id": 9087,
+      "nameKo": "타오르는 지성",
+      "nameEn": "Burning Intellect",
+      "descKo": "[Combustion] 효과로 적을 처치하였다면 다음 턴 시작 시, [Combustion] 위력을 부여하는 스킬을 보유한 아군 인격 둘이 [AttackDmgUp] 1 얻음."
+    },
+    {
+      "id": 9088,
+      "nameKo": "진혼",
+      "nameEn": "Soothe the Dead",
+      "descKo": "턴 시작 시, [Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n턴 시작 시, 모든 적(환상체일 경우, 모든 부위)의 [Combustion] 횟수가 6 증가하고 [Combustion] 위력 15를 무작위로 나누어 부여. (웨이브 당 최대 1회)\n\n[Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 더하기 코인 스킬의 최종 위력 +1, 코인 위력 +1, [Combustion] 위력 부여 값 +1, [Combustion] 횟수 부여 값 +1.\n- 빼기 코인 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)\n\n[Combustion] 위력, 횟수, 특수 화상을 부여하는 스킬로 합 승리 시, (남은 코인 수 + 1)만큼 대상 적에게 [Combustion] 위력을 부여"
+    },
+    {
+      "id": 9089,
+      "nameKo": "녹슨 입마개",
+      "nameEn": "Rusted Muzzle",
+      "descKo": "스킬을 사용하여 적에게 적중 시 12 이상의 체력 피해를 입혔다면, 대상에게 [Laceration] 위력 2 부여.\n\n참격 스킬을 사용할 경우, 효과가 강화되어 [Laceration] 위력 4 부여."
+    },
+    {
+      "id": 9090,
+      "nameKo": "피안개",
+      "nameEn": "Bloody Mist",
+      "descKo": "턴 시작 시, [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n아군이 스킬 효과로 적에게 부여하는 [Laceration] 위력과 [Laceration] 횟수가 2배로 적용.\n\n턴 시작 시 편성 순서가 제일 빠른 인격의 [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 더하기 코인 스킬의 코인 위력 +2, 피해량 +100%.\n- 빼기 코인 스킬일 경우, 코인 위력 대신 기본 위력 +(8/코인 수) (최소 1, 소수점 버림)\n해당 캐릭터가 공격하거나, 합을 진행한 적이 사망했으면, 사망한 적의 남은 [Laceration] 위력을 모든 적에게 무작위로 나눠서 부여. (집중 전투인 경우, 부위로 판정)\n\n[Laceration] 위력, 횟수 또는 특수 출혈을 부여하는 더하기 코인 스킬의 코인 위력 +1, 피해량 +30%\n- 빼기 코인 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)"
+    },
+    {
+      "id": 9091,
+      "nameKo": "진실의 종",
+      "nameEn": "Bell of Truth",
+      "descKo": "[VibrationExplosion]이 적용된 적에게 이번 턴에 [Vulnerable] 1 부여  (공격 스킬을 사용하여 진동 폭발 부여 시, 스킬 당 최대 1회)."
+    },
+    {
+      "id": 9092,
+      "nameKo": "연성진동",
+      "nameEn": "Coupled Oscillation",
+      "descKo": "턴 시작 시, [Vibration] 위력, [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n턴 시작 시, 적 전체(환상체일 경우, 모든 부위)에게 [Vibration] 위력 5, [Vibration] 횟수 5 부여. (웨이브 당 최대 1회)\n\n[VibrationExplosion]이 적용된 적에게 이번 턴과 다음 턴에 [Vibration] 위력 5, [Vulnerable] 2 부여 (공격 스킬을 사용하여 [VibrationExplosion] 부여 시, 스킬 당 최대 1회).\n\n이번 턴에 대상에게 [VibrationExplosion]을 3회 부여하였을 경우, 다음 턴 시작 시 대상을 흐트러뜨리고 현재 체력 기준 66%, 33%에 새로운 흐트러짐 구간 추가 (전투 당 1회 발동).\n\n[Switch_Vibration], [FusionVibration] 시 [Vulnerable] 1 부여 (턴 당 최대 3회)"
+    },
+    {
+      "id": 9093,
+      "nameKo": "형광색 램프",
+      "nameEn": "Fluorescent Lamp",
+      "descKo": "턴 종료 시 [Burst] 상태인 적의 수(환상체일 경우, 모든 부위)+1만큼, 다음 턴에 무작위 아군 하나에게 [AttackDmgUp] 1, [Agility] 1 효과 중 하나를 부여."
+    },
+    {
+      "id": 9094,
+      "nameKo": "황홀경",
+      "nameEn": "Enrapturing Trance",
+      "descKo": "턴 시작 시, [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n스킬을 사용하여 적에게 적중 시, 대상에게 [Burst] 위력 5 부여\n- [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬이면, 추가로 [Burst] 위력 3 부여, [Burst] 횟수 1 증가 (스킬당 1회)\n\n전투 중 적의 [Burst] 횟수가 1 아래로 떨어질 때, [Burst] 횟수 대신 [Burst] 위력 10을 소모 ([Burst] 위력이 10 미만이 될 경우, 효과 종료)\n\n대상의 [Burst] 횟수가 3 미만이면, [Burst] 횟수를 부여할 때 부여량 +1 (전투 당 3회)"
+    },
+    {
+      "id": 9095,
+      "nameKo": "고장난 나침반",
+      "nameEn": "Broken Compass",
+      "descKo": "웨이브 첫 턴 시작 시, 모든 적(환상체일 경우, 모든 부위)에게 [Sinking] 횟수 (5+등장한 적의 수x3)만큼 무작위로 나누어 부여 (환상체일 경우, 적 숫자는 본체 하나로 계산)."
+    },
+    {
+      "id": 9096,
+      "nameKo": "검은 악보",
+      "nameEn": "Black Sheet Music",
+      "descKo": "턴 시작 시, [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n스킬을 사용하여 적에게 적중 시, 대상에게 [Sinking] 위력 5 부여.\n\n턴 시작 시, 모든 적 또는 부위가 각자 직전 턴에 피격을 받아 소모한 [Sinking] 횟수의 절반만큼 [Sinking] 횟수를 다시 얻음.\n\n기본 공격 스킬 적중시, (대상의 [Sinking] 위력/10)만큼 우울 속성 피해 (최소 피해 1)\n\n공격 스킬 적중 시, 대상의 0 미만의 정신력 1 당 스킬 피해량 +1%.\n- 대상이 패닉 상태면, 대신 스킬 피해량 +50%\n- 정신력이 없는 대상이면, 대상이 보유한 [Sinking] 위력 2 당 스킬 피해량 +1%. 침잠 위력이 90 이상이면, 대신 스킬 피해량 +50%"
+    },
+    {
+      "id": 9097,
+      "nameKo": "장식된 편자",
+      "nameEn": "Ornamental Horseshoe",
+      "descKo": "턴 시작 시, [Breath] 위력을 보유하지 않은 무작위 아군 하나에게 [Breath] 위력 2 부여.\n\n모든 아군이 [Breath] 상태일 경우, 효과가 변경되어 모든 아군에게 [Breath] 횟수 1 부여."
+    },
+    {
+      "id": 9098,
+      "nameKo": "복주머니",
+      "nameEn": "Lucky Pouch",
+      "descKo": "턴 시작 시, [Breath] 위력 또는 [Breath] 횟수를 부여하거나 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n전투 시작 단계에서 [Breath] 상태인 무작위 아군이 스킬을 사용하여 적에게 치명타 피해를 입힐 경우, 다음 턴 시작 시 모든 아군이 [Breath] 위력 7 얻고 [Breath] 횟수 7 증가 (턴 당 1회 발동).\n\n스킬을 사용(E.G.O 스킬 제외)하여 [Breath] 위력 또는 [Breath] 횟수를 부여하거나 획득하는 인격이 사용하는 스킬 3의 최종 위력 +3, 더하기 코인 위력 +(12/코인 수), 피해량 +(50/코인 수)%.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 최종 위력 +(12/코인수) (최소 1, 소수점 버림)\n\n전투 시작 시, 무작위 아군 하나가 [Breath] 위력 3 얻음 (공격 스킬을 사용하여 [Breath] 위력 또는 [Breath] 횟수를 부여하거나 획득하는 인격을 우선으로 지정). 우울 속성 공격 스킬을 보유한 아군에게 우선으로 적용되며, 이 경우에는 [Breath] 위력 3 얻고 [Breath] 횟수 2 증가."
+    },
+    {
+      "id": 9099,
+      "nameKo": "물리 간섭 보호장",
+      "nameEn": "Material Interference Force Field",
+      "descKo": "웨이브 첫 턴 시작 시, 모든 아군이 [ChargeForceField] 3 얻음."
+    },
+    {
+      "id": 9100,
+      "nameKo": "제 1종 영구기관",
+      "nameEn": "T-1 Perpetual Motion Machine",
+      "descKo": "턴 시작 시, [Charge] 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n턴 시작 시, 모든 아군이 [ChargeForceField] 7 얻음. (웨이브 당 최대 1회)\n\n턴 시작 시, 아군이 ([Charge] 횟수/5+1)만큼 [AttackDmgUp]를 얻음. (최대 9. 올림하여 처리. 특수 충전을 포함)\n\n각 인격마다 (이번 전투 동안 공격 스킬을 사용하여 누적 소모한 [Charge] 횟수/4)만큼 턴 시작 시, 공격 레벨 증가 얻음. ([Charge] 횟수 40 소모 시, 효과 최대)\n\n각 인격마다 [Charge] 횟수를 10 소모할 때마다 [Charge] 1 얻음. (전투당 인격별로 5회, 위력 고정인 특수 충전 제외)\n\n턴 시작시, 모든 아군이 자신의 [Charge] 위력 2 당 [Enhancement] 1 얻음 (최대 3)"
+    },
+    {
+      "id": 9101,
+      "nameKo": "융해된 파라핀",
+      "nameEn": "Melted Paraffin",
+      "descKo": "[Combustion] 위력, [Combustion] 횟수, 특수 화상을 부여하는 스킬을 사용하여 합 승리 시, (남은 코인 수/2)만큼 대상 적에게 [Combustion] 위력 부여"
+    },
+    {
+      "id": 9102,
+      "nameKo": "편광",
+      "nameEn": "Polarization",
+      "descKo": "아군이 대상보다 정신력이 30 이상 높을 경우, [Combustion] 위력 또는 [Combustion] 횟수 또는 특수 화상을 부여하는 스킬로 입히는 피해량 +7.5% (정신력이 없는 적의 경우에는 0으로 계산)"
+    },
+    {
+      "id": 9103,
+      "nameKo": "울화통",
+      "nameEn": "Pain of Stifled Rage",
+      "descKo": "[Combustion] 또는 특수 화상에 걸린 적에게 스킬 효과로 [Combustion] 위력이나 횟수 또는 특수 화상을 부여할 경우, 다음 턴에 [Agility] 1 얻음. (스킬 당 1회, 턴 당 최대 2회)\n\n[Agility]을 이미 보유한 경우, 효과가 강화되어 [Agility] 1, [AttackUp] 2 얻음."
+    },
+    {
+      "id": 9104,
+      "nameKo": "불빛꽃",
+      "nameEn": "Ardent Flower",
+      "descKo": "분노 공명이 3 이상이면 [Combustion] 위력, 횟수 또는 특수 화상을 부여하는 스킬의 합 위력 +1\n- 분노 완전 공명 3 이상이거나 분노 공명이 6 이상이면, 대신 합 위력 +2\n\n[편성 1번, 2번 인격 전용 효과]\n\n아군이 적을 공격할 때 대상의 남은 체력이 최대 체력의 (보유한 [Combustion] 위력)% 이하일 경우 (환상체일 경우, 본체 체력으로 계산), [Combustion] 위력 또는 [Combustion] 횟수 또는 특수 화상을 부여하는 공격 스킬로 입히는 피해량 +50%"
+    },
+    {
+      "id": 9105,
+      "nameKo": "업화 조각",
+      "nameEn": "Fragment of Hellfire",
+      "descKo": "[Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 E.G.O 스킬 사용 시 발동\n\n소모하는 (분노 E.G.O 자원 +나머지 E.G.O 자원의 합/3)만큼 최종 위력이 증가, 피해량 +50%\n\n분노 속성 E.G.O 스킬의 경우, 효과가 강화되어 공격 시작 전에 [Combustion] 횟수를 추가로 부여(E.G.O 등급에 비례하며 ZAYIN의 경우 2, 등급이 오를수록 +1)하고 피해량 +(공격 가중치/공격 대상 수x20)%"
+    },
+    {
+      "id": 9106,
+      "nameKo": "억류된 찬송",
+      "nameEn": "Arrested Hymn",
+      "descKo": "전투 시작 시 모든 적(환상체일 경우, 모든 부위)이 [Laceration]에 걸린 경우, 다음 턴에 모든 아군이 [Agility] 1 얻음."
+    },
+    {
+      "id": 9107,
+      "nameKo": "옭아맨 타래",
+      "nameEn": "Tangled Bundle",
+      "descKo": "속도가 제일 빠른 아군이 [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬을 사용하여 적에게 피해를 입힐 경우, 피해량 +12.5%."
+    },
+    {
+      "id": 9108,
+      "nameKo": "경외심",
+      "nameEn": "Awe",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n[Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬 사용 시, 메인 공격 대상의 [Laceration] 횟수가 7 이상이면 피해량 +10%"
+    },
+    {
+      "id": 9109,
+      "nameKo": "안식처",
+      "nameEn": "Respite",
+      "descKo": "[Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬을 사용하여 합 승리 시 발동\n\n(남은 코인 수/2)만큼 대상에게 [Laceration] 횟수를 부여하고 다음 턴에 그 수치만큼 [AttackUp] 얻음\n\n코인 수가 2 이하인 스킬의 경우, 효과가 강화되어 그 수치가 (남은 코인 수+3)로 적용됨"
+    },
+    {
+      "id": 9110,
+      "nameKo": "매혹 조각",
+      "nameEn": "Fragment of Allurement",
+      "descKo": "[Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 E.G.O 스킬 사용 시 발동\n\n소모하는 (색욕 E.G.O 자원 +나머지 E.G.O 자원의 합/3)만큼 최종 위력이 증가, 피해량 +50%\n\n색욕 속성 E.G.O 스킬의 경우, 효과가 강화되어 공격 시작 전에 [Laceration] 횟수를 추가로 부여(E.G.O 등급에 비례하며 ZAYIN의 경우 2, 등급이 오를수록 +1)하고 대상이 보유한 [Laceration] 위력만큼 색욕 피해 추가로 입힘"
+    },
+    {
+      "id": 9111,
+      "nameKo": "생체 맹독 바이알",
+      "nameEn": "Bio-venom Vial",
+      "descKo": "[Vibration] 위력을 보유한 적이 사망할 경우, 대상이 보유한 ([Vibration] 위력과 [Vibration] 횟수의 합x0.5)만큼 다음 턴에 무작위 적 하나(환상체일 경우, 무작위 부위 하나)에게 나태 피해를 입힘"
+    },
+    {
+      "id": 9112,
+      "nameKo": "극독성 외피",
+      "nameEn": "Venomous Skin",
+      "descKo": "[Vibration] 위력 또는 [Vibration] 횟수를 부여하는 스킬(본인 또는 아군을 대상으로 하는 경우 포함)을 사용하여 합 승리 시, (남은 코인 수/2)만큼 대상 적에게 [Vibration] 위력 부여"
+    },
+    {
+      "id": 9113,
+      "nameKo": "시큼한 주향",
+      "nameEn": "Sour Liquor Aroma",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n[Vibration] 위력 또는 [Vibration] 횟수를 부여하는 스킬(본인 또는 아군을 대상으로 하는 경우 포함)의 공격 레벨 +2\n\n메인 공격 대상이 [Vibration] 상태이고 흐트러진 경우, 스킬로 가하는 피해량 +(흐트러짐 단계x7.5)%\n\n[Vibration] 위력 또는 [Vibration] 횟수를 부여하는 스킬로 적을 공격할 경우, 효과가 강화되어 피해량 +(흐트러짐 단계x15)%"
+    },
+    {
+      "id": 9114,
+      "nameKo": "거울 촉각 공감각",
+      "nameEn": "Mirror Tactile Synaesthesia",
+      "descKo": "아군이 [Vibration] 위력 또는 [Vibration] 횟수를 부여하는 공격 스킬(본인 또는 아군을 대상으로 하는 경우 포함)로 적을 흐트러뜨릴 경우 (E.G.O 스킬 제외), 다음 턴에 대상이 보유한 [Vibration] 위력의 1/3만큼을 다른 무작위 적들(환상체일 경우, 무작위 부위)에게 [Vibration] 위력을 나누어 부여함\n\n 해당 효과를 부여할 다른 적들이 없는 경우, 효과가 변경되어 다음 턴에 대상이 보유한 [Vibration] 위력이 1.5배로 증가"
+    },
+    {
+      "id": 9115,
+      "nameKo": "톱니바퀴 태엽",
+      "nameEn": "Clockwork Spring",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n[Vibration] 위력 또는 [Vibration] 횟수를 부여하는 스킬(본인 또는 아군을 대상으로 하는 경우 포함)의 합 위력 +1.\n\n[Vibration] 상태인 적에게 [Vibration] 위력 또는 [Vibration] 횟수를 부여하는 공격 스킬로 피해를 입힐 경우, 피해량 +(적이 보유한 [Vibration] 위력+5)% (E.G.O 스킬 제외).\n\n오만 속성 스킬일 경우, 효과가 강화되어 피해량 +(적이 보유한 [Vibration] 위력과 [Vibration] 횟수의 합+5)%"
+    },
+    {
+      "id": 9116,
+      "nameKo": "타성 조각",
+      "nameEn": "Fragment of Inertia",
+      "descKo": "[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 E.G.O 스킬 사용 시 발동\n\n소모하는 (나태 E.G.O 자원 +나머지 E.G.O 자원의 합/3)만큼 최종 위력이 증가, 피해량 +50%\n\n나태 속성 E.G.O 스킬의 경우, 효과가 강화되어 공격 시작 전에 [Vibration] 횟수를 추가로 부여(ZAYIN의 경우 2, 등급이 오를수록 +1)하고 피해량 +(대상이 보유한 [Vibration] 위력 x1.5)%"
+    },
+    {
+      "id": 9117,
+      "nameKo": "유연 화약",
+      "nameEn": "Smoking Gunpowder",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n턴 종료 시 이번 턴에 [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 한 번이라도 사용하였다면, 다음 턴에 [Agility] 1 얻음.\n\n자신의 속도가 6 이상이면, [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬의 피해량 +12.5%"
+    },
+    {
+      "id": 9118,
+      "nameKo": "뼈 말뚝",
+      "nameEn": "Bone Stake",
+      "descKo": "[Burst] 효과가 적이 보유한 보호막에 입히는 피해량 +100%"
+    },
+    {
+      "id": 9119,
+      "nameKo": "해진 우산",
+      "nameEn": "Ragged Umbrella",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 사용하여 합 승리 시, 대상 적에게 [Burst] 횟수 2 부여 (인격 별로 턴 당 1회).\n\n대상이 [Burst] 상태가 아닐 경우, 효과가 강화되어 [Burst] 위력 3, [Burst] 횟수 2 부여."
+    },
+    {
+      "id": 9120,
+      "nameKo": "죽음바라기",
+      "nameEn": "Deathseeker",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬의 합 위력 +1, 공격 레벨 +2, 피해량 +15% (E.G.O 스킬 제외).\n\n단일 코인 스킬일 경우, 효과가 강화되어 합 위력 +2, 공격 레벨 +2, 피해량 +40%."
+    },
+    {
+      "id": 9121,
+      "nameKo": "욕망 조각",
+      "nameEn": "Fragment of Desire",
+      "descKo": "[Burst] 위력 또는 [Burst] 횟수를 부여하는 E.G.O 스킬 사용 시 발동\n\n소모하는 (탐식 E.G.O 자원 +나머지 E.G.O 자원의 합/3)만큼 최종 위력이 증가, 피해량 +50%\n\n탐식 속성 E.G.O 스킬을 사용할 경우, E.G.O 등급에 비례하여 [Burst] 횟수를 추가로 부여하고 피해량 +(사용한 E.G.O 자원 종류의 수x15)% (ZAYIN의 경우 2, 등급이 오를수록 +1)."
+    },
+    {
+      "id": 9122,
+      "nameKo": "고목 함정",
+      "nameEn": "Eldtree Snare",
+      "descKo": "[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬의 피해량 +5% (E.G.O 스킬 제외).\n\n코인 수가 2개 이하인 경우, 효과가 강화되어 합 위력 +1, 피해량 +10%."
+    },
+    {
+      "id": 9123,
+      "nameKo": "넝마",
+      "nameEn": "Rags",
+      "descKo": "[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 합 승리 시 정신력 5를 추가로 회복(턴 당 1회)하고, 정신력이 최대일 경우에는 피해량 +7.5%.\n\n해당 인격이 빼기 코인 스킬(E.G.O 스킬 제외)을 사용할 경우, 효과가 변경되어 스킬 사용 시 정신력이 -15 이상일 경우에는 정신력이 -15로 감소하고 피해량 +(정신력 감소한 수치)%, 정신력이 -15 미만일 경우에는 피해량 +15%."
+    },
+    {
+      "id": 9124,
+      "nameKo": "장엄",
+      "nameEn": "Grandeur",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n[Sinking] 위력과 [Sinking] 횟수의 합이 10 이상인 적에게 [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬로 피해를 입힐 경우, 공격 종료 시 [Sinking] 위력 2, [Sinking] 횟수 2 부여 (인격별 턴 당 2회)\n집중 전투 방식의 전투 스테이지에서는 효과가 변경되어 [Sinking] 4, [Sinking] 횟수 2 부여 (인격별 턴 당 1회)"
+    },
+    {
+      "id": 9125,
+      "nameKo": "머나먼 별",
+      "nameEn": "Distant Star",
+      "descKo": "[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하거나 획득하는 기본 공격 스킬을 사용하여 적에게 적중 시, 대상이 보유한 [Sinking] 효과(특수 침잠을 포함)를 발동시킬 때마다 턴 종료 시 자신의 정신력 3 회복 (인격 별로 턴 당 2회).\n\n턴 시작 시 정신력이 45일 경우 효과가 변경되어, 기본 공격 스킬을 사용하여 적중 시 대상이 보유한 [Sinking] 효과(특수 침잠을 포함)를 발동시킬 때마다 대상 적에게 [Sinking] 횟수 2 부여 (인격 별로 턴 당 2회)"
+    },
+    {
+      "id": 9126,
+      "nameKo": "잠식 조각",
+      "nameEn": "Fragment of Decay",
+      "descKo": "[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 E.G.O 스킬 사용 시 발동\n\n소모하는 (우울 E.G.O 자원 +나머지 E.G.O 자원의 합/3)만큼 최종 위력이 증가, 피해량 +50%\n\n우울 속성 E.G.O 스킬의 경우, 효과가 강화되어 공격 시작 전에 [Sinking] 횟수를 추가로 부여(ZAYIN의 경우 2, 등급이 오를수록 +1)하고 피해량 +(E.G.O 스킬 사용 시 소모한 정신력x2.5)%."
+    },
+    {
+      "id": 9127,
+      "nameKo": "데블스 셰어",
+      "nameEn": "Devil's Share",
+      "descKo": "턴 종료 시, [Breath] 위력이 제일 높은 아군 하나와 [Breath] 횟수가 제일 높은 아군 하나에게 다음 턴에 [Agility] 1 부여. (같은 인격일 경우 중복 가능)\n\n색욕 속성 공격 스킬을 보유한 아군일 경우, 효과가 강화되어 [Agility] 2 부여 (E.G.O 스킬 제외)."
+    },
+    {
+      "id": 9128,
+      "nameKo": "녹빛 겉날개",
+      "nameEn": "Emerald Elytra",
+      "descKo": "웨이브 첫 턴 시작 시, 속도가 제일 빠른 아군 하나가 [Breath] 위력 3, [Breath] 횟수 2 얻음.\n\n질투 속성 공격 스킬을 보유한 아군일 경우, 효과가 강화되어 [Breath] 위력 4, [Breath] 횟수 3 얻음."
+    },
+    {
+      "id": 9129,
+      "nameKo": "낡은 목각 인형",
+      "nameEn": "Old Wooden Doll",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n적에게 치명타 피해를 입힐 때마다 다음 턴에 [DefenseDown] 1 부여 (인격 별로 턴 당 3회까지 부여 가능).\n[중첩 발동 불가] 홍적 돈키호테 E.G.O의 패시브 발동 시, 이 효과가 발동하지 않음."
+    },
+    {
+      "id": 9130,
+      "nameKo": "미련",
+      "nameEn": "Finifugality",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n턴 시작 시, [Breath] 위력과 [Breath] 횟수의 합이 10 이상인 아군이 합 위력 +1, [AttackDmgUp] 1 얻음.\n\n수치의 합이 20 이상인 경우, 효과가 강화되어 합 위력 +1, [AttackDmgUp] 3 얻음.\n\n수치의 합이 40 이상인 경우, 효과가 최대로 강화되어 합 위력 +2, [AttackDmgUp] 3 얻음."
+    },
+    {
+      "id": 9131,
+      "nameKo": "교만 조각",
+      "nameEn": "Fragment of Conceit",
+      "descKo": "[Breath] 위력 또는 [Breath] 횟수를 부여 또는 획득하는 E.G.O 스킬 사용 시 발동\n\n소모하는 (오만 E.G.O 자원 +나머지 E.G.O 자원의 합/3)만큼 최종 위력이 증가, 피해량 +50%\n\n오만 속성 E.G.O 스킬의 경우, 효과가 강화되어 공격 시작 전에 [Breath] 횟수를 추가로 획득(ZAYIN의 경우 2, 등급이 오를수록 +1)하고 피해량 +(소모한 E.G.O 자원의 합x8)%"
+    },
+    {
+      "id": 9132,
+      "nameKo": "무정전 전원장치",
+      "nameEn": "UPS System",
+      "descKo": "턴 종료 시 [Charge] 횟수가 3 미만인 경우에는 다음 턴 시작 시 [Charge] 횟수 3 증가. (특수 충전을 포함)\n\n턴 종료 시 [Charge] 횟수가 3 이상인 경우에는 다음 턴 시작 시 [AttackDmgUp] 1 얻음. (특수 충전을 포함)"
+    },
+    {
+      "id": 9133,
+      "nameKo": "제한 풀린 제세동기",
+      "nameEn": "Uncapped Defibrilator",
+      "descKo": "턴 종료 시, 이번 턴에 공격 스킬을 사용하여 소모한 [Charge] 횟수와 특수 충전의 합만큼 체력과 정신력을 회복.\n\n남은 체력이 최대 체력의 절반 이하일 경우, 회복되는 수치가 1.5배로 적용."
+    },
+    {
+      "id": 9134,
+      "nameKo": "순찰용 손전등",
+      "nameEn": "Patrolling Flashlight",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n턴 시작 시 효과 대상 인격이 [ChargeForceField] 2 얻음\n\n효과 적용 대상 인격이 [Charge] 횟수 또는 특수 충전을 획득하거나 소모하는 스킬을 보유하였다면, [ChargeForceField] 상태일 때 대상의 스킬 1 합 위력 +1, 피해량 +10%."
+    },
+    {
+      "id": 9135,
+      "nameKo": "모조발전기",
+      "nameEn": "Imitative Generator",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n턴 시작 시 [Charge] 횟수와 특수 충전(위력 고정)의 합이 10 이상인 경우 발동. \n\n[Charge] 횟수 또는 특수 충전(위력 고정)을 획득하거나 소모하는 스킬 3의 더하기 코인 위력 +1.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(4/코인 수). (최소 1, 소수점 버림)\n\n해당 스킬의 기본 위력이 5 미만일 경우 피해량 +25%, 기본 위력이 5 이상일 경우 더하기 코인 위력 추가로 +1.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(4/코인 수). (최소 1, 소수점 버림)\n\n※ 위력과 횟수를 함께 보유한 특수 충전은 충전 횟수로 계산됨"
+    },
+    {
+      "id": 9136,
+      "nameKo": "마찰 조각",
+      "nameEn": "Fragment of Friction",
+      "descKo": "[Charge] 횟수 또는 특수 충전(위력 고정)을 획득하거나 소모하는 E.G.O 스킬 사용 시 발동\n\n소모하는 (질투 E.G.O 자원 +나머지 E.G.O 자원/3)만큼 최종 위력이 증가, 피해량 +50%\n\n질투 속성 E.G.O 스킬의 경우, 효과가 강화되어 공격 시작 전에 [Charge] 횟수를 추가로 획득(ZAYIN의 경우 2, 등급이 오를수록 +1)하고 피해량 +(보유한 [Charge] 횟수와 특수 충전(위력 고정)의 합x5)% (최대 200%).※ 위력과 횟수를 함께 보유한 특수 충전은 충전 횟수로 계산됨"
+    },
+    {
+      "id": 9137,
+      "nameKo": "수술용 메스",
+      "nameEn": "Scalpel",
+      "descKo": "[편성 4번 인격 전용 효과]\n\n턴 종료 시, 참격 공격 스킬을 보유한 인격이 보유한 참격 공격 스킬의 수만큼 (동일한 스킬은 하나로 계산되며, E.G.O 스킬과 반격은 제외) 다음 턴에 [Agility]을 얻음."
+    },
+    {
+      "id": 9138,
+      "nameKo": "위장된 화평",
+      "nameEn": "Deceptive Accord",
+      "descKo": "[편성 5번 인격 전용 효과]\n\n공격 대상인 적과의 속도 차이가 3 이상인 경우, 참격 스킬 피해량 +15%."
+    },
+    {
+      "id": 9139,
+      "nameKo": "재단용 가위",
+      "nameEn": "Tailor's Scissors",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n코인 수가 2 이하인 참격 스킬(E.G.O 스킬 제외)의 합 위력 +1, 피해량 +10%.\n\n단일 코인 스킬인 경우, 효과가 강화되어 합 위력 +1, 피해량 +20%."
+    },
+    {
+      "id": 9140,
+      "nameKo": "결의",
+      "nameEn": "Resolution",
+      "descKo": "참격 스킬을 2개 이상 보유한 모든 아군이 이번 전투 동안 첫 턴에는 합 위력 +1, 두 번째 턴부터는 [Agility] 1 얻고 합 위력 +1.\n\n시 협회 소속 인격이 유지 또는 회복 가능한 최대 체력의 상한선이 75%로 고정되는 대신 받는 피해량과 자신이 받는 회복량이 50% 감소 (전투 진입 시 발동, E.G.O 기프트로 인한 회복 제외).\n\n시 협회 소속 인격이라면 매 턴 시작시마다 참격 위력 증가 1, 참격 피해량 증가 1 얻음. "
+    },
+    {
+      "id": 9141,
+      "nameKo": "선고의 순간",
+      "nameEn": "Moment of Sentencing",
+      "descKo": "[편성 3번, 4번 인격 전용 효과]\n\n일방 공격 시, 참격 스킬의 피해량 +10%\n\n합 승리 시, 참격 스킬의 피해량 +(40/남은 코인 수)%"
+    },
+    {
+      "id": 9142,
+      "nameKo": "잘려나간 기억",
+      "nameEn": "Sundered Memory",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n참격 공격 스킬의 기본 위력 +2, 더하기 코인 위력 +1, 빼기 코인 위력 -1 (E.G.O 스킬 포함).\n\n참격 공격 스킬을 사용하여 합 승리 시 피해량 +30%. 해당 스킬로 적중 시 자신의 잃은 체력 5%당 피해량 +5% (최대 20%) (E.G.O 스킬 제외)."
+    },
+    {
+      "id": 9143,
+      "nameKo": "목공용 대못",
+      "nameEn": "Carpenter's Nail",
+      "descKo": "[편성 4번 인격 전용 효과]\n\n관통 공격 스킬을 2개 이상 보유한 경우, 턴 시작 시 [PenetrateDamageUp] 1 얻음."
+    },
+    {
+      "id": 9144,
+      "nameKo": "축복이었던",
+      "nameEn": "Once, A Blessing",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n관통 스킬을 사용하여 적에게 적중 시, 다음 턴에 [Agility] 1, [PenetrateDamageUp] 1 얻음 (턴 당 1회).\n\n해당 스킬로 적 처치 시, 다음 턴에 [Agility] 1 추가로 얻음 (턴 당 1회)."
+    },
+    {
+      "id": 9145,
+      "nameKo": "찢어진 밴돌리어",
+      "nameEn": "Torn Bandolier",
+      "descKo": "관통 공격 스킬의 합 위력 +1\n\n[Bullet]을 소모하는 스킬의 피해량 +(40/코인 수)%\n\n[Bullet]을 전부 소모하였다면 다음 턴 시작 시, [Bullet] 2 얻음 (인격 별로 전투당 1회)"
+    },
+    {
+      "id": 9146,
+      "nameKo": "벼려진 가지",
+      "nameEn": "Keenbranch",
+      "descKo": "[편성 3번, 4번 인격 전용 효과]\n\n합 진행 시 합 위력 +1, 관통 스킬의 피해량 +20%.\n\n일방 공격 진행 시 관통 스킬의 피해량 +10%."
+    },
+    {
+      "id": 9147,
+      "nameKo": "구멍난 기억",
+      "nameEn": "Punctured Memory",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n관통 공격 스킬의 기본 위력 +2, 더하기 코인 위력 +1, 빼기 코인 위력 -1 (E.G.O 스킬 포함).\n\n관통 공격 스킬을 사용하여 합 승리 시 피해량 +15%, 해당 스킬로 적중 시 메인 공격 대상보다 속도가 빠르다면 피해량 +(메인 공격 대상과의 속도 차이x 2.5, 최대 35)% (E.G.O 스킬 제외)."
+    },
+    {
+      "id": 9148,
+      "nameKo": "동티",
+      "nameEn": "Burial Curse",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n타격 스킬 합 승리 시, 다음 턴에 [Agility] 1 얻음 (최대 2회).\n\n턴 종료 시, 이번 턴에 적에게 피해를 주지 못했다면 효과가 강화되어 다음 턴에 [Agility] 3 얻음."
+    },
+    {
+      "id": 9149,
+      "nameKo": "압박 붕대",
+      "nameEn": "Compression Bandage",
+      "descKo": "[편성 5번 인격 전용 효과]\n\n타격 스킬을 사용하여 적에게 적중 시, 3만큼 타격 피해를 추가로 입힘.\n\n우울 속성 공격 스킬일 경우, 효과가 강화되어 추가로 3만큼 체력을 회복."
+    },
+    {
+      "id": 9150,
+      "nameKo": "시간 굴레",
+      "nameEn": "Temporal Bridle",
+      "descKo": "턴 시작 시 타격 공격 스킬을 보유한 경우, [AttackUp] 1 얻음 (E.G.O 스킬 제외).\n\n타격 공격 스킬을 2개 이상 보유한 경우, 효과가 강화되어 [AttackUp] 1, [HitDamageUp] 1 얻음.\n\n빼기 코인을 사용하는 타격 공격 스킬을 2개 이상 보유한 경우, 효과가 더욱 강화되어 [AttackUp] 2, [HitDamageUp] 2 얻음."
+    },
+    {
+      "id": 9151,
+      "nameKo": "굳게 쥔 상",
+      "nameEn": "Clasped Sculpture",
+      "descKo": "[편성 3번, 4번 인격 전용 효과]\n\n타격 스킬의 합 종료 후에 코인이 2개 이상 남아있는 경우 피해량 +10%, 3개 이상 남아있을 경우 피해량 +20%, 4개 이상 남아있을 경우 피해량 +40%."
+    },
+    {
+      "id": 9152,
+      "nameKo": "바스라진 기억",
+      "nameEn": "Crushed Memory",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n타격 공격 스킬의 기본 위력 +2, 더하기 코인 위력 +1, 빼기 코인 위력 -1 (E.G.O 스킬 포함).\n\n타격 공격 스킬을 사용하여 합 승리 시 피해량 +20%. 해당 스킬로 적중 시 피해량 +(30/코인 수, 최소 10)% (E.G.O 스킬 제외)."
+    },
+    {
+      "id": 9153,
+      "nameKo": "오라클",
+      "nameEn": "Oracle",
+      "descKo": "턴 종료 시, 제일 많이 보유한 무작위 E.G.O 자원 하나를 제일 적게 보유한 무작위 E.G.O 자원 하나로 변경."
+    },
+    {
+      "id": 9154,
+      "nameKo": "강요된 무게",
+      "nameEn": "Imposed Weight",
+      "descKo": "턴 종료 시, 본인 외에 다른 아군이 없으면 다음 턴에 남은 체력의 5%를 소모하여 [Enhancement] 2 얻음 (체력이 25% 이하일 때 발동하지 않음).\n\n남은 체력이 50% 이하일 경우, 효과가 강화되어 [Enhancement] 3 얻음."
+    },
+    {
+      "id": 9155,
+      "nameKo": "만 년 동안 끓는 솥",
+      "nameEn": "Decamillennial Stewpot",
+      "descKo": "[Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 스킬의 합 위력 +1."
+    },
+    {
+      "id": 9156,
+      "nameKo": "만년 화롯불",
+      "nameEn": "Decamillennial Hearthflame",
+      "descKo": "턴 종료시, [Combustion] 횟수를 3 이상 보유한 적이 [Combustion]을 1회 더 발동함 ([Combustion] 횟수 1 감소)"
+    },
+    {
+      "id": 9157,
+      "nameKo": "요리 비법 전서",
+      "nameEn": "Secret Cookbook",
+      "descKo": "턴 시작 시, [Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 스킬의 최종 위력 +1\n\n[Combustion] 위력, 횟수, 특수 화상을 부여하는 스킬로 합 승리 시, (남은 코인 수/2+1)만큼 대상 적에게 [Combustion] 위력을 부여"
+    },
+    {
+      "id": 9158,
+      "nameKo": "훔쳐온 불꽃",
+      "nameEn": "Purloined Flame",
+      "descKo": "턴 시작 시, [Combustion] 및 특수 화상을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n스킬(E.G.O 스킬 포함) 적중 시 대상의 [Combustion] 횟수가 3 이상이면, 대상의 [Combustion]을 1회 발동함. ([Combustion] 횟수 1 감소, 스킬당 1회 발동)\n\n턴 종료시, [Combustion] 횟수를 3 이상 보유한 적이 [Combustion]을 1회 더 발동함 ([Combustion] 횟수 1 감소)\n\n[Combustion] 상태인 적이 사망하였을 경우(환상체일 경우, 본체 사망 시), 남은 [Combustion] 위력 수치만큼을 다음 턴 시작 시 [Combustion] 위력 수치가 제일 적은 적 중 하나에게 부여.\n\n턴 시작 시 [Combustion] 상태인 적에게 이번 턴 동안 [AttackDown] 4 부여\n\n[Combustion]을 보유한 적이 사망하였을 경우, 다음 턴 시작시, [Combustion] 부여 스킬을 보유한 아군 (사망한 적의 [Combustion] 위력/15)명이 [AttackDmgUp] 2 얻음. (턴 당 1회 발동)"
+    },
+    {
+      "id": 9159,
+      "nameKo": "밀라르카",
+      "nameEn": "Millarca",
+      "descKo": "[Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬의 합 위력 +1."
+    },
+    {
+      "id": 9160,
+      "nameKo": "찢어진 피주머니",
+      "nameEn": "Ruptured Blood Sac",
+      "descKo": "아군이 합 승리 시, 적의 [Laceration]을 1회 발동시키고, [Laceration] 횟수 1 감소 (턴 당 3회 발동)"
+    },
+    {
+      "id": 9161,
+      "nameKo": "치성",
+      "nameEn": "Devotion",
+      "descKo": "턴 시작 시, [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n속도가 가장 빠른 아군 1명의 [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 더하기 코인 스킬의 코인 위력 +1, 피해량 +50%\n- 빼기 코인 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)\n\n[Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬의 최종 위력 +1."
+    },
+    {
+      "id": 9162,
+      "nameKo": "출혈성 쇼크",
+      "nameEn": "Hemorrhagic Shock",
+      "descKo": "턴 시작 시, [Laceration] 및 특수 출혈을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n아군이 합 승리 시, 적의 [Laceration]을 1회 발동시키고, [Laceration] 횟수 1 감소 (아군 1명당 턴 당 1회)\n\n적이 [Laceration] 피해로 흐트러질 수 있으며, 적이 합 진행 중 [Laceration] 피해로 흐트러지면, 적의 남은 코인 수만큼 [Laceration]을 발동시키고, 발동한 횟수만큼 [Laceration] 횟수 감소 \n\n모든 적이 [Laceration]이 부여되어 있으면 방어 레벨 2 감소. 턴 종료 시 ([Laceration]이 발동한 횟수 X 2)만큼 다음 턴에 [DefenseDown]를 얻음 (최대 20)\n\n스킬 효과로 [Laceration] 위력 또는 특수 출혈을 부여할 때마다 대상에게 [Laceration] 위력 3, [Laceration] 횟수 1 부여"
+    },
+    {
+      "id": 9163,
+      "nameKo": "보석 진동자",
+      "nameEn": "Gemstone Oscillator",
+      "descKo": "[Vibration] 횟수를 소모한 스킬로 합 승리시, 대상에게 [Vibration]이 없다면 대상의 [Vibration] 횟수 2 증가.\n\n해당 공격 스킬을 포함하여 나태 공명 3 이상이면, 대신 대상의 [Vibration] 횟수 3 증가"
+    },
+    {
+      "id": 9164,
+      "nameKo": "흔들리는 술통",
+      "nameEn": "Wobbling Keg",
+      "descKo": "턴 시작 시, 자신의 [Vibration] 횟수가 8 이상이면 합 위력 +1\n\n자신의 [Vibration] 횟수를 소모하는 스킬로 적을 처치하거나 흐트러짐 상태로 만들었으면, (소모한 [Vibration] 횟수 / 4)만큼 자신의 [Vibration] 횟수 증가 (스킬당 1회)"
+    },
+    {
+      "id": 9165,
+      "nameKo": "감합된 톱니바퀴",
+      "nameEn": "Interlocked Cogs",
+      "descKo": "턴 시작 시, [Vibration] 위력, [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n이번 턴에 대상에게 [VibrationExplosion]을 6회 부여하였을 경우, 대상의 현재 체력 기준 0%에 새로운 흐트러짐 구간 추가 (전투 당 1회 발동).\n\n[Switch_Vibration], [FusionVibration] 시 [Vulnerable] 1 부여 (턴 당 최대 1회)"
+    },
+    {
+      "id": 9166,
+      "nameKo": "진원점",
+      "nameEn": "Epicenter",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수를 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외. 인격이 스스로 [Vibration] 횟수를 얻는 경우에는 발동 x)\n\n자신의 [Vibration] 횟수를 소모한 스킬로 합 승리시, 대상에게 [Vibration] 이 없다면 대상의 [Vibration] 횟수 3 증가\n\n턴 시작 시 합 위력이 (자신의 [Vibration] 횟수/5)만큼 증가. (최대 3)\n\n자신의 [Vibration] 횟수를 소모하는 스킬을 사용했을 때, 적 처치 혹은 흐트러짐 상태로 만들경우 (소모한 [Vibration] 횟수 / 2)만큼 자신의 [Vibration] 횟수 증가  (스킬당 1회)"
+    },
+    {
+      "id": 9167,
+      "nameKo": "무진팔방종",
+      "nameEn": "Omnivibro-octovecti-bell",
+      "descKo": "턴 시작 시, [Vibration] 위력, [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외. 인격이 스스로 [Vibration] 횟수를 얻는 경우에는 발동 x)\n\n[Vibration] 위력 또는 [Vibration] 횟수를 부여하거나 자신의 [Vibration] 횟수를 소모하는 스킬로 합 승리 시 남은 코인만큼 대상에게 [Vibration] 위력 부여. 자신의 진동 횟수 증가 (스킬당 자신의 진동 횟수 최대 3 증가). 대상에게 [Vibration]이 없으면, 대상의 [Vibration] 횟수 3 증가.\n\n턴 시작 시 [ParryingResultUp]를 1 + (자신의 [Vibration] 횟수/5)만큼 얻음. (최대 3)\n\n자신의 [Vibration] 횟수를 소모하는 스킬을 사용했을 때, 적 처치 혹은 흐트러짐 상태로 만들경우 (소모한 [Vibration] 횟수 / 2)만큼 자신의 [Vibration] 횟수 증가 (스킬당 1회)\n\n스킬의 피해량 +(자신이 소모한 [Vibration] 횟수 + 적이 보유한 [Vibration] 위력 + 5)% (E.G.O 스킬 제외, 최대 50%)\n대상에게 [VibrationNesting]이 있을 때, 그 대상에게 중첩되지 않은 유형의 [Vibration]으로 [Switch_Vibration], [FusionVibration]을 사용하면, 턴 종료 시 대상이 보유한 [VibrationNesting]을 다음 턴까지 연장함"
+    },
+    {
+      "id": 9168,
+      "nameKo": "종말의 파편",
+      "nameEn": "Shard of Apocalypse",
+      "descKo": "대상의 [Burst] 위력이 15 미만이면, [Burst] 위력 부여 시 추가 1 부여"
+    },
+    {
+      "id": 9169,
+      "nameKo": "가시오랏줄",
+      "nameEn": "Thorny Rope Cuffs",
+      "descKo": "턴 시작 시, [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n전투 중 적의 [Burst] 횟수가 1 아래로 떨어질 때, [Burst] 횟수 대신 [Burst] 위력 20을 소모 ([Burst]이 20 미만이 될 경우, 효과 종료)\n\n전투 중 적중 시 적의 [Burst] 횟수가 1인 경우, [Burst] 횟수를 부여할 때 부여량 +1 (전투 당 2회)"
+    },
+    {
+      "id": 9170,
+      "nameKo": "기괴한 석상",
+      "nameEn": "Eerie Effigy",
+      "descKo": "턴 시작 시, [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Burst] 효과가 적이 보유한 보호막에 입히는 피해량+100%\n대상의 [Burst] 위력이 15 미만이면, [Burst] 위력 부여 시 추가 2 부여\n\n스킬 효과로 인해 [Burst]을 부여하지 못하는 경우 더하기 코인 위력 + 1\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)"
+    },
+    {
+      "id": 9171,
+      "nameKo": "파탄",
+      "nameEn": "Ruin",
+      "descKo": "턴 시작 시, [Burst] 위력, [Burst] 횟수를 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Burst] 효과가 적이 보유한 보호막에 입히는 피해량 +150%\n\n턴 시작 시, [Burst] 상태인 적 또는 부위의 공격 레벨과 방어 레벨이 (3 + [Burst] 위력/2) 만큼 감소. (최대 6)\n\n스킬 효과로 [Burst] 위력, [Burst] 횟수를 부여할 때마다 대상에게 [Burst] 위력 2, [Burst] 횟수 1 부여. 대상의 [Burst] 위력이 15 미만이면, [Burst] 위력 부여 시 추가 2 부여.\n\n[Burst] 위력, 횟수 또는 특수 파열을 부여하는 더하기 코인 스킬의 코인 위력 +1\n[Burst] 위력, 횟수 또는 특수 파열을 부여하는 빼기 코인 스킬의 기본 위력 + (4/코인 수) (최소 1. 소수점 버림)"
+    },
+    {
+      "id": 9172,
+      "nameKo": "칸타빌레",
+      "nameEn": "Cantabile",
+      "descKo": "기본 공격 스킬 사용시, 적이 [Sinking] 위력이 5 이상이면, 대상의 ([Sinking] 위력 / 10)만큼 자신의 정신력 회복 (최대 3)"
+    },
+    {
+      "id": 9173,
+      "nameKo": "빛바랜 외투",
+      "nameEn": "Faded Overcoat",
+      "descKo": "턴 종료 시 정신력이 -45인 적이 3명 이상이면, 다음 턴에 모든 아군이 [AttackUp] 2 얻음"
+    },
+    {
+      "id": 9174,
+      "nameKo": "뒤엉킨 뼛조각",
+      "nameEn": "Tangled Bones",
+      "descKo": "턴 시작 시, [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n턴 시작 시, [Sinking]을 보유한 적(환상체일 경우, 모든 부위)들이 (직전 턴에 피격을 받아 소모한 [Sinking] 횟수/3)만큼 [Sinking] 횟수를 다시 얻음.\n\n기본 스킬 적중 대상의 정신력이 0 미만일 경우(정신력이 없을 경우 우울 내성이 1.5 이상일 때), ([Sinking] 위력/10)만큼 우울 속성 피해를 입힘 (최소 피해 1, 해당 효과는 턴 당 10회 발동 가능)"
+    },
+    {
+      "id": 9175,
+      "nameKo": "서지 글로브",
+      "nameEn": "Surging Globe",
+      "descKo": "턴 시작 시, [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n기본 공격 스킬 사용시, 적이 [Sinking] 위력이 5 이상이면, 대상의 ([Sinking] 위력 / 10)만큼 자신의 정신력 회복 (최대 5)\n\n턴 종료 시 정신력이 -45인 적의 수만큼 다음 턴에 모든 아군이 [AttackUp] 얻음 (최대 3)"
+    },
+    {
+      "id": 9176,
+      "nameKo": "덮칠 파도",
+      "nameEn": "Impending Wave",
+      "descKo": "턴 시작 시, [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n턴 시작시, 무작위 적 하나에게 [WaveSinking] 1 부여\n\n[WaveSinking]를 보유한 적 사망 시, 대상의 [WaveSinking] 수치만큼 [WaveSinking] 수치가 최대치가 아닌 가장 높은 적에게 다음 턴 시작 시 [WaveSinking] 부여.\n\n[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 스킬을 사용하여 적에게 적중 시 체력 피해를 입혔다면, 턴 종료 시 대상에게 [Sinking] 위력 4, [Sinking] 횟수 3 부여 (적 1명 당 턴 당 1회 발동)\n우울 또는 색욕 완전 공명을 발동하였다면, 전투 시작 시, 모든 적 (환상체일 경우, 무작위 부위 하나)에게 [Sinking] 위력 3, [Sinking] 횟수 3 부여.\n\n기본 공격 스킬 공격 종료 시, 적이 [Sinking] 위력이 10 이상이면, 대상의 ([Sinking] 위력 / 10)만큼 자신의 정신력 회복 (최대 5), 대상에게 [DefenseDown] 부여 (최대 5, 적 1명당 턴 당 1회 발동)\n\n턴 종료 시 정신력이 -45거나, 정신력이 없는 적의 수만큼 다음 턴에 모든 아군이 [AttackUp] 얻음 (최대 6)\n\n[Sinking] 위력, 횟수 또는 특수 침잠을 부여하는 더하기 코인 스킬의 코인 위력 +1\n[Sinking] 위력, 횟수 또는 특수 침잠을 부여하는 빼기 코인 스킬의 기본 위력 + (4/코인 수) (최소 1. 소수점 버림)\n\n[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하거나 획득하는 기본 공격 스킬을 사용하여 적에게 적중 시, 대상이 보유한 [Sinking] 효과(특수 침잠을 포함)를 발동시킬 때마다 턴 종료 시 자신의 정신력 5 회복 (인격 별로 턴 당 2회).\n턴 시작 시 정신력이 45일 경우 효과가 변경되어, 기본 공격 스킬을 사용하여 적중 시 대상이 보유한 [Sinking] 효과(특수 침잠을 포함)를 발동시킬 때마다 대상 적에게 [Sinking] 횟수 3 부여 (인격 별로 턴 당 2회)"
+    },
+    {
+      "id": 9177,
+      "nameKo": "어느 날의 기억",
+      "nameEn": "Recollection of a Certain Day",
+      "descKo": "스킬을 사용(E.G.O 스킬 제외)하여 [Breath] 위력 또는 [Breath] 횟수를 획득하는 인격이 사용하는 스킬 3의 최종 위력 +2"
+    },
+    {
+      "id": 9178,
+      "nameKo": "엔젤스 컷",
+      "nameEn": "Angel's Cut",
+      "descKo": "턴 종료시, 각 아군이 자신의 호흡 위력이 20을 초과했으면, 호흡 위력을 1 소모하여 호흡 횟수 1 증가"
+    },
+    {
+      "id": 9179,
+      "nameKo": "추억",
+      "nameEn": "Reminiscence",
+      "descKo": "턴 시작 시, [Breath] 위력 또는 [Breath] 횟수를 부여하거나 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n스킬을 사용(E.G.O 스킬 제외)하여 [Breath] 위력 또는 [Breath] 횟수를 획득하는 인격이 사용하는 스킬 3의 더하기 코인 위력 +1.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)\n\n전투 시작 시, 무작위 아군 하나가 [Breath] 위력 3 얻음 (공격 스킬을 사용하여 [Breath] 횟수를 획득하는 인격을 우선으로 지정). 우울 속성 공격 스킬을 보유한 아군에게 우선으로 적용되며, 이 경우에는 [Breath] 위력 3 얻고 [Breath] 횟수 2 증가."
+    },
+    {
+      "id": 9180,
+      "nameKo": "캐스크 스피리츠",
+      "nameEn": "Cask Spirits",
+      "descKo": "턴 시작 시, [Breath] 위력 또는 [Breath] 횟수를 부여하거나 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n턴 종료시, 각 아군이 자신의 [Breath] 위력이 20을 초과했으면, [Breath] 위력을 1 소모하여 [Breath] 횟수 1 증가\n\n턴 종료 시, [Breath] 위력이 제일 높은 아군 하나와 [Breath] 횟수가 제일 높은 아군 하나에게 다음 턴에 [Agility] 2, [AttackUp] 1 부여 (같은 인격일 경우 중복 가능)\n\n스킬 효과로 [Breath]위력을 획득할 때마다 해당 캐릭터가 [Breath] 위력 2, [Breath] 횟수 2 얻음. 보유한 [Breath] 위력과 횟수의 합이 20 미만이면, 대신 [Breath] 위력 3, [Breath] 횟수 3 얻음.\n\n전투 종료 시, 자신의 [Breath] 위력이 40을 초과하면, [Breath] 위력을 15 소모하여 자신의 모든 스킬 슬롯에서 등급이 가장 낮은 스킬 1개를 [Discard] (캐릭터 당, 턴 당 1회)"
+    },
+    {
+      "id": 9181,
+      "nameKo": "미니어처 전봇대",
+      "nameEn": "Miniature Telepole",
+      "descKo": "자신의 [Charge] 횟수를 7 이상 소모한 스킬 공격 종료 시 대상이 사망한 경우, (해당 스킬로 소모한 [Charge] 횟수/4)만큼 자신의 [Charge] 횟수 증가 (특수 충전을 포함)"
+    },
+    {
+      "id": 9182,
+      "nameKo": "1B 타입 팔각 볼트",
+      "nameEn": "T-1B Octagonal Bolt",
+      "descKo": "턴 시작 시, [Charge] 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n턴 시작 시, 아군이 ([Charge] 횟수/10)만큼 [AttackDmgUp]를 얻음 (최대 2, 올림하여 처리. 특수 충전을 포함)\n\n턴 종료 시 [ChargeForceField]이 없으면, [ChargeForceField] 1 얻음.\n\n각 인격마다 [Charge] 횟수를 20 소모할 때 [Charge] 위력 1 얻음. (전투당 인격별로 2회, 특수 충전은 적용되지 않음)"
+    },
+    {
+      "id": 9183,
+      "nameKo": "인슐레이터",
+      "nameEn": "Insulator",
+      "descKo": "턴 시작 시, [Charge] 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n자신의 [Charge] 횟수를 소모한 스킬 공격 종료 시 대상이 사망한 경우, (해당 스킬로 소모한 [Charge] 횟수/3)만큼 자신의 [Charge] 횟수 증가\n\n턴 시작 시 [Charge] 횟수가 3 미만인 경우, [Charge] 횟수 3 증가. 턴 시작 시 충전 횟수가 3 이상인 경우, [AttackDmgUp] 1 얻음."
+    },
+    {
+      "id": 9184,
+      "nameKo": "제 5종 영구기관",
+      "nameEn": "T-5 Perpetual Motion Machine",
+      "descKo": "턴 시작 시, [Charge] 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n턴 시작 시 [Charge] 횟수가 3 미만인 경우, [Charge] 횟수 5 증가. 턴 시작 시 충전 횟수가 5 이상인 경우, 속도 최솟값, 속도 최댓값 +2, [Enhancement] 1, [AttackDmgUp] 2 얻음. (특수 충전을 포함)\n\n모든 아군이 전투 참여 턴 시작 시 [ShareCharge]를 얻음.\n\n자신의 [Charge] 횟수를 소모하거나 얻는 스킬 3 공격 종료 시 대상이 사망하였거나 [Charge]이 3 이상이면, 스킬 3 1개를 다음 턴에 사용할 스킬 목록에 추가함. (아군 당 턴 당 1회 발동. 특수 충전을 포함)"
+    },
+    {
+      "id": 9185,
+      "nameKo": "리베이트 토큰",
+      "nameEn": "Rebate Token",
+      "descKo": "상점에서 강화 진행 시, 20% 확률로 소모한 비용을 돌려받음."
+    },
+    {
+      "id": 9186,
+      "nameKo": "신상품 팜플렛",
+      "nameEn": "New Release Pamphlet",
+      "descKo": "상점에서 새로고침 진행 시, 20% 확률로 소모한 비용을 돌려받음."
+    },
+    {
+      "id": 9187,
+      "nameKo": "특별 카탈로그",
+      "nameEn": "Special Catalogue",
+      "descKo": "전투 보상 카드 등장 수 +1"
+    },
+    {
+      "id": 9188,
+      "nameKo": "사전 예약 할인권",
+      "nameEn": "Pre-order Discount",
+      "descKo": "상점에서 일반 새로 고침 비용 30% 감소"
+    },
+    {
+      "id": 9189,
+      "nameKo": "리뉴얼 굿즈",
+      "nameEn": "Renewed Merch",
+      "descKo": "상점에서 E.G.O 기프트 강화 비용 30% 감소"
+    },
+    {
+      "id": 9190,
+      "nameKo": "체험형 플랜 가이드",
+      "nameEn": "Trial Plan Guide",
+      "descKo": "상점에서 스킬 교체 비용 30% 감소 (스킬 관측 비용 제외)"
+    },
+    {
+      "id": 9191,
+      "nameKo": "프레스티지 카드",
+      "nameEn": "Prestige Card",
+      "descKo": "상점에서 E.G.O 기프트 구매 비용 30% 감소"
+    },
+    {
+      "id": 9192,
+      "nameKo": "덧붙인 반창고",
+      "nameEn": "Layered Bandages",
+      "descKo": "턴 종료 시, 출혈을 보유한 아군 중 가장 체력이 적은 인격이 자신의 최대 체력의 5%만큼 체력을 회복."
+    },
+    {
+      "id": 9193,
+      "nameKo": "닳고 닳은 숫돌",
+      "nameEn": "Overused Whetstone",
+      "descKo": "[편성 3번 인격 전용 효과]\n\n참격 스킬 공격 레벨 +(보유한 참격 기본 공격 스킬 수) (동일한 스킬은 하나로 계산, 최대 3).\n\n참격 내성이 약점(내성 1.0 초과, 흐트러짐 제외)인 적 공격 시, 참격 피해량 +(5+대상의 참격 내성 x10)% (최대 25%)."
+    },
+    {
+      "id": 9194,
+      "nameKo": "짧은 케인 소드",
+      "nameEn": "Short Cane Sword",
+      "descKo": "참격 기본 공격 스킬로 합 승리 시, 대상 적에게 다음 턴에 방어 레벨 감소 2 부여 (인격 별로 턴 당 1회, 동일한 적에게 중첩 불가).\n- 세븐 협회 소속 인격은 관통, 타격 기본 공격 스킬에도 효과 적용\n\n스테이지 시작 시, 세븐 협회 소속 인격이 (자신을 제외한 다른 세븐 협회 소속 인격 수/2)만큼 합 위력 증가 얻음 (버림하여 처리, 최대 2)."
+    },
+    {
+      "id": 9195,
+      "nameKo": "구름무늬 호리병",
+      "nameEn": "Cloudpattern Gourd Bottle",
+      "descKo": "참격 유형인 스킬 1의 합 위력 +1, 적중 시 공격 레벨 감소 2 부여.\n- 흑운회 소속 인격은 효과가 변경되어, 참격 유형인 모든 기본 공격 스킬에 효과 적용\n\n흑운회 소속 인격이 턴 시작 시 위력 증가 1을 얻음. 기본 공격 스킬을 사용하여 적중 시 출혈 위력, 출혈 횟수를 부여할 때마다 호흡 위력 1 얻음 (인격 별로 턴 당 최대 4)."
+    },
+    {
+      "id": 9196,
+      "nameKo": "깨어진 대검",
+      "nameEn": "Broken Greatsword",
+      "descKo": "참격 기본 공격 스킬의 합 위력 +2. 전투 시작 시, 자신을 제외하고 이번 턴에 참격 기본 공격 스킬을 사용하는 인격 수만큼 [AttackUp] 얻음 (최대 3).\n\n보유한 모든 기본 공격 스킬이 참격 유형인 아군이 턴 시작 시 [SlashDamageUp] 2 얻음 (강화되거나 특수 발동하는 경우 제외).\n\n가드 스킬 사용 시 (강화 방어 제외), [Protection] 1, [DefenseUp] 3 얻음 (인격 별로 턴 당 1회). 아군 인격이 이번 턴 동안 적에게 단일 대상 공격 스킬로 적중당하여 체력 또는 보호막 피해를 2회 받을 때마다 다음 턴에 [DefenseUp] 1 얻음 (최대 3)\n\n츠바이 협회 소속 인격이 턴 시작 시 [Enhancement] 2, [SlashResultUp] 1 얻고 자신을 제외한 다른 츠바이 협회 소속 인격 수만큼 [DefenseUp] 2 얻음 (최대 8)"
+    },
+    {
+      "id": 9197,
+      "nameKo": "고탄성강 신발",
+      "nameEn": "High-tensility Shoes",
+      "descKo": "[편성 3번 인격 전용 효과]\n\n관통 스킬 공격 레벨 +(보유한 관통 기본 공격 스킬 수) (동일한 스킬은 하나로 계산, 최대 3).\n\n[Agility]을 3 이상 보유한 상태에서 적 공격 시, 관통 피해량 +(10+보유한 [Agility] 값 x 3)% (최대 25%)."
+    },
+    {
+      "id": 9198,
+      "nameKo": "증명의 깃털",
+      "nameEn": "Plume of Proof",
+      "descKo": "관통 기본 공격 스킬로 합 승리 후 적중 시, 대상 적에게 다음 턴에 속박 1 부여 (인격 별로 턴 당 1회, 동일한 적에게 중첩 불가).\n- 섕크 협회 소속 인격은 효과가 추가되어 다음 턴에 신속 1 얻음 (인격 별로 턴 당 1회)\n\n섕크 협회 소속 인격이 각 자신이 부여하는 결투 선포, 점혈 또는 집중 공격을 보유한 적(환상체일 경우, 부위)에게 기본 공격 스킬을 사용하여 합 승리 후 적중 시, 호흡 위력 2 얻음 (인격 별로 턴 당 1회)."
+    },
+    {
+      "id": 9199,
+      "nameKo": "튿어진 소매",
+      "nameEn": "Torn Hems",
+      "descKo": "관통 유형인 스킬 2의 공격 레벨 +2, 코인 수가 2개 이하인 경우에는 효과가 강화되어 공격 레벨 +2, 합 위력 +(2/코인 수).\n- 기술해방연합 소속 인격은 효과가 변경되어, 관통 유형인 모든 기본 공격 스킬에 효과 적용\n\n기술해방연합 소속 인격이 턴 시작 시 자신이 보유한 부정적인 효과 수만큼 [AttackUp]를 얻음 (최대 3)."
+    },
+    {
+      "id": 9200,
+      "nameKo": "듀엘교본 3권",
+      "nameEn": "Dueling Manual Book 3",
+      "descKo": "관통 기본 공격 스킬의 합 위력 +2. 전투 시작 시, 자신을 제외하고 이번 턴에 관통 기본 공격 스킬을 사용하는 인격 수만큼 [AttackUp] 얻음 (최대 3).\n\n보유한 모든 기본 공격 스킬이 관통 유형인 아군이 턴 시작 시 [PenetrateDamageUp] 2 얻음 (강화되거나 특수 발동하는 경우 제외).\n\n회피 스킬 위력 +2. 아군 인격이 이번 턴 동안 회피를 2회 성공할 때마다 다음 턴에 [AttackDmgUp] 1 얻음 (최대 3).\n\n섕크 협회 소속 인격이 턴 시작 시 [PenetrateResultUp] 1, [PenetrateDamageUp] 2 얻음. 섕크 협회 소속 인격이 본인이 부여한 결투 선포, 점혈 또는 집중 공격을 보유한 적에게 기본 스킬로 공격 적중 시 피해를 입혔다면, 다음 턴에 [PenetrateDamageUp] 2, [Agility] 1 얻음 (인격 별로 턴 당 1회)."
+    },
+    {
+      "id": 9201,
+      "nameKo": "차원분리수거함",
+      "nameEn": "Dimensional Recycle Bin",
+      "descKo": "[편성 3번 인격 전용 효과]\n\n타격 스킬 공격 레벨 +(보유한 타격 기본 공격 스킬 수) (동일한 스킬은 하나로 계산, 최대 3).\n\n스킬을 사용하여 적 공격 시 다른 스킬을 [Discard]하였다면, 타격 피해량 +(10+버린 스킬의 등급 x5)% (가장 높은 등급으로 계산, 최대 25%)."
+    },
+    {
+      "id": 9202,
+      "nameKo": "포켓 암기 노트",
+      "nameEn": "Pocket Flashcards",
+      "descKo": "타격 기본 공격 스킬로 합 승리 시, 대상 적에게 다음 턴에 방어 레벨 감소 2 부여 (인격 별로 턴 당 1회, 동일한 적에게 중첩 불가).\n- 디에치 협회 소속 인격은 참격, 관통 기본 공격 스킬에도 효과가 적용되고 방어 레벨 감소 1 추가로 부여\n\n디에치 협회 소속 인격이 버림 스킬을 사용하여 자신의 스킬을 버렸다면, 다음 턴 시작 시 버린 스킬의 등급만큼 공격 레벨 증가 얻음 (가장 높은 등급으로 계산, 최대 3)."
+    },
+    {
+      "id": 9203,
+      "nameKo": "차원지각변환체",
+      "nameEn": "Dimensional Perception Modifier",
+      "descKo": "타격 유형인 스킬 1, 스킬 2의 공격 레벨 +(코인 수-1) (최대 2)\n- 버림 효과가 있는 스킬일 경우 효과가 강화되어, 공격 레벨 +(코인 수) (최대 4)\n\n버림 스킬을 사용하여 자신의 스킬을 버렸다면, 다음 턴 시작 시 피해량 증가 1, 버린 스킬의 등급만큼 공격 레벨 증가 얻음 (인격 별로 턴 당 1회 적용되며 가장 높은 등급으로 계산, 최대 3).\n- 타격 유형 스킬을 버렸다면 효과가 강화되어, 타격 피해량 증가 1 추가로 얻음"
+    },
+    {
+      "id": 9204,
+      "nameKo": "앙갚음 장부",
+      "nameEn": "The Book of Vengeance",
+      "descKo": "타격 기본 공격 스킬의 합 위력 +2. 전투 시작 시, 자신을 제외하고 이번 턴에 타격 기본 공격 스킬을 사용하는 인격 수만큼 [AttackUp] 얻음 (최대 3).\n\n보유한 모든 기본 공격 스킬이 타격 유형인 아군이 턴 시작 시 [HitDamageUp] 2 얻음 (강화되거나 특수 발동하는 경우 제외).\n\n반격 스킬 사용 시 (강화 반격 제외), 최대 체력의 7.5%만큼 보호막을 얻고 피해량 +20%. 반격 스킬 사용 중 피격 시 피해로 흐트러지지 않음 (인격 별로 전투당 1회).\n\n중지 소속 인격이 턴 시작 시 [HitResultUp] 1, [Endurance] 2 얻음. 중지 소속 인격이 반격 스킬 사용 시, 위의 반격 스킬 강화 효과가 전투당 2회 발동하고 반격 스킬의 피해량이 +40%로 강화됨."
+    },
+    {
+      "id": 9205,
+      "nameKo": "전혈 플라스크",
+      "nameEn": "WB Flask",
+      "descKo": "적 처치시, 해당 적의 (최대 체력/10)만큼 [BloodDinner] 생성 (최대 50)\n턴 종료 시 이번턴에 사망한 아군이 있으면, 다음 턴에 모든 아군이 [Enhancement] 2 얻음"
+    },
+    {
+      "id": 9206,
+      "nameKo": "혈향도래",
+      "nameEn": "Sanguine Fragrance Descends",
+      "descKo": "전투 시작 전 체력이 가장 낮은 아군이 [Laceration] 또는 특수 출혈을 부여하는 공격 스킬 적중 시, 최대 체력 3%만큼 체력 회복 (턴당 2회)\n\n[Laceration] 또는 특수 출혈을 부여하는 스킬로 [Laceration] 또는 특수 출혈을 보유한 적과 합을 진행할 때, 합 위력 +1\n- [Laceration] 또는 특수 출혈을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 대신 합 위력 +1, 피해량 +10% (편성 인원 포함)\n- 10인 이상이면, 대신 합 위력 +2, 피해량 +15%"
+    },
+    {
+      "id": 9207,
+      "nameKo": "확률과 선택",
+      "nameEn": "Chance & Choice",
+      "descKo": "가장 왼쪽 슬롯에 등록한 E.G.O 스킬의 피해량이 -50%나 +150% 중 랜덤하게 적용 (턴당 1회)"
+    },
+    {
+      "id": 9208,
+      "nameKo": "인연 얽힘",
+      "nameEn": "Entangled Fate",
+      "descKo": "전투 시작 시 완전 공명이 7 이상이면, 모든 아군이 이번 턴 동안 최종 위력 +5 (전투당 1회)"
+    },
+    {
+      "id": 9209,
+      "nameKo": "도시를 사랑하는 당신을 위한",
+      "nameEn": "For You Who Love the City",
+      "descKo": "피격된 아군의 체력이 30% 미만이면, 다음 턴에 해당 아군이 최대 체력의 80% 만큼 체력을 회복하고, 나머지 아군이 최대 체력의 40% 만큼 체력을 회복 (전투당 1회)\n- 최대 체력 이상의 초과 회복량은 보호막으로 부여\n- 해당 효과로 체력을 50 이상 회복 했으면, [AttackUp] 3, [DefenseDown] 3 얻음"
+    },
+    {
+      "id": 9210,
+      "nameKo": "연육 망치",
+      "nameEn": "Meat Tenderizer",
+      "descKo": "[편성 4번 인격 전용 효과]\n\n타격 공격 스킬을 2개 이상 보유한 경우, 턴 시작 시 [ParryingResultUp] 1 얻음"
+    },
+    {
+      "id": 9211,
+      "nameKo": "먹장구름",
+      "nameEn": "Raincloud",
+      "descKo": "턴 시작시, 적 전체의 [Sinking] 위력과 [Sinking] 횟수의 합이 30 이상이면, 아래 효과 적용\n\n- [Sinking] 위력, 횟수를 부여하는 스킬의 최종 위력 +1 (특수 침잠 포함, E.G.O 스킬 제외)\n\n- [Sinking] 위력 또는 [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 6인 이상이면, 추가로 [Sinking] 위력, 횟수를 부여하는 스킬의 피해량 +20% (특수 침잠 포함, E.G.O 스킬 제외, 대기 인원 포함)\n · 공격 대상이 정신력이 -45이면, 추가 피해량 +10%\n\n- [Sinking] 위력 또는 [Sinking] 횟수 또는 특수 침잠을 부여하는 공격 스킬을 보유한 인격이 10인 이상이면, 추가로 [Sinking] 위력, 횟수를 부여하는 더하기 코인 스킬의 코인 위력 +1 (특수 침잠 포함, E.G.O 스킬 제외, 대기 인원 포함)\n · 빼기 코인 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)"
+    },
+    {
+      "id": 9212,
+      "nameKo": "모든 악의 끝",
+      "nameEn": "The End of all Evil",
+      "descKo": "편성된 피쿼드호 소속 인격이 3인 이상일 때 발동 (대기 인원 포함)\n\n[Laceration] 또는 특수 출혈이 부여된 적에게 공격 스킬 적중 시 [Breath] 횟수 2 증가 또는 [Breath] 3 얻음 (인격별 턴당 3회 발동)\n\n스킬 적중 시 크리티컬이 발생했다면, 80% 확률로 다음 턴에 [PenetrateResultUp] 1 얻음 (인격별 턴당 2회 발동, E.G.O 스킬 포함, 반격 포함)\n- 피쿼드호 소속 인격이면, 추가로 다음 턴에 [PlusCoinValueUp] 1 얻음 (인격별 턴당 1회 발동)\n\n기본 스킬로 크리티컬 앞면 적중 시 해당 코인으로 부여하는 부정적인 효과의 수치가 1 증가함 (인격별 턴당 1회 발동, E.G.O 스킬 제외, 반격 포함)\n\n적 또는 아군 사망 시 이번 전투동안 피쿼드호 소속 인격이 매턴 [PenetrateResultUp] 1, [Protection] 1, [CriticalDamageUp] 1 얻음 (전투당 최대 3회 발동)\n\n피쿼드호 소속의 인원이 공격을 적중했으면, 편성 순서가 가장 빠른 피쿼드호 소속 인격의 정신력 7 회복 (스킬당 1회)\n\n아군이 적 처치 시 편성 순서가 가장 빠른 피쿼드호 소속 인격의 정신력이 감소했으면, 정신력 15 회복"
+    },
+    {
+      "id": 9213,
+      "nameKo": "미니어처 대관람차",
+      "nameEn": "Miniature Ferris Wheel",
+      "descKo": "혈귀인 모든 아군의 기본 스킬 코인 위력 +1, 자신의 ([BloodDinner_Accumulation] / 10)%만큼 스킬 <noparse>피해량 증가</noparse>\n\n턴 종료 시, [Laceration]을 보유한 아군 중 가장 체력이 적은 인격 2명이 자신의 최대 체력의 5%만큼 체력을 회복하고 다음 턴 시작시 [SwirlingBloodPersonality] 10 얻음\n\n적 처치시, 해당 적의 (본체 최대 체력/10)만큼 [BloodDinner] 생성 (최대 50)\n\n턴 종료시 이번 턴에 사망한 아군이 있으면, 다음 턴에 모든 아군이 [Enhancement] 2 얻음\n\n적이 증원되는 전투에서 새로운 적이 등장하면, 전투 시작 시 해당 적에게 [Laceration] 5, [Laceration] 횟수 3 부여.\n아군에 <혈귀>가 있다면, 적이 증원될 때 모든 적의 [Laceration]을 2회 발동시키고, 모든 적의 [Laceration] 횟수 2 감소"
+    },
+    {
+      "id": 9214,
+      "nameKo": "달궈진 망치",
+      "nameEn": "Searing Hammer",
+      "descKo": "적에게 [VibrationIgnition]이 있을 경우 다음 효과 적용\n- 기본 스킬 적중 시 [Combustion] 위력 1 부여 (스킬당 최대 3회)\n- 기본 스킬 적중 시 [VibrationIgnition]이 15 이상이면, [Combustion] 횟수 1 증가 (스킬당 최대 2회)\n- [Combustion] 3당, [VibrationExplosion]로 인한 흐트러짐 손상 +1% (최대 15%)"
+    },
+    {
+      "id": 9215,
+      "nameKo": "붉은색 넥타이",
+      "nameEn": "Red Necktie",
+      "descKo": "[Combustion] 위력 또는 [Combustion] 횟수 또는 특수 화상을 부여하는 스킬 3의 합 위력 +2, 피해량 +30%"
+    },
+    {
+      "id": 9216,
+      "nameKo": "제식 복장 - 리우 협회",
+      "nameEn": "Uniform - Liu Assoc.",
+      "descKo": "턴 시작 시, [Combustion] 위력 또는 [Combustion] 횟수 또는 특수 화상을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n리우 협회 소속 인격의 기본 공격 스킬의 더하기 코인 위력 +2 (빼기 코인 스킬일 경우, 기본 위력 +(8/코인 수) (최소 1, 소수점 버림))\n\n[Combustion] 위력 또는 [Combustion] 횟수 또는 특수 화상을 부여하는 스킬 3이 아닌 스킬의 피해량 +20%. (E.G.O 스킬 포함)\n\n[Combustion] 위력 또는 [Combustion] 횟수 또는 특수 화상을 부여하는 스킬 3의 더하기 코인 위력 +1 (빼기 코인 스킬일 경우, 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)), 피해량 +30%.\n- 동일한 소속 인격을 편성한 수당 해당 소속 인격의 해당 스킬 피해량 5% 증가 (최대 20%, 대기 인원 포함)\n\n턴 종료 시 정신력이 가장 낮은 아군 2명의 정신력 8 회복\n- 대상의 정신력이 0 이하면, 추가로 5 회복"
+    },
+    {
+      "id": 9217,
+      "nameKo": "누군가의 단말기",
+      "nameEn": "Someone's Device",
+      "descKo": "공격 종료 시 [IndexPrescriptTargetToEnemy]이 사망했으면, [IndexPrescriptTargetToEnemy]을 처치한 아군이 다음 턴에 [AzureResultUp] 1 얻고 생존한 무작위 적 1명의 [Sinking] 횟수 3 증가 (턴당 1회)\n- [IndexPrescriptTargetToEnemy]을 처치한 아군이 검지 소속 인격이면, [AzureResultUp] 대신 다음 턴에 [Enhancement] 1 얻음. (턴당 1회)\n\n턴 종료 시 검지 소속이면, 최대 체력의 (보유한 [KarmaOfIndexAlly] 수치)%만큼 피해를 입음.\n(이 효과로 흐트러짐 상태가 되지 않으며, 최대 체력의 20% 미만으로 체력이 감소하지 않음)\n이후 해당 효과로 피해를 입은 인격이 다음 턴에 (보유한 [KarmaOfIndexAlly] 수치/5) 만큼 [ResultEnhancement] 얻음 (최대 2)"
+    },
+    {
+      "id": 9218,
+      "nameKo": "지령의 보살핌",
+      "nameEn": "Providence of the Prescript",
+      "descKo": "전 턴에 스킬 효과로 [Sinking], [Sinking] 횟수 또는 특수 침잠을 부여했으면, 턴 시작 시 [Breath] 위력 3 또는 [Breath] 횟수 2 얻음 (인격 별로 턴당 1회)\n\n이번 전투 동안 해당 효과로 [Breath]을 누적 3회 이상 얻었으면, 다음 턴 부터 해당 수감자의 크리티컬 피해량 +30%"
+    },
+    {
+      "id": 9219,
+      "nameKo": "만능 도구",
+      "nameEn": "Omni-tool",
+      "descKo": "적에게 동일한 공격 유형의 스킬이 12번 적중 할 시 해당 공격 유형의 물리 내성 +0.1 (환상체일 경우 모든 부위, 적 별로 전투당 3회 적용, 이 효과로 내성은 2.0 초과가 될 수 없음)"
+    },
+    {
+      "id": 9220,
+      "nameKo": "도둑맞은 해결사 잡지",
+      "nameEn": "Stolen Fixer Magazine",
+      "descKo": "턴 시작 시, [HitResultUp] 1 얻음\n\n질투 완전 공명을 발동하였다면, 전투 시작 시 [HitDamageUp] 1 얻음\n\n중지 소속 인격이 4인 이상 있다면, 스테이지 시작 시 무작위 적 1명에게 [RetaliationBook] 부여"
+    },
+    {
+      "id": 9221,
+      "nameKo": "열선 무기",
+      "nameEn": "Thermal Weapon",
+      "descKo": "질투 속성 스킬 또는 반격 스킬 적중 시 [Laceration] 횟수 또는 [Combustion] 횟수 1 증가 (턴당 3회)\n\n전투 중 적의 [Laceration] 횟수가 1 아래로 떨어질 때, 해당 적이 보유한 [Combustion] 횟수가 2 이상이면, [Laceration] 횟수 대신 [Combustion] 횟수 감소 (턴당 3회)"
+    },
+    {
+      "id": 9222,
+      "nameKo": "새하얀 캔버스",
+      "nameEn": "Pure-white Canvas",
+      "descKo": "[Laceration]이 15이상 있는 적에게 더하기 코인 공격 스킬 적중 시 정신력 3 회복 (인격 별로 턴당 1회)\n- 자신 혹은 대상이 부정적인 효과가 3개 이상이면, 대신 정신력 6 회복"
+    },
+    {
+      "id": 9223,
+      "nameKo": "범작",
+      "nameEn": "Average Artwork",
+      "descKo": "약지 소속 인격이 [Inspire]을 얻음\n\n[Inspire]을 보유한 약지 소속 인격의 색욕 속성 또는 참격 속성 스킬이 적중한 적에게 다음 턴에 [ObjectOfExploration] 부여\n- 적이 [ObjectOfExploration]를 이미 보유했을 시, [ObjectOfExploration]이 [PaintingMaterial]로 교체됨\n\n[PaintingMaterial]가 있는 대상을 [Inspire]을 보유한 약지 소속 인격이 처치했으면, 다음 턴에 [PlusCoinValueUp] 1 얻음 (턴당 1회)"
+    },
+    {
+      "id": 9224,
+      "nameKo": "수작",
+      "nameEn": "Exquisite Artwork",
+      "descKo": "약지 소속 인격이 [Inspire]을 얻음\n\n[Inspire]을 보유한 약지 소속 인격의 공격 스킬이 적중한 적에게 [ObjectOfExploration] 부여\n- 적이 [ObjectOfExploration]를 이미 보유했을 시, [ObjectOfExploration]이 [PaintingMaterial]로 교체됨\n\n[PaintingMaterial]가 있는 대상을 [Inspire]을 보유한 약지 소속 인격이 처치했으면,\n해당 약지 소속 인격이 [Inspire]을 잃고 [GreatAesthetics]을 얻음\n\n[Laceration]이 15이상 있는 적에게 더하기 코인 공격 스킬 적중 시 정신력 3 회복 (인격 별로 턴당 1회)\n- 자신 혹은 대상이 부정적인 효과가 3개 이상이면, 대신 정신력 6 회복"
+    },
+    {
+      "id": 9225,
+      "nameKo": "거미줄",
+      "nameEn": "The Spider's Thread",
+      "descKo": "수비 스킬 사용 시 다음 턴에 스킬 3 피해량 +10% (턴당 1회)"
+    },
+    {
+      "id": 9226,
+      "nameKo": "누군가의 푸른 검",
+      "nameEn": "Someone's Azure Blade",
+      "descKo": "전투 시작 시 보호막이 있으면, [CriticalDamageUp] 1 얻음\n아군의 스킬이 크리티컬 적중 시, 다음 턴에 해당 아군이 ([Breath] 수치/5)만큼 보호막을 얻음 (최대 15)"
+    },
+    {
+      "id": 9227,
+      "nameKo": "귀기 서린 환도",
+      "nameEn": "Baleful Hwando",
+      "descKo": "전투를 6회 승리할 시 해당 E.G.O 기프트가 변경됨\n{0}\n\n모든 아군이 받는 피해 20% 증가, 합위력 -1"
+    },
+    {
+      "id": 9228,
+      "nameKo": "신검합일",
+      "nameEn": "One with the Blade",
+      "descKo": "모든 아군이 가하는 피해 25% 증가"
+    },
+    {
+      "id": 9229,
+      "nameKo": "빛바랜 건틀릿",
+      "nameEn": "Tarnished Gauntlet",
+      "descKo": "전투를 6회 승리할 시 해당 E.G.O 기프트가 변경됨\n{0}\n\n모든 아군의 속도 최소, 최댓값 5 감소 (1미만으로 내려가지 않음)"
+    },
+    {
+      "id": 9230,
+      "nameKo": "황금빛 시간",
+      "nameEn": "Golden Hour",
+      "descKo": "모든 아군의 속도 최소, 최댓값 3 증가\n자신보다 속도가 4 이상 느린 대상에게 스킬의 최종 위력 +2\n적에게 공격 적중 시 다음 턴에 속박 1 부여 (턴당 4회)"
+    },
+    {
+      "id": 9231,
+      "nameKo": "그날의 기록",
+      "nameEn": "Record Logs of That Day",
+      "descKo": "전투를 6회 승리할 시 해당 E.G.O 기프트가 변경됨\n{0}\n\n턴 시작 시 흐트러짐 상태가 아닌 무작위 아군 1명 강제 흐트러짐 발생"
+    },
+    {
+      "id": 9232,
+      "nameKo": "가능성",
+      "nameEn": "Potentialities",
+      "descKo": "피해로 인한 흐트러짐 상태가 되었을 때 흐트러짐 상태를 해제. 최대 체력의 50%만큼 보호막을 얻고, 자신에게 부여된 해제 가능한 부정적인 효과 중 무작위 1개 제거\n(강제 흐트러짐 제외, 전투당 2회 발동)\n위 효과 발동 후 다음 턴 시작 시 호흡 위력 20 얻음 (턴당 1회)"
+    },
+    {
+      "id": 9233,
+      "nameKo": "노이즈 섞인 무전기",
+      "nameEn": "Staticky Two-way Radio",
+      "descKo": "[Bullet]을 얻거나 소모하는 스킬 사용 시 다음 턴에 [Agility] 1, [AttackUp] 2 얻음 (인격별로 턴당 1회)\n- [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 스킬이면, 가하는 피해량 +(20/코인 수)%"
+    },
+    {
+      "id": 9234,
+      "nameKo": "부리 모양 목걸이",
+      "nameEn": "Beak-shaped Necklace",
+      "descKo": "[Bullet]을 얻거나 소모하는 스킬 사용 시 다음 턴에 [Agility] 1, [Enhancement] 1 얻음 (인격별로 턴당 1회) \n- [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬이면, 가하는 피해량 +(20/코인 수)%"
+    },
+    {
+      "id": 9235,
+      "nameKo": "데스페라도",
+      "nameEn": "Desperado",
+      "descKo": "[Bullet]을 얻거나 소모하는 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외, 편성 인원 포함)\n\n- 2인 이상\n[Bullet]을 얻거나 소모하는 스킬 사용 시 다음 턴에 [Agility] 2, [AttackUp] 4 얻음 (인격별로 턴당 1회)\n\n- 5인 이상\n[Bullet]을 얻거나 소모하는 인격이 사용하는 스킬의 합 위력 +1, 피해량 +10%\n[Bullet]을 얻거나 소모하는 스킬의 피해량 +(100/코인 수)%\n[Bullet]을 전부 소모했으면, 다음 턴 시작 시 [Bullet] 4 얻음 (인격 별로 전투 당 1회)\n\n- 8인 이상\n턴 시작 시 [Bullet]을 얻거나 소모하는 인격에게 [DesperadoBuff] 1 부여\n• 이전 턴에 [Bullet]을 소모하지 않았으면, [DesperadoBuff] 1 추가 부여\n전투 종료 시 무작위 적 1명에게 (아군이 보유한 모든 [DesperadoBuff]의 합 x 3)만큼 관통 피해를 입힘 (최대 30)\n• 이후, 이 효과를 (편성된 수 - 1)만큼 반복함"
+    },
+    {
+      "id": 9236,
+      "nameKo": "하모닉스",
+      "nameEn": "Harmonics",
+      "descKo": "이번 턴에 아군 또는 적 사망 시 모든 캐릭터가 다음 턴에 [Vulnerable] 1 얻음 (웨이브당 1회)\n- 효과를 발동한 다음 턴에 아군이 합 승리 시 모든 아군의 [Vulnerable] 1 감소하고 모든 적에게 [Laceration] 4 부여, [Laceration] 횟수 2 증가 (턴당 1회)"
+    },
+    {
+      "id": 9237,
+      "nameKo": "워킹 베이스",
+      "nameEn": "Walking Bass",
+      "descKo": "[편성 3번 인격 전용 효과]\n\n턴 시작 시 [TensionUp] 1 얻음\n\n공격 적중 시, 25% 확률로 자신과 무작위 아군 1명에게 [TensionUp] 1 부여\n- [Laceration] 또는 [Combustion] 위력, 횟수 부여하는 스킬(특수 키워드 포함)이면, 부여 확률이 50%로 변경"
+    },
+    {
+      "id": 9238,
+      "nameKo": "분홍 꽃잎",
+      "nameEn": "Pink Petals",
+      "descKo": "아군이 [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 스킬로 적에게 공격 적중 시, [PinkPetals] 1 부여\n- 적의 [Sinking] 위력 5당, [PinkPetals] 1 추가 부여 (최대 4)"
+    },
+    {
+      "id": 9239,
+      "nameKo": "분홍빛 꽃잎다발",
+      "nameEn": "Pink Bouquet",
+      "descKo": "관통 스킬을 사용하여 적에게 적중 시, 다음 턴에 [Agility] 1, [PenetrateDamageUp] 1 얻음 (인격별 턴당 2회)\n- 해당 스킬로 적 처치 시, 다음 턴에 [Agility] 1, [PenetrateDamageUp] 2 추가로 얻음 (인격별 턴당 1회)\n\n[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 스킬로 적에게 공격 적중 시, [PinkPetals] 2 부여\n- 적의 [Sinking] 위력 5당, [PinkPetals] 1 추가 부여 (최대 4)\n- 적의 [PinkPetals] 수치가 10 이상이면, 공격 적중 시 [Vibration] 2 부여 (턴당 3회)\n\n턴 종료 시, [Sinking]과 [Vibration] 위력의 합 5 이상 보유한 적(환상체일 경우, 해당 부위)에게 다음 턴에 [Binding] 2, [DefenseDown] 3 부여\n- 대상이 [Sinking]과 [Vibration] 위력의 합이 10 이상이면, 효과가 강화되어 [Binding] 2, [Paralysis] 1, [DefenseDown] 4 부여\n\n턴 종료 시 모든 적에게 [PinkPetals]이 있을 경우, 다음 턴에 모든 아군이 [Enhancement] 1 얻음"
+    },
+    {
+      "id": 9240,
+      "nameKo": "로열 젤리 퍼퓸",
+      "nameEn": "Royal Jelly Perfume",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n스테이지 시작 시 [QueenBeepheromone] 얻음\n\n[Combustion]이 있는 적에게 받는 피해량 -15%\n\n턴 종료 시 자신에게 피해를 가장 많이 준 적 1명(집중 전투에서는 부위로 판정)에게 다음 턴에 [QueenBeeMark] 부여\n- 적에게 피해를 받지 않았으면, 무작위 적 1명(집중 전투에서는 부위로 판정)에게 다음 턴에 [QueenBeeMark] 부여"
+    },
+    {
+      "id": 9241,
+      "nameKo": "아직 따뜻한 커피",
+      "nameEn": "Still-warm Coffee",
+      "descKo": "[편성 1번 인격 전용 효과]\n\n공격 스킬을 사용한 턴 종료 시 정신력 5 회복\n- 이후, 정신력이 최대고 해당 아군이 로보토미 소속 인격이면, 다음 턴에 [PlusCoinValueUp] 1 얻음"
+    },
+    {
+      "id": 9242,
+      "nameKo": "봉이 인형",
+      "nameEn": "Bongy Plush",
+      "descKo": "층 클리어 시 보유한 코스트가 1.5배씩 늘어남\n\n- 보유한 기프트 개수 1개당, 피해량 0.5% 증가 (현재 {0}%. 최대 100%)\n- 보유한 기프트 개수 20개당, 턴 시작 시 [Enhancement] 1 얻음 (현재 {1} 얻음. 최대 10)"
+    },
+    {
+      "id": 9243,
+      "nameKo": "시험 추출 : 홍염살",
+      "nameEn": "Trial Extraction : A.B.S",
+      "descKo": "[Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 공격 스킬의 피해량 +10%\n- 자신의 [Combustion] 횟수를 증가하는 스킬이면, 추가로 합 위력 +1\n- 자신의 잃은 체력 2%당, 추가로 피해량 +1% (최대 15%)"
+    },
+    {
+      "id": 9244,
+      "nameKo": "시험 추출 : 초롱",
+      "nameEn": "Trial Extraction : Lantern",
+      "descKo": "[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬의 피해량 +10%\n- 자신의 잃은 체력이 20% 이상이면, 추가로 합 위력 +1\n- 자신의 모든 스킬 슬롯의 [Aggro]의 합 1당, 공격 스킬의 피해량 +1% (최대 15%)"
+    },
+    {
+      "id": 9245,
+      "nameKo": "변형 추출 : AEDD",
+      "nameEn": "Modified Extraction : AEDD",
+      "descKo": "이번 턴에 [Charge] 횟수 또는 특수 충전을 초과해서 얻으면, 다음 턴에 초과한 수치 2당, [AttackUp] 1 얻음 (인격별 턴당 최대 2)\n- [Charge] 횟수 또는 특수 충전을 획득하거나 소모하는 기본 스킬을 보유한 인격이면, 인격별 턴당 최대 6까지 얻을 수 있음\n- 자신에게 [HighVoltageExoshell]가 있으면, 추가로 [Charge] 위력 1 얻음 (전투당 1회)"
+    },
+    {
+      "id": 9246,
+      "nameKo": "누군가 놓쳐버린 사원증",
+      "nameEn": "Someone's Dropped Employee Card",
+      "descKo": "림버스 컴퍼니 소속 인격이면, 아래 효과 적용\n- 턴 시작 시 [ParryingResultUp]를 (전투에 참여한 림버스 컴퍼니 소속 인격 수 / 3)만큼 얻음 (최대 2, 소수점 버림)\n\nLCE 소속 인격이면, 아래 효과 적용\n- (전투에 참여한 E.G.O 장비를 입은 인격 수 X 10)%만큼 가하는 <noparse>피해량 증가</noparse> (최대 30%)\n- 같은 소속 아군 사망 시 모든 종류의 E.G.O 자원을 1개씩 얻고, 이번 전투동안 턴 시작 시 [PlusCoinValueUp] 1, [MinusCoinValueUp] 1 얻음 (전투당 인격별 최대 2회)"
+    },
+    {
+      "id": 9248,
+      "nameKo": "생강꽃, 안경 그리고 전해진 편지",
+      "nameEn": "Spicebush, Glasses, and Mailed Letter",
+      "descKo": "[편성 1번, 2번, 3번 인격 전용 효과]\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 사용하여 합 승리 시, 대상 적에게 [Burst] 위력 5, [Burst] 횟수 3 부여 (인격별 턴당 1회)\n\n자신보다 속도가 낮은 적과 합을 진행할 때, 최종 위력 +1, 피해량 +25%\n\n[AttackUp] 버프를 보유한 적과 합하여 승리 시, 다음 턴 동안 자신은 [AttackUp] 3을 얻고 합에서 패배한 적에게는 [AttackDown] 3 부여 (인격별 턴당 최대 3회)\n\n스킬 1, 스킬 2, 스킬 3을 사용할 때마다 아래 효과 발동 (스킬 종류당 1회)\n- 해당 스킬을 사용한 캐릭터는 이번 전투동안 턴 시작 시 [Agility] 1, [SkillPowerUp] 1 얻음 (최대 3회 누적)"
+    },
+    {
+      "id": 9249,
+      "nameKo": "조그맣고 근사한 바이올린",
+      "nameEn": "A Small, Lovely Violin",
+      "descKo": "[편성 5번, 6번 인격 전용 효과]\n\n스킬로 입힌 피해량의 10%만큼 자신의 체력 회복 (스킬당 최대 회복량 20)\n\n합 승리 시 [AttackUp] 1, [TakeHpHealIncrease] 1 얻음 (인격별 턴당 2회)\n\n스킬 사용 시 [AttackUp] 1, [TakeHpHealIncrease] 1 얻음 (인격별 턴당 2회)\n\n타격 스킬의 피해량 +10%\n\n합에서 승리한 스킬로 가하는 피해량 +(합 횟수 x 6)% (최대 30%)"
+    },
+    {
+      "id": 9250,
+      "nameKo": "보급형 K사 앰플",
+      "nameEn": "Mid-range K Corp. Ampule",
+      "descKo": "[편성 순서 1번 인격 전용 효과]\n스테이지 시작시, [KAmpouleMirror] 1 얻음"
+    },
+    {
+      "id": 9251,
+      "nameKo": "불타는 운명",
+      "nameEn": "Burning Fate",
+      "descKo": "[Combustion] 위력 최댓값 +30\n\n[Combustion]을 보유한 대상과 합 승리시, 대상의 [Combustion] 1회 발동, 대상의 [Combustion] 횟수 1 감소 (인격당 1회)\n\n[Combustion]을 보유한 적에게 스킬 사용시, 메인 타겟의 ([Combustion] 위력 / 10) 만큼 해당 스킬의 공격 레벨이 증가 (최대 8)"
+    },
+    {
+      "id": 9252,
+      "nameKo": "못과 망치",
+      "nameEn": "Nail and Hammer",
+      "descKo": "N사 광신도 소속이면, 기본 스킬의 기본 위력 +3\n\nN사 광신도 소속 인격이 [AssemblePersonality]을 얻을 때, 모든 N사 광신도 소속 인격도 해당 수치만큼 [AssemblePersonality] 얻음 (턴당 1회, 본인 포함)\n- 색욕 완전 공명이 있으면, 부여량 3배로 적용\n\n스테이지 시작시 모든 적에게 [NailPersonality] 2 부여\n\nN사 광신도 소속 인격이 [NailPersonality]이 있는 대상과 기본 스킬로 합 진행 시 [Laceration] 3 부여 (스킬당 1회)\n\nN사 광신도 소속 인격이 [NailPersonality]이 있는 대상에게 기본 스킬로 가하는 피해량 +100%"
+    },
+    {
+      "id": 9253,
+      "nameKo": "회전 목마 모형",
+      "nameEn": "Carousel Figurine",
+      "descKo": "첫 턴 시작시, [BloodDinner] 300 얻음\n[BloodDinner]이 [Laceration] 효과로 생성될 때 2배로 생성됨\n[BloodDinner]을 소모하는 스킬 사용시 해당 스킬에서 소모한 값만큼 공격 종료 시에 [BloodDinner]을 추가 소모함\n\n[라만차랜드 인격 전용 효과]\n라만차랜드 소속 인격 전투 참여 시, 인격에 따라 아래 효과 적용\n- 라만차랜드 실장 돈키호테: [BloodArmorPersonalityFirst] 15 얻음\n- 라만차랜드 공주 로쟈: [BloomingThornsRodionFirst] 15 얻음\n- 라만차랜드 신부 그레고르: [BloodyHandGregFirst] 15 얻음\n- 라만차랜드 이발사 오티스: [BloodScissorPersonalityFirst] 15 얻음\n- 라만차랜드 왕자 뫼르소: [BloodArmorMeursault] 3 얻음\n\n[라만차랜드 실장 돈키호테 전용 효과]\n- 자신을 제외한 라만차랜드 소속 인격 1명당 라만차랜드 실장 돈키호테 기본 스킬의 최종 위력 +1, 가하는 피해량 +30% (최대 4, 120%, 대기 인원 포함, 사망 인원 포함, 미 편성 인원 제외)"
+    },
+    {
+      "id": 9254,
+      "nameKo": "한 잔 더!",
+      "nameEn": "Another Round!",
+      "descKo": "[Vibration] 횟수나 [Charge] 횟수를 소모하는 기본 스킬의 피해량 +20% (특수 <noparse>충전</noparse> 포함, 위력 고정 특수 <noparse>충전</noparse> 제외)\n\n기본 스킬로 [Vibration] 횟수나 [Charge] 횟수를 소모했으면, 스킬 종료 시 소모한 횟수의 절반 돌려받음 (최소 1, 소수점 <noparse>버림</noparse>, 특수 <noparse>충전</noparse> 포함, 위력 고정 특수 <noparse>충전</noparse> 제외)"
+    },
+    {
+      "id": 9255,
+      "nameKo": "박수 짝짝!",
+      "nameEn": "Clappity Clap!",
+      "descKo": "적에게 [Vibration] 위력, [Vibration] 횟수 또는 특수 진동을 부여하는 기본 스킬로 합 승리시 아래 특수 <noparse>진동</noparse> 중 무작위 특수 <noparse>진동</noparse>으로 [FusionVibration] (턴당 최대 1회)\n- [VibrationIgnition]\n- [VibrationBleeding]\n- [VibrationEcho]\n- [VibrationCollapse]\n- [VibrationChainPersonality]"
+    },
+    {
+      "id": 9256,
+      "nameKo": "불완전한 예지안",
+      "nameEn": "Imperfect Eye of Precognition",
+      "descKo": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n\n[편성 1번 인격 전용 효과]\n- 합 진행 시 매 합마다 자신이 [LookingFutureMirror] 1 얻음. 대상에게 [Vibration]과 [Combustion] 2 부여 (스킬당 최대 10회)\n- 합 승리 시 메인 타겟에게 [VibrationIgnition]로 [Switch_Vibration]하고, [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소\n- 스킬 적중 시 대상이 흐트러짐 상태라면, 가하는 피해량 +30%\n- 크리티컬 적중 시 [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소 (스킬당 2회)"
+    },
+    {
+      "id": 9257,
+      "nameKo": "남겨진 신탁",
+      "nameEn": "The Abandoned Oracle",
+      "descKo": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n\n합 진행 시, 대상의 [Sinking]과 자신의 [Breath]의 합 30당, 합 위력 +1 (최대 5)\n\n[SuperCoin]의 피해량 +25%\n[SuperCoin]으로 피해를 받을 때, 피해량 -25%,\n\n[검지 소속 인격 전용 효과]\n- 전장에 처음으로 등장할 때, [BlessingOfIndexPrescriptAlly] 6 얻음\n· [UnlockBuff_Base]을 획득 가능한 인격일 경우, 추가로 [UnlockBuffAlly_2] 얻음\n- [IndexPrescriptTargetToEnemy]을 보유한 적에게 입히는 피해량 +50%"
+    },
+    {
+      "id": 9258,
+      "nameKo": "앙갚음 장부 : 번외",
+      "nameEn": "The Book of Vengeance: Annex",
+      "descKo": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n\n스테이지 시작시 전장에 있는 중지 소속 아군 1명당 모든 아군이 보호막 50씩 얻음 (대기 인원 미포함, 이 효과로 획득한 보호막은 턴 종료시에도 사라지지 않음)\n\n 중지 소속 아군이 질투 속성이나 타격 속성 기본 스킬 공격 종료 시 입힌 스킬 피해량의 10%만큼 체력 회복\n- 반격 스킬로 발동했을 경우, 대신 입힌 스킬 피해량의 20%만큼 체력 회복\n- 초과된 체력 회복량은 보호막으로 획득함 (이 효과로 획득한 보호막은 턴 종료시에도 사라지지 않음)\n\n전투 시작시, 장착한 수비 스킬 수만큼 해당 턴 동안 중지 소속 아군의 공격 레벨이 증가 (최대 12)\n- 장착한 수비 스킬 수가 6 이상이면, 질투 속성 기본 스킬 피해량 +30%, 초과한 수비 스킬 수만큼 추가로 +10% (최대 추가 증가량 60%)"
+    },
+    {
+      "id": 9259,
+      "nameKo": "작품이 된 마에스트로 링",
+      "nameEn": "A Maestro's Ring-Turned-Artwork",
+      "descKo": "아군이 사용하는 스킬의 코인 위력 +(8/ 코인 수) (더하기 코인 적용), 최종 위력 +(8 / 코인 수) (빼기 코인 적용) (최소 증가 값 1, 소수점 <noparse>버림</noparse>, E.G.O 스킬 포함)\n\n약지 소속 인격이 기본 공격 스킬 사용 시, 대상에게 부여된 부정적인 효과의 개수에 따라 해당 스킬에 아래 효과 적용\n- 2 ~ : 합 위력 +2\n- 4 ~ : 피해량 +15%\n- 6 ~ : 코인 효과로 부여하는 부정적인 효과의 위력, 횟수 부여값 +1\n- 7 ~ : 기본 위력 +2\n- 8 ~ : 피해량 +35%"
+    },
+    {
+      "id": 9260,
+      "nameKo": "작품 : 약동",
+      "nameEn": "Artwork: Pulsation",
+      "descKo": "한 턴 동안 자신의 기본 스킬로 [Charge] 횟수를 10 이상 소모했으면, 다음 턴에 기본 스킬로 가하는 피해량 +20% (위력 고정인 특수 <noparse>충전</noparse> 제외)\n- 소모한 [Charge]이 특수 충전이면, 다음 턴에 부여하는 [Laceration] 위력과 [Laceration] 횟수 +1"
+    },
+    {
+      "id": 9261,
+      "nameKo": "작품 : 야성",
+      "nameEn": "Artwork: Ferity",
+      "descKo": "정신력이 15 이하거나 [Sinking] 위력을 35 이상 보유한 적에게 타격 스킬로 가하는 피해량 +20% (침잠 위력은 부위로 판정)\n- 해당 타격 스킬이 [Laceration] 위력, 횟수, 특수 출혈을 부여하는 스킬 또는 우울 속성 스킬이고 적중했으면, 다음 턴에 [Enhancement] 1 얻음 (턴마다 캐릭터 당 1회)"
+    },
+    {
+      "id": 9262,
+      "nameKo": "모든 것의 뼈대",
+      "nameEn": "Universal Skeleton",
+      "descKo": "약지 소속 인격 공격 종료시 대상에게 무작위 물리 내성 약화 1 부여 (턴당 2회)\n\n약지 소속 인격이 가하는 피해량 +10%"
+    },
+    {
+      "id": 9263,
+      "nameKo": "수작 : 진화하는 약동",
+      "nameEn": "Artwork: Evolving Pulsation",
+      "descKo": "턴 시작시, 약지 소속 인격이 2인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n약지 신체파 소속 인격의 기본 스킬 적중시 대상에게 [SlashResistDown] 1 부여 (스킬당 1회, 턴당 2회)\n\n약지 소속 인격이 가하는 피해량 +20%\n\n턴 시작시 모든 적들의 [Laceration] 위력의 합이 99 이상이면, 약지 신체파 소속 인격이 [RingFingerPhysical] 1 얻음"
+    },
+    {
+      "id": 9264,
+      "nameKo": "수작 : 박제된 야성",
+      "nameEn": "Artwork: Taxidermied Ferity",
+      "descKo": "턴 시작시, 약지 소속 인격이 2인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n약지 야수파 소속 인격의 기본 스킬 적중시 대상에게 [HitResistDown] 1 부여 (스킬당 1회, 턴당 2회)\n\n약지 소속 인격이 가하는 피해량 +20%\n\n턴 시작시 모든 적들의 [Laceration] 위력의 합이 99 이상이면, 약지 야수파 소속 인격이 [RingFingerFauvism] 1 얻음"
+    },
+    {
+      "id": 9265,
+      "nameKo": "중지식 너클",
+      "nameEn": "The Middle Styled Knuckle-dusters",
+      "descKo": "적의 타격 내성이 1.5 이하인 경우, 타격 내성 +0.3."
+    },
+    {
+      "id": 9266,
+      "nameKo": "텅 빈 새장",
+      "nameEn": "Unoccupied Birdcage",
+      "descKo": "공격 가중치가 2 이상인 스킬 공격 종료 시, 사용한 스킬 속성의 E.G.O 자원 +(적에게 적중한 횟수 / 2). (소수점 <noparse>버림</noparse>, 스킬당 최대 5)\n\n공격 가중치가 2 이상인 스킬로 크리티컬이 발생했다면, 공격 종료시 제일 적게 보유한 E.G.O 자원 +(크리티컬이 발생한 코인 수). (최대 3)"
+    },
+    {
+      "id": 9267,
+      "nameKo": "달궈진 놋쇠",
+      "nameEn": "Searing Brass",
+      "descKo": "[Combustion] 위력 최댓값 +11\n\n전투 중 가장 처음으로 부여하는 [Combustion] 위력 부여 값 3배로 증가 (전투당 1회)\n\n적이 [Combustion] 피해를 입을 때, [Combustion] 위력만큼 분노 피해\n\n[Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 스킬의 피해량 +20%"
+    },
+    {
+      "id": 9268,
+      "nameKo": "모든 것의 본능",
+      "nameEn": "Universal Instinct",
+      "descKo": "턴 종료시, 무작위 약지 소속 인격 ([Laceration]을 보유한 적 수)명에게 다음 턴에 무작위 죄악 속성 <noparse>피해량 증가</noparse> 1 부여 (턴당 인격 별로 최대 1회, 집중 전투일 경우 부위로 판정)\n\n약지 소속 인격이 가하는 피해량 +10%"
+    },
+    {
+      "id": 9269,
+      "nameKo": "등장 전용 붐박스",
+      "nameEn": "Boombox of Dramatic Entrances",
+      "descKo": "타격 속성 스킬로 공격 적중 시, 해당 아군이 입힌 피해량의 5%만큼 체력 회복\n\n반격 스킬 적중 시 정신력 5 회복 (인격별 턴당 2회)"
+    },
+    {
+      "id": 9270,
+      "nameKo": "작. 형. 등장",
+      "nameEn": "ENTER: The B.B.",
+      "descKo": "아군 피격 시 공격자의 [Laceration] 횟수가 4 증가하고 피격된 아군은 [AttackUp] 3 얻음 (스킬당 1회)\n\n중지 소속 인격이 사용하는 기본 스킬의 기본 위력 +1, 피해량 +(30/코인 수)%\n- 턴 시작 시 중지 소속 인격이 3인 이상이면, 대신 기본 위력 +1, 피해량 +(60/코인 수)%\n- 5인 이상이면, 대신 기본 위력 +2, 피해량 +(90/코인 수)%\n\n타격 속성 스킬로 공격 적중 시, 해당 아군이 입힌 피해량의 10%만큼 체력 회복\n\n반격 스킬 적중 시 정신력 5 회복 (인격별 턴당 2회)\n\n전투 시작 시 반격 스킬을 장착한 아군이 이번 턴에 반격 스킬을 사용하지 못했으면, 턴 종료 시 다음 턴에 [PlusCoinValueUp] 1, [MinusCoinValueDown] 1 얻음"
+    },
+    {
+      "id": 9271,
+      "nameKo": "흑수환 - 묘",
+      "nameEn": "Heishou Bolus - Mao",
+      "descKo": "흑수 - 묘 소속 인격이 스테이지에 첫 등장 시 1턴동안 속도 최솟값이 10으로 유지됨 (속도 최솟값이 10 이상이면, 이 효과는 발동하지 않음)\n\n자신에게 [LegStrength]가 있으면, 기본 스킬의 합 위력 +1, 피해량 +10%"
+    },
+    {
+      "id": 9272,
+      "nameKo": "암약",
+      "nameEn": "Shadowlurking",
+      "descKo": "흑수 - 묘 소속 인격이 스테이지에 첫 등장 시 3턴동안 속도 최솟값이 10으로 유지됨 (속도 최솟값이 10 이상이면, 이 효과는 발동하지 않음)\n\n자신의 [LegStrength] 수치 1당, 기본 스킬의 합 위력 +1, 피해량 +10%\n\n[BurstAgility] 부여 시 [BurstAgility]이 없는 적 2명에게 추가 부여함 (턴당 1회, 집중 전투에서는 부위로 판정)\n\n자신의 속도가 대상보다 빠를 때, 스킬로 부여하는 [Burst] 혹은 [Burst] 횟수를 대상에게 (속도 차 / 3)만큼 추가 부여 (최대 3)\n\n턴 종료시 흑수 - 묘 소속이면, 다음 턴에 [Agility] 2 얻음\n자신의 속도가 대상보다 빠르거나 일방 공격을 할 경우, (속도 차 / 3)만큼 참격 피해량 +10% (최대 30%)\n자신의 속도가 대상보다 빠르면, (속도 차 / 3)당 받는 피해량 -10% (최대 30%)"
+    },
+    {
+      "id": 9273,
+      "nameKo": "붉게 얽힌 거미집",
+      "nameEn": "Spiderweb Entangled in Red",
+      "descKo": "사망한 아군 인격 1명당, 모든 아군의 공격 레벨 1, 방어 레벨 1 증가 (최대 10)\n\n거미집의 검 료슈가 덱에 편성되어 있으면, 거미집의 검 료슈 이외의 인격이 사망할 시 전투 종료 후 부활이 발동하지 않음 (보스층, 히든 노드 클리어)\n\n[편성 1번 인격 전용 효과]\n\n턴 시작 시 자신을 제외한 모든 아군이 사망했을 경우, [RedButterfly] 얻음\n\n[거미집의 검 료슈 전용 효과]\n\n스테이지에 첫 등장 시 사망한 거미집 소속 아군 인격 1명당, [PhantomIncisionTotalID] 5 얻음\n사망한 거미집 소속 아군 인격 2명당, 최종 위력 +1, 코인 위력 +1, 가하는 피해량 10% (각각 최대 3, 30%)\n거미집의 검 료슈 외에 생존한 아군이 없으면, 모든 선택지 보정 +12"
+    },
+    {
+      "id": 9274,
+      "nameKo": "오랏줄",
+      "nameEn": "Ohra Bond",
+      "descKo": "적에게 크리티컬 적중시 다음 턴에 [Binding] 1 부여 (턴당 2회)\n[Binding]을 보유한 적에게 스킬 적중시, [Breath] 1 얻음. (인격당 턴당 2회)\n\n턴 시작 시 [Laceration]을 보유한 모든 적이 자신의 [Binding] 수치만큼 [AttackDown] 얻음 (최대 5)\n\n턴 시작 시 모든 적(집중 전투면 부위로 판정)에게 [Binding]이 부여되어있다면, 모든 아군이 [Breath] 3 얻음"
+    },
+    {
+      "id": 9275,
+      "nameKo": "N사 고정팀 가방",
+      "nameEn": "N Corp. Service des Clous Briefcase",
+      "descKo": "[Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬로 적에게 적중 시 [NailPersonality] 1 부여 (스킬당 1회)\n[NailPersonality]을 보유한 적에게 [VibrationExplosion]을 적용했으면 다음 턴에 [Binding] 1 부여 (턴당 3회)"
+    },
+    {
+      "id": 9276,
+      "nameKo": "백자연적",
+      "nameEn": "Baekja Water Dropper",
+      "descKo": "아군 인격이 [SupportProtect]를 얻을 때 [AttackDmgUp] 2, [Protection] 2 얻음\n\n[편성 1번 전용 효과]\n턴 종료시 다음 턴에 [Agility] 2 얻음\n인격의 속도가 적보다 빠르면, 속도 차이당 피해량 +3% (최대 30%)"
+    },
+    {
+      "id": 9277,
+      "nameKo": "창포검",
+      "nameEn": "Flagroot Cane Sword",
+      "descKo": "아군이 이번 턴에 적에게 피격당하지 않았으면, 다음 턴에 [SlashDamageUp] 1 얻음\n아군이 적에게 피격 시, [Breath]을 4 얻고 이번 턴과 다음 턴에 [CriticalDamageUp] 1 얻음 (인격당 턴당 1회)\n- 검계 소속 인격이면, 이 기프트의 효과를 2배로 받음"
+    },
+    {
+      "id": 9278,
+      "nameKo": "바스라진 목제 형구",
+      "nameEn": "Crushed Wooden Manacle",
+      "descKo": "참격 스킬을 사용하여 적에게 적중 시 다음 턴에 [DefenseDown] 1 부여 (스킬당 2회)\n아군이 공격하는 적보다 속도가 빠르면, 속도 차이 1당 기본 공격 스킬 피해량 +3% (최대 12%)\n- 적이 [Binding] 상태면, 피해량 증가량과 최대치가 2배로 적용됨"
+    },
+    {
+      "id": 9279,
+      "nameKo": "민무늬 코등이",
+      "nameEn": "Unadorned Sword-guard",
+      "descKo": "[Breath] 1당, 참격 스킬의 피해량 +1% (최대 15%)"
+    },
+    {
+      "id": 9280,
+      "nameKo": "본국검보[本國劍譜]",
+      "nameEn": "The Book of the Homeland Swordplay [本國劍譜]",
+      "descKo": "적의 참격 내성이 1.5 이하인 경우, 참격 내성 +0.3\n참격 스킬 공격 레벨 +2\n참격 내성이 약점(내성 1.0 초과, 흐트러짐 제외)인 적 공격 시, 참격 피해량 +(5+대상의 참격 내성 x10)% (최대 25%).\n\n[Breath] 1당, 참격 스킬의 피해량 +1.5% (최대 30%)\n\n검계 소속 인격을 제외한 편성 순서가 가장 빠른 S사 소속 인격 1인을 검계 소속으로 취급하고, 매 턴 [BongukGiftEnhance] 부여\n\n턴 시작시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함)\n- 전투 시작 시 분노, 오만 스킬을 장착한 검계 소속 아군 인격에게 [BongukGiftEnhance] 1 부여"
+    },
+    {
+      "id": 9282,
+      "nameKo": "날개 모양 양초",
+      "nameEn": "Wing-shaped Waxen Candle",
+      "descKo": "턴 시작시, <noparse>새벽 사무소</noparse> 소속 인격이 3인 이상일 때 발동 (편성 인원을 기준으로 함)\n첫 턴이면, 모든 아군에게 [DawnLight] 2 부여\n<noparse>새벽 사무소</noparse> 해결사 싱클레어가 전투 시작시 정신력을 10 회복하고, '불안정한 자아의 껍질' 패시브 효과로 불안정 E.G.O 밀랍날개 상태가 되는 정신력 조건이 25로 감소\n\n[<noparse>새벽 사무소</noparse> 소속 인격 전용 효과]\n기본 스킬의 공격 적중 시 대상에게 [Combustion] 2, [Vibration] 2 부여 (스킬당 1회)\n<noparse>새벽 사무소</noparse> 소속 인격을 [Combustion], [Vibration]을 부여하는 인격으로 취급됨\n- 이 효과로 인해서 기본 스킬이 [Combustion], [Vibration]을 부여하는 스킬로 취급됨\n스테이지 시작시 <noparse>새벽 사무소</noparse> 해결사 파우스트 인격이 전투에 등장해 있으면, [Firstlight] 1 부여"
+    },
+    {
+      "id": 9283,
+      "nameKo": "상납된 시가",
+      "nameEn": "Tributary Cigar",
+      "descKo": "턴 시작시, 엄지 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함)\n엄지 소속 인격이 턴 시작 시 [PlusCoinValueUp] 1, [AttackDmgUp] 2 얻음\n엄지 소속 인격 1명당 엄지 소속 인격이 [AttackUp] 1 얻음 (최대 4)\n대상이 보유한 [VibrationIgnition] 1당 피해량 +1% (최대 20%)\n- [Bullet]을 소모하는 스킬이면, 추가로 +1% (최대 20%)\n- 엄지 소속이면, 추가로 +1% (최대 20%)\n\n자신의 스킬 효과로 [VibrationExplosion]이 발동되었다면, 다음 턴에 [AttackUp] 2 얻음 (턴당 3회)\n\n거미집 엄지 아비 로쟈의 스킬 3 공격 종료시 거미집 엄지 제자 히스클리프에게 [EvolvingManual] 1 부여"
+    },
+    {
+      "id": 9403,
+      "nameKo": "흑단 브로치",
+      "nameEn": "Ebony Brooch",
+      "descKo": "스테이지 첫 턴 시작 시, 모든 적에게 [Burst] 위력 2, [Burst] 횟수 2 부여.\n\n3턴 동안 턴 종료 시, 모든 적에게 다음 턴에 [Binding] 2 부여"
+    },
+    {
+      "id": 9404,
+      "nameKo": "갇힌 구더기",
+      "nameEn": "Contained Maggots",
+      "descKo": "적에게 색욕 또는 탐식 속성 공격 스킬 적중시, 대상에게 [Muckworm] 2 부여 (E.G.O 스킬 제외).\n\n[Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬일 경우에는 효과가 강화되어 [Muckworm] 3 부여."
+    },
+    {
+      "id": 9407,
+      "nameKo": "오더메이드",
+      "nameEn": "Made-to-Order",
+      "descKo": "[편성 3번 인격 전용 효과]\n\n스테이지 시작 시, [Vibration] 횟수 3을 획득.\n\n턴 시작 시, [Protection] 1, [AttackDmgUp] 1, [ResultEnhancement] 1 얻음."
+    },
+    {
+      "id": 9408,
+      "nameKo": "귀신 들린 신발",
+      "nameEn": "Haunted Shoes",
+      "descKo": "[편성 2번 인격 전용 효과]\n\n스테이지 시작 시, [Sinking] 횟수 3을 획득.\n\n턴 시작 시, [Protection] 1, [AttackDmgUp] 1, [ResultEnhancement] 1 얻음."
+    },
+    {
+      "id": 9409,
+      "nameKo": "얼어붙은 아우성",
+      "nameEn": "Frozen Cries",
+      "descKo": "턴 시작 시 속도가 제일 낮은 인격 하나에게 효과 적용.\n\n해당 아군이 합에서 승리하거나 적에게 피격 시, 적에게 [Sinking] 위력 3 부여."
+    },
+    {
+      "id": 9410,
+      "nameKo": "서릿발 발자국",
+      "nameEn": "Hoarfrost Footprint",
+      "descKo": "웨이브 첫 턴 시작 시 아군 전체가 [Sinking] 횟수 3을 획득하고 적 전체(환상체일 경우, 모든 부위)에게 [Sinking] 위력 4, [Sinking] 횟수 8 부여.\n\n[Sinking] 상태인 적의 합 위력이 2만큼 감소하고 효과를 받은 대상이 아군 인격에게 합 패배 시 [Sinking] 위력 2, 아군 인격에게 피해를 입힐 경우 [Sinking] 위력 3 부여."
+    },
+    {
+      "id": 9413,
+      "nameKo": "못과 망치의 책",
+      "nameEn": "Nagel und Hammer Scriptures",
+      "descKo": "아군이 [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬로 적과 합하여 승리 시, [NailPersonality] 1 ~ 2 부여.\n\nN사 광신도 소속일 경우, 턴 시작 시 광신 1 얻음."
+    },
+    {
+      "id": 9414,
+      "nameKo": "핏빛 갈기",
+      "nameEn": "Blood-red Mane",
+      "descKo": "분노 또는 색욕 속성 공격 스킬을 보유한 모든 인격에게 효과 적용.\n\n턴 종료 시 이번 턴에 공격 스킬로 적에게 피해를 받지 않았다면, 다음 턴에 [Agility] 2, [Endurance] 2 얻음.\n\n턴 종료 시 이번 턴에 공격 스킬로 적에게 피해를 받았다면, 다음 턴에 [Binding] 2 얻고 합 위력 + 2."
+    },
+    {
+      "id": 9415,
+      "nameKo": "불결함",
+      "nameEn": "Squalidity",
+      "descKo": "아군이 [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬로 [Laceration] 상태인 적을 공격할 경우, 대상에게 입히는 피해량 +15%.\n\n적의 체력이 최대 체력의 33% 이하인 경우, 효과가 강화되어 입히는 피해량 +25%."
+    },
+    {
+      "id": 9416,
+      "nameKo": "완전함",
+      "nameEn": "Wholeness",
+      "descKo": "아군이 [Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬로 적과 합하여 승리 시, [NailPersonality] 2 ~ 3 부여.\n\nN사 광신도 소속 인격이 적을 공격할 때 피해량 +25%, 턴 시작 시 광신 1 얻음. 해당 소속 인격의 정신력이 최대이거나 이전 턴에 색욕 공명을 3 이상 했으면, 해당 인격이 [AttackDmgUp] 3을 추가로 얻음.\n\nN사 광신도 소속 인격의 최종 위력 +2, 더하기 코인 위력 +1, 빼기 코인 위력 -1, 공격 스킬의 [NailPersonality] 부여량 +1.\n\nN사 광신도 소속 인격이 <기계 융화 생명체>인 적에게 가하는 기본 스킬 피해량 +50%"
+    },
+    {
+      "id": 9419,
+      "nameKo": "생강꽃 가지",
+      "nameEn": "Spicebush Branch",
+      "descKo": "이번 전투 동안 스킬 1, 스킬 2, 스킬 3을 전부 한 번씩 사용할 때마다 다음 턴에 효과 발동.\n\n턴 시작 시, [Agility] 1, [SkillPowerUp] 1 얻음 (최대 3회까지 누적)."
+    },
+    {
+      "id": 9420,
+      "nameKo": "만화경",
+      "nameEn": "Kaleidoscope",
+      "descKo": "턴 시작 시 자신과 동일한 소속 인격이 존재할 경우, 자신을 제외한 동일한 소속 인격 수만큼 [AttackUp]를 얻음 (최대 4).\n\n기술해방연합 소속의 인격의 합 위력 +1."
+    },
+    {
+      "id": 9423,
+      "nameKo": "깨진 안경",
+      "nameEn": "Broken Glasses",
+      "descKo": "아군이 자신보다 속도가 높은 적과 합을 진행할 때, 합 위력 +1.\n\n아군이 자신보다 속도가 높은 적과 합을 진행하여 합 승리 시, 다음 턴에 [AttackUp] 2 얻음 (최대 4)."
+    },
+    {
+      "id": 9424,
+      "nameKo": "부치지 못한 편지",
+      "nameEn": "Unmailed Letter",
+      "descKo": "[편성 1번, 2번 인격 전용 효과]\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 사용하여 합 승리 시, 대상 적에게 [Burst] 위력 5, [Burst] 횟수 3 부여 (인격 별로 턴 당 1회).\n\n자신보다 속도가 낮은 적과 합을 진행할 때, 최종 위력 +1, 피해량 +25%.\n\n[AttackUp] 버프를 보유한 적과 합하여 승리 시, 다음 턴 동안 자신은 [AttackUp] 3을 얻고 합에서 패배한 적에게는 [AttackDown] 3 부여 (인격별 턴당 최대 3회)"
+    },
+    {
+      "id": 9427,
+      "nameKo": "마을을 지킬 작살",
+      "nameEn": "Town-protecting Harpoon",
+      "descKo": "[편성 6번 인격 전용 효과]\n턴 종료 시, 현재 체력이 최대 체력의 30% 미만이면, 다음 턴에 [Enhancement] 1 얻음"
+    },
+    {
+      "id": 9428,
+      "nameKo": "고래의 심장",
+      "nameEn": "Cetacean Heart",
+      "descKo": "[Laceration] 또는 특수 출혈이 부여된 적에게 공격 스킬 적중 시 [Breath] 1을 얻음 (인격별 턴당 3회 발동)\n\n스킬 적중 시 크리티컬이 발생했다면, 50% 확률로 다음 턴에 [PenetrateResultUp] 1 얻음 (인격별 턴당 2회 발동, E.G.O 스킬 포함, 반격 포함)\n\n기본 스킬로 크리티컬 앞면 적중 시 해당 코인으로 부여하는 부정적인 효과의 수치가 1 증가함 (인격별 턴당 1회 발동, E.G.O 스킬 제외, 반격 포함)"
+    },
+    {
+      "id": 9429,
+      "nameKo": "작살 의족",
+      "nameEn": "Harpoon Prosthetic Leg",
+      "descKo": "턴 종료 시 [Breath] 위력과 [Breath] 횟수의 합이 가장 높은 아군 하나에게 다음 턴에 [Agility] 2, [AttackUp] 2, [AttackDmgUp] 2 부여.\n\n피쿼드호 소속 인격의 최대 속도값 +1."
+    },
+    {
+      "id": 9430,
+      "nameKo": "앞을 비추는 가스등",
+      "nameEn": "Guiding Gas Lamp",
+      "descKo": "웨이브 첫 턴 시작 시, 모든 아군이 [Breath] 5 얻고 [Breath] 횟수 5 증가.\n\n턴 종료 시 [Breath] 위력과 [Breath] 횟수의 합이 가장 높은 아군 하나에게 다음 턴에 [Agility] 2, [AttackUp] 3, [AttackDmgUp] 3 부여.\n\n피쿼드호 소속 인격의 스킬 위력 +2, 최대 속도값 +2."
+    },
+    {
+      "id": 9431,
+      "nameKo": "부서진 바이올린",
+      "nameEn": "Broken Violin",
+      "descKo": "[편성  5번, 6번 인격 전용 효과]\n\n자신의 체력이 45% 이하가 되면, 합 승리 시 [AttackUp] 1, [TakeHpHealIncrease]를 1 얻음 (캐릭터당 턴 당 2회)\n\n자신의 체력이 20% 이하가 되면, 효과를 대신하여 스킬 사용시 [AttackUp] 1, [TakeHpHealIncrease]를 1 얻음 (캐릭터당 턴 당 2회)"
+    },
+    {
+      "id": 9432,
+      "nameKo": "모형 저택 오르골",
+      "nameEn": "Manor-shaped Music Box",
+      "descKo": "턴 종료시 흐트러짐 상태가 되었을 때, 흐트러짐 상태가 해제되고, 다음 턴 시작 시 모든 적에게 [Sinking] 위력 4, [Sinking] 횟수 4 부여 (전투당 1회 발동, 강제 흐트러짐 제외, 집중 전투에서는 부위로 판정)\n\n적 처치 시 [Sinking] 횟수가 가장 낮은 적 1명의 [Sinking] 횟수 2 증가 (턴당 3회 발동, 집중 전투에서는 부위로 판정)"
+    },
+    {
+      "id": 9433,
+      "nameKo": "치프 버틀러의 비급서",
+      "nameEn": "Chief Butler's Secret Arts",
+      "descKo": "웨이브 첫 턴 시작 시, 속도가 제일 낮은 적 하나(환상체일 경우, 무작위 부위 하나)를 선택하여 다음 턴부터 5턴 동안 [Binding] 5를 부여.\n\n합 승리 시 대상보다 속도가 높을 경우, 대상과의 속도 차이만큼 정신력을 회복하고 그 수치의 절반만큼 공격 레벨이 증가 (해당 스킬에만 적용되며, 공격 레벨 증가량 최대 3)."
+    },
+    {
+      "id": 9434,
+      "nameKo": "손거울",
+      "nameEn": "Handheld Mirror",
+      "descKo": "웨이브 첫 턴 시작 시, 속도가 제일 낮은 적 둘(환상체일 경우 무작위 부위 둘, 적이 단일 대상일 경우 효과가 중첩되지 않음)를 선택하여 다음 턴부터 턴 시작 시 [Binding] 5, [DefenseDown] 3을 부여.\n\n적이 흐트러짐에서 풀려날 때, 보유한 흐트러짐 구간이 없다면 대상의 현재 체력 기준 66%에 새로운 흐트러짐 구간 추가 (전투 당 3회).아군이 [Vibration] 위력 또는 [Vibration] 횟수를 부여하는 공격 스킬(본인 또는 아군을 대상으로 하는 경우 포함)로 적을 흐트러뜨릴 경우 (E.G.O 스킬 제외), 다음 턴에 대상이 보유한 [Vibration] 위력의 절반만큼 다른 무작위 적들(환상체일 경우, 부위)에게 [Vibration] 위력을 나누어 부여하고 흐트러진 대상은 보유한 [Vibration] 위력이 2배로 증가."
+    },
+    {
+      "id": 9435,
+      "nameKo": "버틀러식 포박술",
+      "nameEn": "Butler Style Binding Arts",
+      "descKo": "턴 시작 시, 이전 턴에 흐트러짐 상태에서 회복한 적에게 [Binding] 1 부여\n\n체력 비율이 가장 높은 아군이 공격 적중 시, 대상이 흐트러짐 상태라면, 흐트러짐 단계에 따라 피해량 +7.5%"
+    },
+    {
+      "id": 9436,
+      "nameKo": "굴절 유리관",
+      "nameEn": "Refraction Glass Pod",
+      "descKo": "일반 전투에서 [Sinking] 위력과 [Sinking] 횟수의 합이 10 이상인 적에게 공격 적중시, 대상의 정신력이 -45이면,\n대상의 ([Sinking] 위력 / 2)만큼 우울 피해를 입힘 (스킬당 1회 발동)\n\n집중 전투에서 [Sinking] 위력과 [Sinking] 횟수의 합이 10 이상인 적에게 공격 적중시,\n대상의 ([Sinking] 위력 / 2)만큼 우울 피해를 입힘 (스킬당 1회 발동)\n\n적에게 공격 적중한 스킬이 [Sinking](횟수, 특수 <noparse>침잠</noparse> 포함)을 부여하는 스킬일 경우, ([Sinking] 위력/2) 대신 ([Sinking] 위력)만큼 우울 피해를 입힘 \n(턴에서 처음으로 공격 적중한 [Sinking] 부여 스킬에만 적용)"
+    },
+    {
+      "id": 9437,
+      "nameKo": "라만차랜드 자유이용권",
+      "nameEn": "La Manchaland All-day Pass",
+      "descKo": "[Laceration], 특수 출혈과 [Burst]의 합이 10 이상 부여된 적에게 공격 적중 시 [Breath] 위력 1을 얻음, 자신의 [Breath] 횟수 1 증가 (스킬당 최대 2회 발동)"
+    },
+    {
+      "id": 9438,
+      "nameKo": "승리의 증표",
+      "nameEn": "Token of Victory",
+      "descKo": "적 처치 시 현재 정신력이 가장 낮은 아군 1명의 정신력 3 회복.\n\n공격 종료 시 [Laceration], 특수 출혈과 [Burst]의 합이 10 이상 부여된 적이 사망한 경우, 다음 턴에 아군 중 1명이 [AttackUp] 2 얻음 (대상을 처치한 아군에게 우선으로 부여)"
+    },
+    {
+      "id": 9439,
+      "nameKo": "먹어치우는 큐브",
+      "nameEn": "Devouring Cube",
+      "descKo": "아군 사망 시 해당 아군의 1,2 스킬 속성의 E.G.O 자원 1개씩 얻음.\n\n공격 종료 시 적이 사망했다면, 무작위 E.G.O 자원 1개 획득 (스킬당 최대 1회)"
+    },
+    {
+      "id": 9440,
+      "nameKo": "퍼레이드의 가면",
+      "nameEn": "Mask of the Parade",
+      "descKo": "혈귀인 모든 아군의 기본 스킬 코인 위력 +1\n\n적이 증원되는 전투에서 새로운 적이 등장하면, 전투 시작 시 해당 적에게 [Laceration] 3, [Laceration] 횟수 3 부여.\n\n아군에 <혈귀>가 있다면, 적이 증원될 때 모든 적의 [Laceration]을 1회 발동시키고, 모든 적의 [Laceration] 횟수 1 감소"
+    },
+    {
+      "id": 9701,
+      "nameKo": "뜨거운 육즙 다리살",
+      "nameEn": "Hot ‘n Juicy Drumstick",
+      "descKo": "스킬로 적에게 [Combustion] 부여 시 [Combustion] 횟수 3 증가 (턴 당 최대 3회)"
+    },
+    {
+      "id": 9702,
+      "nameKo": "목이 뻑뻑 가슴살",
+      "nameEn": "Dry-to-the-Bone Breast",
+      "descKo": "스킬로 적에게 [Burst] 부여 시 [Burst] 횟수 3 증가 (턴 당 최대 3회)"
+    },
+    {
+      "id": 9703,
+      "nameKo": "탱고 닭양념장",
+      "nameEn": "Tango Marinade",
+      "descKo": "대상보다 속도가 높다면, 합 위력 (속도/3)만큼 증가 (최대 3)."
+    },
+    {
+      "id": 9704,
+      "nameKo": "오염된 실과 바늘",
+      "nameEn": "Contaminated Needle & Thread",
+      "descKo": "매 턴마다 처음으로 적에게 피해를 입힌 스킬에 적용.\n\n(피해량/3)만큼 [Laceration] 위력을 부여."
+    },
+    {
+      "id": 9705,
+      "nameKo": "날카로운 실과 바늘",
+      "nameEn": "Sharp Needle & Thread",
+      "descKo": "매 턴마다 처음으로 적에게 피해를 입힌 스킬의 (피해량/2)만큼 추가 고정 피해를 입힘."
+    },
+    {
+      "id": 9706,
+      "nameKo": "기름때 찌든 스패너",
+      "nameEn": "Oil-gunked Spanner",
+      "descKo": "타격 스킬의 피해량 +10%\n\n타격 스킬 마지막 코인 적중 시, 적에게 [Vibration] 위력 2 부여. (턴 당 1회)"
+    },
+    {
+      "id": 9707,
+      "nameKo": "반짝이는 폐품",
+      "nameEn": "Twinkling Scrap",
+      "descKo": "보호막을 보유한 아군이 적에게 피격 시, 고정 피해 3을 반사하여 입힘. (보호막 피해를 입지 않은 경우에는 반사하지 않음)"
+    },
+    {
+      "id": 9708,
+      "nameKo": "크랲게 뇌수 담금주",
+      "nameEn": "Trash Crab Brain Wine",
+      "descKo": "아군이 [Burst] 위력 또는 [Burst] 횟수를 부여하는 스킬로 [Burst] 상태인 적을 공격할 때, 대상의 [Burst] 횟수에 비례하여 입히는 피해량 +(대상의 [Burst] 횟수x1.25, 최대 50)%.\n\n아군이 흐트러짐 상태에서 풀려날 때 최대 체력의 20%만큼 체력을 회복 (전투당 2회)."
+    },
+    {
+      "id": 9709,
+      "nameKo": "털방울 모자",
+      "nameEn": "Pom-pom Hat",
+      "descKo": "아군이 턴 종료 시 피해를 입힌 공격 스킬 수에 비례하여 다음 턴에 [Breath] 위력 1 획득.\n\n집중 전투 방식의 전투 스테이지에서는 효과가 강화되어 [Breath] 위력 3 획득."
+    },
+    {
+      "id": 9710,
+      "nameKo": "거대한 선물 보따리",
+      "nameEn": "Huge Gift Sack",
+      "descKo": "턴 시작 시, 체력이 가장 낮은 아군에게 [Breath] 2, [Breath] 횟수 2, [Protection] 2 부여."
+    },
+    {
+      "id": 9711,
+      "nameKo": "슬픈 봉제인형",
+      "nameEn": "Sad Plushie",
+      "descKo": "아군이 본인의 정신력에 비례하여 적에게 입히는 피해량 +(정신력 절댓값/1.5, 최소 0)%\n\n더하기 코인 스킬을 보유한 아군이 흐트러짐 상태에서 풀려날 때 정신력 최대로 회복 (침식 상태일 경우에는 발동하지 않음).\n\n모든 스킬이 빼기 코인 스킬인 아군의 경우에는 턴 시작 시 [Paralysis] 3 얻음."
+    },
+    {
+      "id": 9712,
+      "nameKo": "검은 장부",
+      "nameEn": "Black Ledger",
+      "descKo": "스테이지 첫 턴 시작 시, 등장한 적의 수만큼 무작위 E.G.O 자원을 획득.\n\n전투에 참여한 인격 중 검계 또는 흑운회 소속이 4인 이상일 경우 (출격 인원을 기준으로 함) 효과가 강화되어, 무작위가 아닌 제일 적게 보유한 E.G.O 자원을 획득."
+    },
+    {
+      "id": 9713,
+      "nameKo": "녹슨 칼자루",
+      "nameEn": "Rusted Hilt",
+      "descKo": "아군이 턴 시작 시 참격 위력 증가 1 얻음.\n\n검계 또는 흑운회 소속일 경우 효과가 강화되어 참격 위력 증가 2 얻음."
+    },
+    {
+      "id": 9714,
+      "nameKo": "조각난 칼날",
+      "nameEn": "Fractured Blade",
+      "descKo": "이번 전투 동안 공격 스킬 효과로 적에게 [Laceration] 위력 또는 특수 출혈을 처음으로 부여할 경우, [Laceration] 횟수 2 추가로 부여 (전투 당 1회).\n\n흑운회 소속일 경우 효과가 강화되어 적에게 처음으로 피해를 주었을 경우, [Laceration] 위력 4, [Laceration] 횟수 4 추가로 부여."
+    },
+    {
+      "id": 9715,
+      "nameKo": "부서진 칼날",
+      "nameEn": "Broken Blade",
+      "descKo": "아군이 적에게 치명타 피해를 입힐 때, 보유한 ([Breath] 위력/3)만큼 추가 오만 피해를 입힘.\n\n검계 소속일 경우 효과가 강화되어, 보유한 ([Breath] 위력/2)만큼 추가 오만 피해를 입힘."
+    },
+    {
+      "id": 9716,
+      "nameKo": "붉은 색술",
+      "nameEn": "Red Tassel",
+      "descKo": "적의 참격 내성이 1.5 이하인 경우, 참격 내성 +0.3."
+    },
+    {
+      "id": 9717,
+      "nameKo": "장관",
+      "nameEn": "Sublimity",
+      "descKo": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 참격 위력 증가 2 얻음, 가하는 참격 피해량 +35%.\n\n흑운회 소속 인격이 턴 시작 시 대상에게 처음으로 피해를 주었을 경우, [Laceration] 위력 4, [Laceration] 횟수 4 추가로 부여 (턴 당 1회)."
+    },
+    {
+      "id": 9718,
+      "nameKo": "부동",
+      "nameEn": "Unbending",
+      "descKo": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 참격 위력 증가 2 얻음, 가하는 참격 피해량 +35%.\n\n검계 소속 인격이 적에게 치명타 피해를 입힐 때, 보유한 [Breath] 위력만큼 추가 오만 피해를 입힘."
+    },
+    {
+      "id": 9719,
+      "nameKo": "해진 삿갓",
+      "nameEn": "Ragged Bamboo Hat",
+      "descKo": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +50%\n\n검계 소속일 경우, [Breath] 상태일 때 치명타 발동 확률이 100%로 고정됨.\n\n검계 소속일 경우 효과가 강화되어 치명타로 가하는 피해량이 1.5배 증가"
+    },
+    {
+      "id": 9720,
+      "nameKo": "낡은 도포",
+      "nameEn": "Old Dopo Robe",
+      "descKo": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +50%\n\n검계 소속일 경우 스킬 1의 코인 위력 +1, 해당 스킬이 단일 코인인 경우에는 코인 위력 +3.\n\n[검계 우두머리 뫼르소 전용 효과] '육참' 스킬을 장착한 턴 동안 흐트러지지 않음. '육참' 스킬 합 최종 위력 -36, '골단' 스킬의 가하는 피해량 +50%."
+    },
+    {
+      "id": 9721,
+      "nameKo": "은빛 시계 케이스",
+      "nameEn": "Silver Watch Case",
+      "descKo": "[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬(E.G.O 스킬 제외)로 적에게 피해를 입힐 때, 가하는 피해량 +10%.\n\n해당 스킬로 적에게 이번 턴 동안 처음으로 [VibrationExplosion]을 적용하였다면, 다음 턴에 [Vibration] 횟수 2 부여 (턴 당 1회)."
+    },
+    {
+      "id": 9722,
+      "nameKo": "빛바랜 시계 케이스",
+      "nameEn": "Faded Watch Case",
+      "descKo": "자신보다 속도가 높은 적과 합을 진행할 때, 합 위력 +1.\n\n자신보다 속도가 높은 적에게 피해를 가할 때, 다음 턴에 대상에게 [Vibration] 위력 3, [Vibration] 횟수 2 부여 (턴 당 1회)."
+    },
+    {
+      "id": 9723,
+      "nameKo": "경고장",
+      "nameEn": "Warning Notice",
+      "descKo": "턴 종료 시, 속도가 제일 빠른 적 1명에게 다음 턴에 [Binding] 1 부여 (환상체일 경우, 부위 하나).\n\n대상이 [Vibration] 또는 특수 진동을 보유한 경우, 효과가 강화되어 [Binding] 2 부여.\n\n아군이 [Binding]을 보유한 대상을 공격할 때, 가하는 피해량 +(5 + [[Binding] 수치x2.5])% (최대 15%)."
+    },
+    {
+      "id": 9724,
+      "nameKo": "에칭 시계침",
+      "nameEn": "Etched Clock Hands",
+      "descKo": "웨이브 첫 턴 시작 시, 속도가 제일 낮은 적 3명에게 (9-현재 속도)만큼 [Vibration] 위력 부여 (최소 3).\n\n턴 시작 시 [Vibration] 또는 특수 진동을 12 이상 보유한 적을 대상으로 가하는 피해량 +10%."
+    },
+    {
+      "id": 9725,
+      "nameKo": "녹슨 시계침",
+      "nameEn": "Rusted Clock Hands",
+      "descKo": "웨이브 첫 턴 시작 시, 속도가 제일 높은 적 1명에게 (9-현재 속도)만큼 [Vibration] 위력(최소 3)과 그 수치의 절반만큼 [Vibration] 횟수를 부여(올림하여 처리, 환상체일 경우 부위 하나).\n\n턴 시작 시 [Vibration] 또는 특수 진동을 12 이상 보유한 적에게 받는 피해량 -10%."
+    },
+    {
+      "id": 9726,
+      "nameKo": "낙수의 잔",
+      "nameEn": "Chalice of Trickle-down",
+      "descKo": "[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬(E.G.O 스킬 제외)을 보유한 아군이 적과 합하여 승리 시, [Vibration] 위력 2, [Vibration] 횟수 2 부여 (턴 당 2회).\n\n유로지비 소속 인격일 경우 효과가 강화되어, [Vibration] 위력 3, [Vibration] 횟수 3 부여 (턴 당 3회)\n\n해당 인격이 자신보다 공격 레벨이 높은 적과 합 진행 시 합 위력 +2, 합하여 승리 시 가하는 피해량 +20%."
+    },
+    {
+      "id": 9727,
+      "nameKo": "선불 시간 영수증",
+      "nameEn": "Prepaid Time Receipt",
+      "descKo": "자신보다 속도가 2 이상 높은 적에게 가하는 피해량 +(5 + 속도 차이x2.5)% (최대 15%).\n\n턴 종료 시 이번 턴 동안 자신보다 속도가 2 이상 높은 적에게 공격 스킬(E.G.O 스킬 제외)을 사용하여 한 번이라도 피해를 입혔다면, 다음 턴에 대상에게 [Binding] 2, [ResultReduction] 1을 부여 (턴 당 1회)."
+    },
+    {
+      "id": 9728,
+      "nameKo": "회중시계 : 타입 L",
+      "nameEn": "Pocket Watch : Type L",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 더하기 코인 위력 +2, 피해량 +25%.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(8/코인 수) (최소 1, 소수점 버림)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 공격 스킬(E.G.O 스킬 포함)을 사용하여 적을 [Switch_Vibration] 또는 [FusionVibration] 상태로 만들 경우, 변환되는 [Vibration] 위력과 [Vibration] 횟수 값이 1.5배로 적용(다른 유형으로 변환되는 경우에만 적용)되고 다음 턴에 [DefenseDown] 5를 부여 (턴 당 1회).\n\n턴 시작 시, 속도가 제일 낮은 적 3명에게 (12-현재 속도)만큼 [Vibration] 위력 부여 (최소 6, 웨이브 당 최대 1회)."
+    },
+    {
+      "id": 9729,
+      "nameKo": "회중시계 : 타입 E",
+      "nameEn": "Pocket Watch : Type E",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 더하기 코인 위력 +2, 피해량 +25%.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(8/코인 수) (최소 1, 소수점 버림)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 자신보다 속도가 2 이상 느린 적에게 피해를 입힐 때 가하는 피해량 +(대상이 보유한 [Vibration] 위력, 최대 25)%, 피해를 입힐 때마다 [DefenseDown] 2 부여 (최대 6).\n\n턴 시작 시, 속도가 제일 높은 적 1명에게 (12-현재 속도)만큼 [Vibration] 위력(최소 6)과 그 수치의 절반만큼 [Vibration] 횟수를 부여(올림하여 처리, 환상체일 경우 부위 하나, 웨이브 당 최대 1회)."
+    },
+    {
+      "id": 9730,
+      "nameKo": "회중시계 : 타입 Y",
+      "nameEn": "Pocket Watch : Type Y",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 더하기 코인 위력 +2, 피해량 +25%.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(8/코인 수) (최소 1, 소수점 버림)\n\n유로지비 소속 인격일 경우 효과가 강화되어 스킬 3의 코인 위력 +2, 피해량 +(25 + 대상이 보유한 [Vibration] 위력과 [Vibration] 횟수의 합, 최대 100)%.\n\n유로지비 소속 인격이 턴 시작 시, 자신의 [Vibration] 횟수 3 증가."
+    },
+    {
+      "id": 9731,
+      "nameKo": "회중시계 : 타입 P",
+      "nameEn": "Pocket Watch : Type P",
+      "descKo": "턴 시작 시, [Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 사용하는 스킬 3의 더하기 코인 위력 +2, 피해량 +25%.\n- 빼기 코인 스킬일 경우, 더하기 코인 위력 대신 기본 위력 +(8/코인 수) (최소 1, 소수점 버림)\n\n[Vibration] 위력 또는 [Vibration] 횟수 또는 특수 진동을 부여하는 아군이 합을 진행할 때, 자신보다 속도가 2 이상 높은 적과 진행할 경우 합 위력 +2, 가하는 피해량 +(대상이 보유한 [Vibration] 위력, 최대 50)%.\n\n 턴 시작 시, 속도가 제일 느린 아군 셋이 속도가 느린 순으로 [AttackUp] 5, [AttackUp] 3, [AttackUp] 2를 얻음."
+    },
+    {
+      "id": 9732,
+      "nameKo": "일반석 할인 바우처",
+      "nameEn": "Economy Class Discount Voucher",
+      "descKo": "턴 종료 시, 속도가 5 이하인 가장 느린 인격이 다음 턴에 [Agility] 1 얻음."
+    },
+    {
+      "id": 9733,
+      "nameKo": "아이스크림 통조림",
+      "nameEn": "Canned Ice Cream",
+      "descKo": "아군이 자신의 공격 스킬 효과로 체력을 잃었다면, 다음 턴 시작 시 해당 스킬 효과로 잃은 체력 수치의 절반만큼 회복 (버림하여 처리).\n\n아군이 E.G.O 스킬 효과로 체력을 회복할 때, 체력 회복 효과가 12.5%만큼 증가 (버림하여 처리)."
+    },
+    {
+      "id": 9734,
+      "nameKo": "E식 차원 단검",
+      "nameEn": "E-Type Dimensional Dagger",
+      "descKo": "[Charge] 횟수 또는 특수 충전을 증가시키는 스킬 1의 합 위력 +1, 피해량 +5%.\n\n해당 스킬이 단일 코인인 경우에는 효과가 강화되어, 합 위력 +1, 피해량 +12.5%.\n\nW사 소속 인격이 질투 속성 스킬(E.G.O 스킬 포함)로 적에게 피해를 입혔다면, 체력 회복 감소 2 부여 (중첩 불가)."
+    },
+    {
+      "id": 9735,
+      "nameKo": "휴대용 역장 배터리",
+      "nameEn": "Portable Barrier Battery",
+      "descKo": "[Charge] 횟수 또는 특수 충전을 증가시키는 스킬 1의 합 위력 +2.\n\n해당 스킬 사용 시, [Charge] 횟수 2, [ChargeForceField] 1 얻음 (턴 당 1회).\n\nW사 소속 인격이 전투 중 스킬의 직접적인 피해를 제외한 효과에 의해 체력 피해를 입었다면, [ChargeForceField] 5 얻음 (턴 당 1회)."
+    },
+    {
+      "id": 9736,
+      "nameKo": "생체 발전형 배터리",
+      "nameEn": "Biogenerative Battery",
+      "descKo": "[Charge] 횟수 또는 특수 충전을 보유한 아군이 합을 진행한 횟수만큼 공격 레벨이 증가 (최대 6, 공격 종료 시 초기화).\n\n턴 종료 시 [Charge] 횟수와 특수 충전(위력 고정)의 합이 10 이상인 인격이 다음 턴에 [Agility] 1 얻음. [Charge] 횟수와 특수 충전(위력 고정)의 합이 18 이상이면, [AttackUp] 3을 추가로 얻음.\n\n※ 위력과 횟수를 함께 보유한 특수 충전은 충전 횟수로 계산됨"
+    },
+    {
+      "id": 9737,
+      "nameKo": "심장 리액트 모듈",
+      "nameEn": "Cardiovascular Reactive Module",
+      "descKo": "[Charge] 횟수 또는 특수 충전을 보유한 아군이 합 패배 시, [Charge] 횟수와 특수 충전의 합만큼 보호막을 얻음 (턴 당 1회).\n\n체력이 절반 이하인 경우 효과가 강화되어, (충전 횟수와 특수 충전의 합 x 2)만큼 보호막을 얻음 (턴 당 1회)\n\n멀티크랙 사무소 소속 인격이 이번 전투 동안 체력 피해를 입었다면, 다음 턴에 이전 턴 동안 잃은 체력의 33%만큼 회복 (버림하여 처리)"
+    },
+    {
+      "id": 9738,
+      "nameKo": "의체관절 서보모터",
+      "nameEn": "Prosthetic Joint Servos",
+      "descKo": "아군이 [Charge] 횟수 또는 특수 충전을 획득하는 기본 공격 스킬을 사용한 횟수만큼 다음 턴에 [Agility]과 [Charge] 횟수를 얻음 (최대 2).\n\n멀티크랙 사무소 소속 인격이 기본 공격 스킬로 [Charge] 횟수를 획득하거나 소모할 때마다 [Charge] 횟수 1 추가로 얻음 (최대 2)."
+    },
+    {
+      "id": 9739,
+      "nameKo": "결정화된 혈액",
+      "nameEn": "Crystallized Blood",
+      "descKo": "턴 종료 시 자신이 [Laceration] 상태일 경우, 자신이 보유한 [Laceration] 위력이 절반으로 감소하고 (감소한 [Laceration] 위력 x 자신이 보유한 [Laceration] 횟수)만큼 체력 회복 (버림으로 처리, 해당 기프트 효과로 한 번에 최대 체력의 10%까지 회복)."
+    },
+    {
+      "id": 9740,
+      "nameKo": "자율 작동식 관절",
+      "nameEn": "Automated Joints",
+      "descKo": "턴 시작 시, [Charge] 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Charge] 횟수 또는 특수 충전을 소모하는 더하기 코인 기본 공격 스킬의 코인 위력 +1, 피해량 +(해당 스킬로 소모한 [Charge] 횟수와 특수 충전의 합 x 4)% (최대 40%).\n- 빼기 코인 기본 공격 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)\n\n턴 종료 시 [Charge] 횟수 또는 특수 충전을 보유한 아군이 이번 전투 동안 [Charge] 횟수와 특수 충전을 소모하는 기본 공격 스킬을 사용한 횟수만큼 다음 턴에 [Agility] 1 (최대 2), [AttackDmgUp] 1 (최대 3) 얻음.\n\n멀티크랙 사무소 소속 인격이 보유한 [Charge]이 5 이상이면, 기본 공격 스킬의 코인 위력 +1."
+    },
+    {
+      "id": 9741,
+      "nameKo": "과충전된 배터리",
+      "nameEn": "Overcharged Battery",
+      "descKo": "턴 시작 시, [Charge] 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Charge] 횟수 또는 특수 충전을 소모하는 더하기 코인 기본 공격 스킬의 코인 위력 +1, 피해량 +(해당 스킬로 소모한 [Charge] 횟수와 특수 충전의 합 x 4)% (최대 40%).\n- 빼기 코인 기본 공격 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)\n\n[Charge] 횟수 또는 특수 충전을 보유한 아군이 기본 공격 스킬로 합 진행 시 합 위력 +2, 합 승리 시 [Charge] 횟수가 3 증가하고 합 패배 시 [Charge] 횟수 6 감소.\n\n질투 속성 기본 공격 스킬로 합 승리 시, [VioletTakeDamageUp] 1 부여 (최대 3회까지 중첩)."
+    },
+    {
+      "id": 9742,
+      "nameKo": "영구동력 서보모터",
+      "nameEn": "Perpetual Generator Servos",
+      "descKo": "턴 시작 시, [Charge] 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Charge] 횟수 또는특수 충전(위력 고정)을 소모하는 더하기 코인 기본 공격 스킬의 코인 위력 +1, 피해량 +(해당 스킬로 소모한 [Charge] 횟수와 특수 충전(위력 고정)의 합 x 4)% (최대 40%).\n- 빼기 코인 기본 공격 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)\n\n[Charge] 횟수 또는 특수 충전을 보유한 아군이 기본 공격 스킬로 합 진행 시 합 위력 +1, 턴 시작 시 이번 전투 동안 해당 합에서 승리한 횟수만큼 [AttackUp] 2 얻음 (최대 6).\n\n전투 중 사망에 이르는 피해를 받을 때, 보유한 [Charge] 횟수와 특수 충전(위력 고정)을 전부 소모하고 최대 체력의 (10 + 소모한 충전 횟수와 특수 충전(위력 고정)의 합)%만큼 즉시 회복 (전투당 1회), 사망 전까지 [Protection] 3 얻음.\n\n※ 위력과 횟수를 함께 보유한 특수 충전은 충전 횟수로 계산됨"
+    },
+    {
+      "id": 9743,
+      "nameKo": "하츠 파워드 쥬얼",
+      "nameEn": "Hearts-powered Jewel",
+      "descKo": "턴 시작 시, [Charge] 횟수 또는 특수 충전을 획득하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n[Charge] 횟수 또는 특수 충전을 소모하는 더하기 코인 기본 공격 스킬의 코인 위력 +1, 피해량 +(해당 스킬로 소모한 [Charge] 횟수와 특수 충전의 합 x 4)% (최대 40%).\n- 빼기 코인 기본 공격 스킬일 경우, 코인 위력 대신 기본 위력 +(4/코인 수) (최소 1, 소수점 버림)\n\n보유한 [Charge] 횟수와 특수 충전의 합이 15 이상인 상태에서 [Charge] 횟수 또는 특수 충전을 소모하는 스킬 3을 사용할 경우, 공격 종료 시에 [Charge] 횟수 또는 특수 충전이 남아있다면 이를 전부 소모하여 입힌 피해의 (소모한 [Charge] 횟수와 특수 충전의 합 x 7.5)%만큼 추가 고정 피해를 입힘 (최대 75%).\n\n[Charge] 횟수 최대치 +5."
+    },
+    {
+      "id": 9744,
+      "nameKo": "치사랑",
+      "nameEn": "Filial Love",
+      "descKo": "기본 공격 스킬 효과로 [Laceration] 위력 또는 특수 출혈을 적에게 부여할 때마다 대상의 [Laceration] 횟수 2 증가 (모든 인격 합하여 턴 당 3회 발동)\n\n대상의 [Laceration] 횟수당 피해량 +1% (최대 20%)"
+    },
+    {
+      "id": 9745,
+      "nameKo": "어긋난 트랜지스터",
+      "nameEn": "Misaligned Transistor",
+      "descKo": "기본 공격 스킬에서 소모하는 [Charge] 횟수 또는 특수 충전의 절반만큼 추가 소모\n기본 공격 스킬에서 소모한 [Charge] 횟수 또는 특수 충전당 피해량 +2% (최대 20%)"
+    },
+    {
+      "id": 9746,
+      "nameKo": "정신 오염 가속 가스",
+      "nameEn": "Mental Corruption Boosting Gas",
+      "descKo": "[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠를 부여하는 공격 스킬로 합을 진행한 후 공격 피해를 입힐 경우, 적중시 진행한 합 횟수만큼 [Sinking] 위력 부여 (최대 부여량 3, 턴 당 3회 발동)"
+    },
+    {
+      "id": 9747,
+      "nameKo": "흘러내린 엔케팔린",
+      "nameEn": "Leaked Enkephalin",
+      "descKo": "적의 [Sinking] 횟수 감소 또는 소모 시 (대상의 [Sinking] 위력)% 확률로 감소 또는 소모 직전 [Sinking] 횟수 1 증가 (턴 당 3회 발동, 최대 100%)\n- (최대 공명 수 x 2)%만큼 기본 확률 증가 (최대 12%)\n- 해당 최대 공명이 우울 또는 질투 공명이면 부여하는 [Sinking] 횟수 +1"
+    },
+    {
+      "id": 9748,
+      "nameKo": "고초",
+      "nameEn": "Hardship",
+      "descKo": "합 승리시, 진행한 합 횟수만큼 정신력 회복 (최대 3)\n정신력이 45이상에서 회복한다면, 합 횟수의 절반만큼 다음 턴에 [AttackUp] 얻음 (최대 3)"
+    },
+    {
+      "id": 9749,
+      "nameKo": "가시나무 관",
+      "nameEn": "Crown of Thorns",
+      "descKo": "턴 시작 시 정신력이 가장 낮은 아군 1명의 정신력 8 회복 (패닉 상태, E.G.O 침식 상태 제외)\n해당 캐릭터의 정신력이 최대였으면, 이번 턴동안 합 위력 +1\n이번 턴동안 해당 캐릭터의 [MentalSystemResultIncrease_Typo] +1, [MentalSystemResultDecrease_Typo] -1"
+    },
+    {
+      "id": 9750,
+      "nameKo": "안식",
+      "nameEn": "Rest",
+      "descKo": "기본 공격 스킬에서 자신의 정신력이 감소할 때, 소모량 1 감소\n대상에게 [Sinking]이 있을 경우, 이 공격 스킬에서 코인 앞면이 나온 수에 따라 피해량 +2%씩 증가 (최대 16%)"
+    },
+    {
+      "id": 9751,
+      "nameKo": "뱀 허물",
+      "nameEn": "Snake Slough",
+      "descKo": "턴 시작시, 모든 아군이 [DefenseUp] 2 얻음.\n각 아군이 (자신의 [DefenseUp]/4)만큼 공격 레벨이 증가함. (최대 10)"
+    },
+    {
+      "id": 9752,
+      "nameKo": "거짓 광배",
+      "nameEn": "False Halo",
+      "descKo": "공격 적중시마다 [Zazen] 1 얻음. (스킬 당 2회)\n자신이 이번 턴에 적에게 스킬로 피격 당한 상태면, 얻는 [Zazen] +1."
+    },
+    {
+      "id": 9753,
+      "nameKo": "메트로놈",
+      "nameEn": "Metronome",
+      "descKo": " 홀수 턴이면, 모든 아군이 [AttackDmgUp] 1 얻음. 짝수 턴이면, 모든 아군이 [Protection] 1 얻음."
+    },
+    {
+      "id": 9754,
+      "nameKo": "굴레",
+      "nameEn": "Bridle",
+      "descKo": "스테이지 시작 시 (현재 층 x 2)%만큼 모든 아군의 최대 체력이 증가 (최대 20%)"
+    },
+    {
+      "id": 9755,
+      "nameKo": "경멸의 시선의 경멸",
+      "nameEn": "Contempt of the Gaze of Contempt",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n전투 시작 시, 자신을 타겟팅한 적의 공격 스킬당 가하는 피해량 +10% (최대 20%)\n\n전투 시작 시 2개 이상의 공격 스킬의 타겟이 되었으면, 자신을 타겟팅한 적에게 타겟팅한 스킬 수만큼 체력 고정 피해와 정신력 피해를 줌. (최대 3. 아군에게는 피해를 주지 않음)"
+    },
+    {
+      "id": 9756,
+      "nameKo": "부화하지 않은 불씨",
+      "nameEn": "Unhatched Embers",
+      "descKo": "사망할 정도의 피해를 입었다면, 해당 공격동안 체력이 1로 유지되고 해당 공격 종료시 전체 체력의 20%만큼 회복함. (전투당 1회 발동)"
+    },
+    {
+      "id": 9757,
+      "nameKo": "대양전 접지 플러그",
+      "nameEn": "Anti-Ovine Grounding Plug",
+      "descKo": "전투 중 피격당했다면, 공격자에게 다음 턴에 [Paralysis] 1 부여. (캐릭터 1명당 턴 당 1 회)"
+    },
+    {
+      "id": 9758,
+      "nameKo": "왕의 잔재",
+      "nameEn": "Vestiges of the King",
+      "descKo": "턴 시작 시 대기 해제된 인격이 있으면, 해당 인격이 정신력 10 회복, [Enhancement] 2, [ParryingResultUp] 2 얻음, 자신의 스킬 1, 2, 3 속성의 E.G.O 자원을 1개씩 얻음."
+    },
+    {
+      "id": 9759,
+      "nameKo": "불 꺼진 랜턴",
+      "nameEn": "Snuffed Lantern",
+      "descKo": "[편성 7번 인격 전용 효과]\n\n스킬, 코인 효과로 얻는 [Vibration] 횟수의 값 +1\n\n- 공격 대상이 흐트러짐, 사기저하, 패닉 상태면 대신 +2"
+    },
+    {
+      "id": 9760,
+      "nameKo": "불 꺼진 촛대",
+      "nameEn": "Snuffed Candlestick",
+      "descKo": "[편성 1번 인격 전용 효과]\n\n턴 시작시 흐트러짐, 사기저하, 패닉 상태인 적이 있으면, 모든 적에게 [AttackDown] 1 또는 [DefenseDown] 1 부여. (턴 당 최대 3회)\n\n흐트러짐, 사기저하, 패닉 상태인 적에게 공격 적중시, [AttackDown] 1 또는 [DefenseDown] 1 부여 (턴 당 최대 3회)"
+    },
+    {
+      "id": 9761,
+      "nameKo": "그림자 괴물",
+      "nameEn": "Shadow Monster",
+      "descKo": "[편성 1, 2, 7, 8번 인격 전용 효과]\n\n스킬, 코인 효과로 얻는 [Vibration] 횟수의 값 +1\n  - 공격 대상이 흐트러짐, 사기저하, 패닉 상태면 대신 +2\n\n턴 시작시 흐트러짐, 사기저하, 패닉 상태인 적이 있으면, 모든 적에게 [AttackDown] 2 또는 [DefenseDown] 2 부여 (턴 당 최대 3회)\n\n흐트러짐, 사기저하, 패닉 상태인 적에게 공격 적중시, [AttackDown] 1 또는 [DefenseDown] 1 부여 (턴 당 최대 3회. 다른 인격과 횟수 공유)"
+    },
+    {
+      "id": 9762,
+      "nameKo": "포장용 상자",
+      "nameEn": "Packaging Box",
+      "descKo": "아군의 스킬 적중 시마다, [Combustion], [Laceration], [Vibration], [Burst], [Sinking] 중 무작위 1개 효과의 위력 1 부여 (턴 당 3회)\n\n아군이 적 처치 시 무작위 아군에게 다음 턴에 [Breath] 횟수, [Charge] 횟수, [Agility], [AttackUp], [DefenseUp] 중 무작위 1개 효과 1 부여 (턴 당 3회)"
+    },
+    {
+      "id": 9763,
+      "nameKo": "포장용 끈",
+      "nameEn": "Packaging Ribbon",
+      "descKo": "턴 시작시, 모든 아군이 '분노 ~ 질투 피해량 증가' 중 무작위 효과 1 얻음\n\n턴 시작시, 모든 적에게 '분노 ~ 질투 취약' 중 무작위 효과 1 부여"
+    },
+    {
+      "id": 9764,
+      "nameKo": "선물",
+      "nameEn": "Gift",
+      "descKo": "아군의 스킬 적중 시마다, [Combustion], [Laceration], [Vibration], [Burst], [Sinking] 중 무작위 2개 효과의 위력 1 부여 (턴 당 3회)\n\n아군의 스킬 적중 시마다, 무작위 아군 두 명에게 다음 턴에 [Breath] 횟수, [Charge] 횟수, [Agility], [AttackUp], [DefenseUp] 중 무작위 1개 효과 1 부여 (턴 당 3회)\n\n턴 시작시, 모든 아군이 '분노 ~ 질투 피해량 증가' 중 무작위 효과 2가지를 1씩 얻음\n\n턴 시작시, 모든 적에게 '분노 ~ 질투 취약' 중 무작위 효과 2가지를 1씩 부여"
+    },
+    {
+      "id": 9765,
+      "nameKo": "기쁜 봉제인형",
+      "nameEn": "Jolly Plushie",
+      "descKo": "아군이 턴 종료 시 피해를 입힌 공격 스킬 수에 비례하여 다음 턴에 [Breath] 위력 2 획득.\n- 집중 전투 방식의 스테이지에서는 효과가 강화되어 [Breath] 위력 4 획득.\n\n턴 시작 시, 체력이 가장 낮은 아군에게 호흡 2, [Breath] 횟수 2, [Protection] 2 부여.\n\n아군이 본인의 정신력에 비례하여 적에게 입히는 피해량 +(정신력 절댓값. 최소 0)%\n\n더하기 코인 스킬을 보유한 아군이 흐트러짐 상태에서 풀려날 때 정신력 최대로 회복 (침식 상태일 경우에는 발동하지 않음).\n\n모든 스킬이 빼기 코인인 아군의 경우에는 턴 시작 시 [Paralysis] 5 얻음"
+    },
+    {
+      "id": 9766,
+      "nameKo": "묵시적 계약 갱신",
+      "nameEn": "Implicit Contract Renewal",
+      "descKo": "생존한 [RequestedTarget]이 없을 경우, 아군이 처음 공격하는 적에게 [RequestedTarget] 효과를 부여함. (턴 당 1회)"
+    },
+    {
+      "id": 9767,
+      "nameKo": "흑염 파이프",
+      "nameEn": "Darkflame Smoking Pipe",
+      "descKo": "[1번 편성 전용 효과]\n\n매 턴마다 [Enhancement] 2, [Vulnerable] 1 얻음\n\n메인 공격 대상의 방어 레벨이 감소한 상태면, 공격 전에 [Breath] 5 얻음\n\n오만 관통 스킬의 피해량 +(50/코인 수)%. (E.G.O 포함)"
+    },
+    {
+      "id": 9768,
+      "nameKo": "평등",
+      "nameEn": "Equalizer",
+      "descKo": "적의 관통 내성이 1.5 이하인 경우, 관통 내성 +0.3"
+    },
+    {
+      "id": 9769,
+      "nameKo": "신속한 지휘",
+      "nameEn": "Swift Command",
+      "descKo": "턴 종료시 이번 턴에 퇴각한 아군이 있으면, 다음 턴 시작시 속도가 가장 빠른 아군 1명이 [Enhancement] 2, [AttackDmgUp] 1 얻음\n\n전투 시작시 이번 턴에 대기해제된 아군이 있으면, 대기해제된 아군이 [Enhancement] 2, [Endurance] 2 얻음"
+    },
+    {
+      "id": 9770,
+      "nameKo": "톱니 파편",
+      "nameEn": "Gear Shrapnel",
+      "descKo": "턴 시작시 자신에게 [Breath]이 있으면, [DefenseUp] 2, [Endurance] 1 얻음\n\n[Breath]이 있으면 처음으로 적중하는 코인의 피해량 +10%\n\n해당 코인이 크리티컬 적중시, 크리티컬 피해량 +20%"
+    },
+    {
+      "id": 9771,
+      "nameKo": "근접 전술 교본",
+      "nameEn": "CQC Manual",
+      "descKo": "[Bullet]을 소모할 수 있는 스킬에서 소모하지 않을 경우, 이번 턴과 다음 턴에 [Enhancement] 1 얻음 (턴 당 1회)\n\n[Bullet]을 얻으면, 이번 턴과 다음 턴에 사용하는 스킬 3의 피해량 +50%\n\n[Bullet]을 소모하는 스킬 사용 시, [Breath] 3 [Breath] 횟수 1 얻음"
+    },
+    {
+      "id": 9772,
+      "nameKo": "점화 장갑",
+      "nameEn": "Combustion Gloves",
+      "descKo": "[Combustion] 위력 또는 특수 화상을 부여하는 기본 공격 스킬로 적과 합 승리 시, [Combustion] 위력 2 부여 (인격 별로 턴 당 2회).\n\n[Combustion] 횟수를 부여하는 기본 공격 스킬로 적과 합 승리 시, 대상의 [Combustion] 횟수 2 증가. (적 별로 턴 당 3회)\n\n[Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 기본 공격 스킬이 각 스킬의 보유량만큼 공격 레벨이 증가 (최대 3).\n- 해당 스킬의 보유량이 3개 이상인 경우, 공격 레벨이 2만큼 추가로 증가."
+    },
+    {
+      "id": 9773,
+      "nameKo": "가시 전투화",
+      "nameEn": "Spiked Combat Boots",
+      "descKo": "[Burst] 횟수를 부여하는 기본 공격 스킬로 적과 합 승리 시, 대상의 [Burst] 횟수 3 증가. (적 별로 턴 당 2회)\n\n적중 시 대상 적에게 [Burst]이 없으면, [Burst] 위력을 부여하는 코인 효과가 [Burst] 위력을 부여하는 대신 [Burst] 횟수를 부여 (최대 4, 적 별로 턴 당 2회, 환상체일 경우 부위 별로 계산)\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 기본 공격 스킬이 각 스킬의 보유량만큼 공격 레벨이 증가 (최대 3).\n- 해당 스킬의 보유량이 3개 이상인 경우, 공격 레벨이 2만큼 추가로 증가."
+    },
+    {
+      "id": 9774,
+      "nameKo": "재점화 플러그",
+      "nameEn": "Re-ignition Plug",
+      "descKo": "[Combustion] 횟수를 부여하는 기본 공격 스킬의 피해량 +20%, [Combustion] 횟수 부여량 +1. 해당 스킬을 사용하여 [Combustion] 또는 특수 화상을 보유한 적에게 적중 시, [DefenseDown] 1 부여 (인격 별로 턴 당 2회)\n\n모든 기본 공격 스킬이 [Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 인격이 턴 시작 시, 생존한 턴만큼 [AttackUp]를 얻음 (등장 턴 제외, 최대 5)"
+    },
+    {
+      "id": 9775,
+      "nameKo": "강화제 Mk.4",
+      "nameEn": "Enhancer Mk.4",
+      "descKo": "[Burst] 위력 또는 [Burst] 횟수를 부여하는 기본 공격 스킬을 사용하여 [Burst] 위력을 15 이하로 보유한 적에게 마지막 코인 적중 시, 대상의 [Burst] 횟수 3 증가 (인격 별로 턴 당 1회).\n\n[Burst] 횟수를 부여하는 기본 공격 스킬의 합 위력 +1, 피해량 +20%."
+    },
+    {
+      "id": 9776,
+      "nameKo": "잔불",
+      "nameEn": "Embers",
+      "descKo": "턴 시작 시, 모든 적(환상체일 경우, 모든 부위)의 [Combustion] 횟수 1~2 증가\n\n[Combustion]을 보유한 적이 아군으로부터 [Combustion] 위력, [Combustion] 횟수 또는 특수 화상을 부여하는 공격 스킬(E.G.O 스킬 포함)로 5회 적중받을 경우, [Combustion]이 1회 발동하고 [Combustion] 횟수 1 감소 (적 별로 턴 당 2회, 환상체일 경우 부위 별로 계산)"
+    },
+    {
+      "id": 9777,
+      "nameKo": "잔가지",
+      "nameEn": "Twigs",
+      "descKo": "[Burst]을 보유한 적이 아군으로부터 [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬(E.G.O 스킬 포함)로 적중받아 [Burst]이 3회 발동할 때마다 다음 턴에 [AttackDown] 2 얻음 (적 별로 턴 당 3회, 환상체일 경우 부위별로 계산)\n\n[Burst] 횟수를 부여하는 기본 공격 스킬로 적 처치 시, 사망한 대상이 보유한 남은 [Burst] 횟수를 다음 턴에 무작위 적에게 부여 (턴 당 2회)."
+    },
+    {
+      "id": 9778,
+      "nameKo": "통상 작전용 장비",
+      "nameEn": "Regular Operational Gear",
+      "descKo": "림버스 컴퍼니 소속 인격이 사용하는 스킬 2의 공격 레벨 +1, 피해량 +15%, 스킬 3의 공격 레벨 +2, 피해량 +30%\n\n대기 인원에 림버스 컴퍼니 소속 인격이 4명 이상이면, 턴 시작 시 무작위 아군 둘이 [AttackUp] 2를 얻음"
+    },
+    {
+      "id": 9779,
+      "nameKo": "작전 승인 카드",
+      "nameEn": "Operation Authorization Card",
+      "descKo": "전투 중 아군이 사망하거나 퇴각하면, 다음 턴 시작 시 모든 인격이 [AttackUp] 3을 무작위로 나누어 얻음. (턴 당 2회)\n- 아군이 전투 동안 셋 이상 사망하거나 퇴각하였다면 효과가 강화되어, [AttackUp] 6을 무작위로 나누어 얻음. (턴 당 2회)\n\n턴 시작 시, 정신력이 가장 낮은 아군 셋이 각각 정신력을 15, 10, 5만큼 회복 (중첩되지 않음, 정신력이 낮은 순으로 적용, 패닉 또는 침식 상태일 때는 적용되지 않음)"
+    },
+    {
+      "id": 9780,
+      "nameKo": "고위험 작전용 장비",
+      "nameEn": "High-risk Operational Gear",
+      "descKo": "림버스 컴퍼니 소속 인격이 사용하는 스킬 2의 공격 레벨 +2, 피해량 +20%, 스킬 3의 공격 레벨 +3, 피해량 +40%.\n\n턴 시작 시 사망하였거나 대기 인원에 포함된 림버스 컴퍼니 소속 인격의 수만큼, 무작위 아군이 [AttackUp] 2를 얻음.\n\n전투 중 아군이 사망하거나 퇴각하면, 다음 턴 시작 시 모든 인격이 [AttackUp] 3을 무작위로 나누어 얻음 (균등하게 부여, 턴 당 2회)\n- 아군이 전투 동안 셋 이상 사망하거나 퇴각하였다면, 효과가 강화되어 [AttackUp] 6을 무작위로 나누어 얻음\n- 림버스 컴퍼니 소속 인격이 전투 동안 셋 이상 사망하거나 퇴각하였다면, 효과가 강화되어 [AttackUp] 8을 무작위로 나누어 얻음"
+    },
+    {
+      "id": 9781,
+      "nameKo": "원목 술잔",
+      "nameEn": "Hardwood Liquor Cup",
+      "descKo": "합 패배 시, [Protection] 1 얻고 정신력 3~6만큼 회복 (인격 별로 턴 당 1회).\n\n합에서 패배한 스킬의 [SuperCoin] 효과(E.G.O 스킬 제외)로 적 공격 시, 더하기 코인 스킬이면 더하기 코인 위력 +(3/코인 수), 피해량 +20% (더하기 코인 위력 증가값 최소 1), 빼기 코인이면, 피해량 +40%."
+    },
+    {
+      "id": 9782,
+      "nameKo": "낡은 칼자루",
+      "nameEn": "Worn Hilt",
+      "descKo": "아군이 턴 시작 시 [ScarletResultUp] 1 얻음.\n\n검계 또는 흑운회 소속일 경우 효과가 강화되어 [ScarletResultUp] 2, [SlashResultUp] 1 얻음."
+    },
+    {
+      "id": 9783,
+      "nameKo": "절경",
+      "nameEn": "Resplendence",
+      "descKo": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 [ScarletResultUp] 2, [SlashResultUp] 1 얻음.\n\n흑운회 소속 인격이 사용하는 기본 공격 스킬의 코인 위력 +(4/코인 수, 최소 1), [Laceration] 위력 부여량 +1, [Laceration] 횟수 부여량 +1, 피해량 +(80/코인 수)%.\n\n흑운회 소속 인격의 첫 흐트러짐 구간을 무효로 하고, 체력이 최대 체력의 50% 미만이면 턴 시작 시 [Protection] 2 얻음. 이번 턴에 적에게 피해를 받은 흑운회 소속 인격이 다음 턴에 [Agility] 2 얻음."
+    },
+    {
+      "id": 9784,
+      "nameKo": "탁마",
+      "nameEn": "Cultivation",
+      "descKo": "턴 시작 시, 검계 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n아군이 턴 시작 시 [SlashResultUp] 2 얻음, 가하는 피해량 +35%.\n\n검계 소속 인격이 적에게 치명타 피해를 입힐 때, 보유한 ([Breath] 위력/2)만큼 추가 오만 피해를 입힘.\n\n검계 소속 인격이 턴 종료 시 [Breath] 위력을 30 이상 보유하였다면, [Breath] 위력을 10 소모하여 다음 턴에 [SlashDamageUp] 2 얻음."
+    },
+    {
+      "id": 9785,
+      "nameKo": "떼구름",
+      "nameEn": "Swarmcloud",
+      "descKo": "턴 시작 시, 흑운회 소속 인격이 3인 이상일 때 발동 (출격 인원을 기준으로 함).\n\n기본 공격 스킬의 [SuperCoin]으로 적중 시 피해량 +(40/코인 수)% (E.G.O 스킬 제외). 흑운회 소속 인격일 경우 효과가 강화되어 피해량 +(80/코인 수)%.\n\n참격 기본 공격 스킬을 보유한 흑운회 소속 인격이 턴 시작 시 [SlashDamageUp] 2 얻음. 턴 종료 시 흑운회 소속 인격이 자신의 잃은 체력 10%당 다음 턴에 [AttackUp] 1, [DefenseUp] 1 얻음 (각각 최대 5).\n\n흑운회 소속 인격 사망 시, 다음 턴에 흑운회 소속 모든 인격이 [AttackDmgUp] 2 얻음 (턴 당 1회)."
+    },
+    {
+      "id": 9786,
+      "nameKo": "강화 문신 - 중지",
+      "nameEn": "Enh. Tattoos - The Middle",
+      "descKo": "타격 스킬의 합 위력 +1\n- 중지 소속 인격일 경우 효과를 대신하여, 합 위력 +1, 코인 위력 +1\n- 중지 소속 인격일 경우 메인 대상이 [RetaliationBook]이면 효과를 대신하여, 합 위력 +1, 코인 위력 +1, 피해량 +10%"
+    },
+    {
+      "id": 9787,
+      "nameKo": "괴문자 부적",
+      "nameEn": "Strange Glyph Talisman",
+      "descKo": "자신의 공격 스킬로 [Burst]을 가진 대상을 처치할 시 (집중 전투의 경우 부위 파괴), 대상의 [Burst] 위력을 나누어 모든 적 (집중 전투일 경우 부위)에게 부여함 (최대 2씩, 소수점 버림)\n\n자신의 공격 스킬로 [BurstAgility]을 가진 대상을 처치할 시 (집중 전투의 경우 부위 파괴), 위 효과를 대신하여 대상의 [Burst] 위력과 횟수를 나누어 모든 적 (집중 전투일 경우 부위)에게 부여함 (최대 2씩, 소수점 버림)"
+    },
+    {
+      "id": 9788,
+      "nameKo": "묘각",
+      "nameEn": "Harestride",
+      "descKo": "자신의 속도가 대상보다 빠를 때, 스킬로 부여하는 파열 혹은 파열 횟수를 대상에게 (속도 차 / 3)만큼 추가 부여 (최대 3)"
+    },
+    {
+      "id": 9789,
+      "nameKo": "의리 사슬",
+      "nameEn": "Chains of Loyalty",
+      "descKo": "같은 소속의 인격이 피격 시, 같은 소속의 인원들 타격 피해량 +5% (턴 당 최대 15%)\n\n중지 소속 인격일 경우, 효과를 대신하여 [AttackUp] 1 얻음, 타격 피해량 +10% (턴 당 최대 3, 턴 당 최대 30%)"
+    },
+    {
+      "id": 9790,
+      "nameKo": "새겨넣어진 괴문자",
+      "nameEn": "Strange Glyph Inscriptions",
+      "descKo": "[Burst]을 가진 대상과 합을 할 때, (대상의 [Burst] / 20)만큼 합 위력이 증가 (최대 2)\n- [BurstAgility]을 가진 대상과 합을 할 때, 위 효과를 대신하여 (대상의 [Burst] / 15)만큼 합 위력이 증가 (최대 3)\n\n[BurstAgility] 효과로 피해를 줄 때, ([BurstAgility] 피해 / 3)만큼 고정 피해 입힘"
+    },
+    {
+      "id": 9791,
+      "nameKo": "그림자 삿갓",
+      "nameEn": "Shadow Bamboo Hat",
+      "descKo": "턴 종료 시 흑수 - 묘 소속이면, 다음 턴에 [Agility] 2 얻음\n\n자신의 속도가 대상보다 빠르거나 일방 공격을 할 경우, (속도 차 / 3)만큼 참격 피해량 +10% (최대 30%)\n\n자신의 속도가 대상보다 빠르면, (속도 차 / 3)당 받는 피해량 -10% (최대 30%)"
+    },
+    {
+      "id": 9792,
+      "nameKo": "영속하는 인연 사슬",
+      "nameEn": "Everlasting Chains of Bond",
+      "descKo": "턴 시작 시, 중지 소속 인격이 2인 이상일 때 발동 (출격 인원을 기준으로 함)\n\n같은 소속의 인격이 피격 시, 같은 소속의 인원들 타격 피해량 +5% (턴 당 최대 15%)\n중지 소속 인격일 경우, 효과를 대신하여 공격 레벨 증가 1 얻음, 타격 피해량 +10% (턴 당 최대 3, 턴 당 최대 30%)\n\n타격 스킬의 기본 위력 +1\n- 중지 소속 인격일 경우 효과를 대신하여, 기본 위력 +1, 코인 위력 +1\n- 중지 소속 인격일 경우 대상이 [RetaliationBook]이면 효과를 대신하여, 기본 위력 +1, 코인 위력 +1, 피해량 +30%\n\n중지 인격의 경우, 전투 동안 속도 최솟값 +1, 속도 최댓값 +1"
+    },
+    {
+      "id": 9793,
+      "nameKo": "이전칠자",
+      "nameEn": "Glyph of Glass Shards",
+      "descKo": "턴 시작 시, [Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 보유한 인격이 5인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n자신의 공격 스킬로 [Burst]을 가진 대상을 처치할 시 (집중 전투의 경우 부위 파괴), 대상의 [Burst] 위력을 나누어 모든 적 (집중 전투일 경우 부위)에게 부여함 (최대 3씩)\n\n자신의 공격 스킬로 [BurstAgility]을 가진 대상을 처치할 시 (집중 전투의 경우 부위 파괴), 위 효과를 대신하여 대상의 [Burst] 위력과 횟수를 나누어 모든 적 (집중 전투일 경우 부위)에게 부여함 (최대 6씩)\n\n[Burst]을 가진 대상과 합을 할 때, (대상의 [Burst] / 20)만큼 합 위력이 증가 (최대 2)\n- [BurstAgility]을 가진 대상과 합을 할 때, 위 효과를 대신하여 (대상의 [Burst] / 10)만큼 코인 위력이 증가 (최대 2)\n\n[BurstAgility] 효과로 피해를 줄 때, ([BurstAgility] 피해 / 2)만큼 고정 피해 입힘"
+    },
+    {
+      "id": 9794,
+      "nameKo": "찰랑이는 연료통",
+      "nameEn": "Swishing Fuel Tank",
+      "descKo": "[편성 순서 2, 4번 인격 전용 효과]\n\n체력이 0이 되는 피해를 받으면, 60% 확률로 해당 피해를 받지 않고, 체력을 30 회복함. (전투마다 인격당 1회 발동)\n아래 상황에서는 사망 방지 및 회복 효과가 발동하지 않음\n- 피격 시 스킬 피해량이 자신의 최대 체력을 초과\n- 체력 회복 감소 효과를 보유"
+    },
+    {
+      "id": 9795,
+      "nameKo": "떨어진 한 방울",
+      "nameEn": "A Drop",
+      "descKo": "턴 시작 시, [BloodDinner]을 소모하는 스킬을 보유한 인격이 3인 이상이면, 이번 전투 동안 발동 (E.G.O 스킬 제외. 대기 인원 제외)\n\n전투 시작 시 [BloodDinner]을 소모하는 인격이 공격하는 대상의 [Laceration] 위력이 30 이상일 때, 대상의 [Laceration] 위력을 15로 감소시키고, 감소한 [Laceration] 위력만큼 [BloodDinner]을 생성함. (턴 당 적 전체에서 1회 발동, 광역 스킬의 경우 메인 타겟에게만 적용됨)\n\n해당 효과로 생성된 [BloodDinner] 10 당, [BloodDinner]을 소모하는 스킬을 보유한 인격에게 다음 턴에 위력 증가 1, 피해량 증가 1 부여 (최대 4) "
+    },
+    {
+      "id": 9796,
+      "nameKo": "애달픈 날숨",
+      "nameEn": "Sorrowful Exhale",
+      "descKo": "편성 순서 5번 아군의 [Breath] 위력과 [Breath] 횟수의 합이 50 이상일 경우, 합 승리 또는 일방 공격시 사용하는 스킬 코인이 반드시 앞면(마이너스 코인일 경우 뒷면)으로 결정되고, 치명타로 가하는 피해량 +80% (전투 당 1회, E.G.O 스킬 제외)\n\n편성된 인원 중 [Breath] 위력 또는 [Breath] 횟수를 부여 또는 획득하는 공격 스킬을 보유한 인격이 5인 이상 일 때, 편성 순서 5번 아군의 크리티컬 피해량 +60% (조건 초과 편성 인원 수 1명당 크리티컬 피해량 20% 추가로 증가, 편성 인원 포함)"
+    },
+    {
+      "id": 9797,
+      "nameKo": "깨어질 화포",
+      "nameEn": "Shatterbound Cannon",
+      "descKo": "턴 시작 시, 매 턴마다 [GiftCannon] 2, [GiftGlass] 2 얻음\n2번째 턴부터, 매 턴마다 획득하는 값이 각각 1씩 증가함 (최대 8회 증가)"
+    },
+    {
+      "id": 9798,
+      "nameKo": "탐하는 가시",
+      "nameEn": "Coveting Thorn",
+      "descKo": "스테이지 시작시, [BloodDinner]을 100 생성\n턴 시작 시, [Laceration]이 있는 적 (부위)에 [RoseThorn]을 2 부여함.\n모든 적 (부위)에 [Laceration]이 있으면, [RoseThorn]을 4 부여함."
+    },
+    {
+      "id": 9799,
+      "nameKo": "어떤 철학",
+      "nameEn": "A Certain Philosophy",
+      "descKo": "기프트 합성 확률이 항상 100%로 적용됨"
+    },
+    {
+      "id": 9800,
+      "nameKo": "부",
+      "nameEn": "Wealth",
+      "descKo": "모든 기프트 구매 및 강화 비용이 1로 고정됨.\n\n보유한 코스트 500 당 모든 아군이 [AttackUp] 1 얻음 (최대 20)"
+    },
+    {
+      "id": 9801,
+      "nameKo": "강인환",
+      "nameEn": "Tenacity Bolus",
+      "descKo": "턴 시작 시 최대 체력이 가장 높은 아군 1명이 (이번 전투 동안 적에게 스킬 공격으로 피해를 받은 횟수)만큼 [DefenseUp] 얻음 (최대 6)."
+    },
+    {
+      "id": 9802,
+      "nameKo": "전격부",
+      "nameEn": "Lightning Axe",
+      "descKo": "[Charge] 횟수를 소모하는 스킬 적중 시 [Burst] 1 부여 (스킬 당 3회 발동. 특수 충전을 포함)\n\n[Burst], [Charge]을 부여하거나 획득하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외, 편성 인원 포함).\n\n- 6인 이상\n적에게 [Burst] 피해를 입히면, [Charge] 횟수 1 증가 (스킬 당 3회)\n\n- 8인 이상\n[Charge] 횟수를 소모하는 스킬 적중 시 [Burst] 횟수 1 증가 (스킬 당 3회. 특수 충전을 포함)"
+    },
+    {
+      "id": 9803,
+      "nameKo": "거울 속의 꽃",
+      "nameEn": "Flower in the Mirror",
+      "descKo": "매 턴 시작 시 모든 적에게 [Burst] 위력 3 부여, [Burst] 횟수 1 증가 (집중 전투일 경우, 모든 부위에 적용).\n\n[Burst], [Breath]을 부여하거나 획득하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외, 편성 인원 포함).\n\n- 6인 이상\n스킬 적중 시 [Burst] 피해가 발생했다면, [Breath] 횟수 1 얻음 (스킬 당 3회)\n\n- 10인 이상\n스킬 적중 시 크리티컬이 발생했다면, [Burst] 횟수 1 증가 (스킬 당 3회)"
+    },
+    {
+      "id": 9804,
+      "nameKo": "물 속의 달",
+      "nameEn": "Moon in the Water",
+      "descKo": "[Burst] 위력이 5 이상 부여된 적에게 공격 적중 시 [Breath] 위력 1을 얻고, 자신의 [Breath] 횟수 1 증가 (스킬당 최대 3회).\n\n[Burst], [Breath]을 부여하거나 획득하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외, 편성 인원 포함).\n\n스킬 적중 시 대상의 [Burst]이 20 이상이면, 크리티컬 피해량 +10% (편성 인원 수 1명당 크리티컬 피해량 3% 추가로 증가)\n\n- 12인 이상\n스킬 적중 시 크리티컬이 발생했다면, 자신에게 부여된 해제 가능한 부정적인 효과 중 무작위 1개 제거 (턴 당, 인격 당 1회) "
+    },
+    {
+      "id": 9805,
+      "nameKo": "잿빛 별자리의 가호",
+      "nameEn": "Ashen Constellation's Blessing",
+      "descKo": "[편성 1번 인격 전용 효과]\n\n스테이지 시작 시 [KnightBless] 얻음"
+    },
+    {
+      "id": 9806,
+      "nameKo": "선택 받지 못한 자",
+      "nameEn": "The Unchosen",
+      "descKo": "아군이 피격당할 때마다, 공격자에게 [Sinking] 3 부여\n\n아군 사망 시, 모든 아군이 다음 턴에 [Enhancement] 2 얻음 (턴 당 1회)"
+    },
+    {
+      "id": 9807,
+      "nameKo": "눈물로 벼려낸 검",
+      "nameEn": "Sword Sharpened with Tears",
+      "descKo": "아군의 스킬 적중 시, 대상의 정신력이 -20 이하면, 대상의 [Sinking] 위력만큼 우울 피해 (스킬 당 1회)\n\n- 관통 스킬이었으면, 대상의 ([Sinking] 횟수 / 2)만큼 추가 고정 피해 (스킬 당 1회)"
+    },
+    {
+      "id": 9808,
+      "nameKo": "마법소녀의 애정 어린 선물",
+      "nameEn": "Magical Girl's Lovely Gift",
+      "descKo": "아군의 [Charge] 횟수 또는 특수 충전을 얻거나 소모하는 스킬 적중시마다, 무작위 아군의 체력 또는 정신력이 무작위로 3 회복됨 (코인 당 1회. 체력 또는 정신력이 최대인 아군 제외)\n\n아군이 패닉 또는 E.G.O 침식 상태에서 회복할 때, 정신력 20 회복"
+    },
+    {
+      "id": 9809,
+      "nameKo": "다한 쓸모, 맺힌 증오",
+      "nameEn": "Spent Use, Forming Hate",
+      "descKo": "공격 스킬로 [Charge] 횟수를 소모하면, 다음 턴에 (소모한 [Charge] 횟수 / 2) 만큼 [AttackUp] 얻음 (턴 당 최대 10. 특수 충전을 포함)\n\n턴 종료 시 이번 턴에 아군의 정신력이 감소했다면, 해당 아군이 다음 턴에 [Enhancement] 1, [Vulnerable] 1 얻음"
+    },
+    {
+      "id": 9810,
+      "nameKo": "트라우마 방지장",
+      "nameEn": "Trauma Shield",
+      "descKo": "스테이지 시작 시, 모든 아군이 [TraumaShield] 2 얻음"
+    },
+    {
+      "id": 9811,
+      "nameKo": "가치처분",
+      "nameEn": "Value Disposal",
+      "descKo": "전투 중 아군 사망 시, 모든 E.G.O 자원을 2개씩 얻음\n\n전투 시작 시 이번 턴에 대기해제된 아군이 있으면, 정신력이 가장 낮은 아군 2명의 정신력 10 회복 (턴 당 1회. 패닉 / E.G.O 침식 상태 제외)"
+    },
+    {
+      "id": 9812,
+      "nameKo": "엇낀 시간",
+      "nameEn": "Interlinked Time",
+      "descKo": "적에게 [Switch_Vibration] 혹은 [FusionVibration] 시킬 경우, 대상에게 [VibrationExplosion] (인격마다 턴 당 1회)"
+    },
+    {
+      "id": 9813,
+      "nameKo": "긴급 부여형 수사관 배지",
+      "nameEn": "Emergency Investigator Badge",
+      "descKo": "[편성 순서 3번 인격 전용 효과]\n\n체력이 0이 될 때, 체력이 1 미만으로 감소하지 않고, 전체 체력의 80%만큼 즉시 회복. 흐트러짐 상태 해제 (전투마다 인격당 1회 발동, 소수점 올림)\nE.G.O 기프트의 효과 발동 시 다음 턴부터 스테이지동안 턴 시작 시 [Enhancement] 2, [Vulnerable] 1 얻음\nT사 직원이면, [TimeRentalTwoPersonality]를 얻을 때 1 추가로 얻음\nT사 직원이면, 대상에게 [TimeSuspend]가 있으면, 공격 스킬로 가하는 피해량 +10%"
+    },
+    {
+      "id": 9814,
+      "nameKo": "강제 얽힘 시퀀스 장치",
+      "nameEn": "Entanglement Override Sequencer",
+      "descKo": "턴 시작 시 [Vibration] 횟수가 가장 많은 인격 1명의 [Vibration]을 [VibrationDistribution]로 [FusionVibration]"
+    },
+    {
+      "id": 9816,
+      "nameKo": "초정밀 시간 가속 장치",
+      "nameEn": "Microprecision Time Accelerator",
+      "descKo": "[편성 순서 1번 인격 전용 효과]\n\n기본 공격 스킬 중에 [Vibration] 위력, 횟수를 부여하거나, [VibrationExplosion] 효과를 보유한 스킬이 있는 인격에게 적용됨\n스테이지 시작시, [UltraPrecisionTimeAcceleration]을 5 얻음"
+    },
+    {
+      "id": 9817,
+      "nameKo": "파란 별조각",
+      "nameEn": "Blue Starshard",
+      "descKo": "사기저하 또는 패닉 상태인 적의 스킬 최종 위력 -1 (정신력이 없는 적은 [Sinking] 위력이 25 이상일 때 발동)\n- 해당 적에게 [Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 스킬로 피해를 입힐 경우, [DefenseDown] 2 부여 (턴당 최대 2회)"
+    },
+    {
+      "id": 9818,
+      "nameKo": "남겨진 차원 건틀릿",
+      "nameEn": "Discarded Dimensional Gauntlet",
+      "descKo": "[Charge] 횟수 또는 특수 충전을 소모하는 스킬로 적에게 피해를 입히면, 이번 턴 동안 해당 적의 물리 내성 중 가장 낮은 값 +0.1 (턴당 1회)"
+    },
+    {
+      "id": 9819,
+      "nameKo": "혈염도",
+      "nameEn": "Bloodflame Sword",
+      "descKo": "스테이지 첫 턴 시작 시, 자신에게 [Combustion]을 부여하는 기본 공격 스킬을 보유한 인격이 [Combustion] 5를 얻고, 정신력 8 회복\n\n흑수-유 소속 인격이 유지 또는 회복 가능한 최대 체력의 상한선이 49%로 고정되는 대신 받는 피해량과 자신이 받는 회복량이 50% 감소 (E.G.O 기프트로 인한 회복 제외)"
+    },
+    {
+      "id": 9820,
+      "nameKo": "흑철마갑",
+      "nameEn": "Blackiron Barding",
+      "descKo": "턴 시작 시, 방어 레벨이 가장 높은 아군 하나에게 보호막 (방어 레벨/3) 부여 (흑수-오 소속 인격을 우선으로 지정. 보호막 최대 15)\n\n보호막을 보유한 아군이 합 승리시, 적에게 (속도/2)만큼 [Vibration] 위력을 부여하고, 다음 턴에 [Agility] 2, [DefenseUp] 2 얻음(턴 당, 인격 당 1회)"
+    },
+    {
+      "id": 9821,
+      "nameKo": "마음을 닫는 붉은 천",
+      "nameEn": "Red Cloth that Closes the Heart",
+      "descKo": "[편성 1번 인격 전용 효과]\n\n다른 아군이 일방공격으로 적에게 적중 시, 다음 턴에 [AttackUp] 1 얻음 (턴 당, 인격 당 1회, 턴 당 최대 6회)\n\n다른 아군이 [RetreatForCommon] 했다면, 다음 턴에 [SlashResultUp] 1, [SlashDamageUp] 1 얻음 (턴 당 최대 1회)\n\n조건을 모두 만족했다면, 다음 턴에 [ResultEnhancement] 1 얻음 (턴 당 최대 1회)"
+    },
+    {
+      "id": 9822,
+      "nameKo": "덕목 - 지(智)",
+      "nameEn": "Virtue - Zhi (智)",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬(E.G.O 스킬 포함)을 사용하여 합 승리 시, 다음 턴에 [DefenseUp] 2 얻음 (턴 당 최대 1회)\n- 가주 후보 소속이면 추가 효과로 다음 턴에 [Agility] 1 얻음"
+    },
+    {
+      "id": 9823,
+      "nameKo": "덕목 - 용(勇)",
+      "nameEn": "Virtue - Yong (勇)",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬(E.G.O 스킬 포함)을 사용하여 합 승리 시, 다음 턴에 [AttackUp] 2 얻음 (턴 당 최대 1회)\n- 가주 후보 소속이면 추가 효과로 다음 턴에 [AttackUp] 3 얻음"
+    },
+    {
+      "id": 9824,
+      "nameKo": "덕목 - 인(仁)",
+      "nameEn": "Virtue - Ren (仁)",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬(E.G.O 스킬 포함)을 사용하여 합 승리 시, 체력 15 회복 (턴 당 최대 1회)\n- 가주 후보 소속이면 추가 효과로 다음 턴에 [Protection] 1 얻음"
+    },
+    {
+      "id": 9825,
+      "nameKo": "절차탁마(切磋琢磨)",
+      "nameEn": "Cultivation: Cut, File, Carve, Polish",
+      "descKo": "[편성 6번 인격 전용 효과]\n\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬(E.G.O 스킬 포함)을 사용하여 합 승리 시, 체력 20 회복하고 다음 턴에 [AttackUp] 3, [DefenseUp] 3 얻음 (턴 당 최대 1회)\n- 가주 후보 소속이면 추가 효과로 자신을 포함한 모든 아군에게 다음 턴에 [Agility] 1, [Protection] 1, [AttackUp] 3 부여"
+    },
+    {
+      "id": 9826,
+      "nameKo": "소흥주",
+      "nameEn": "Shaoxing Wine",
+      "descKo": "[편성 2번 인격 전용 효과]\n\n자신의 잃은 체력 1%당 기본 스킬로 가하는 피해량 +1%(최대 10%)"
+    },
+    {
+      "id": 9827,
+      "nameKo": "가족의 원망",
+      "nameEn": "The Family's Resentment",
+      "descKo": "스테이지 내 혈찬의 생산량이 2배로 적용됨\n[Laceration] 위력, [Laceration] 횟수 또는 특수 출혈을 부여하는 스킬 공격 종료 시, 입힌 체력 피해량의 30% 만큼 체력 회복. (최대 20)\n- 위 효과로 체력을 회복했을 경우 다음 턴 시작 시 [Enhancement] 1 얻음 (최대 2)\n\n[BloodDinner_Common_Accumulation] 50당, 다음 턴 시작 시 모든 아군의 [AttackUp] 1 얻음 (최대 5)\n라만차랜드 소속의 경우 추가로 자신의 [BloodDinner_Accumulation] 30당, 다음 턴 시작 시 [AttackUp] 1 얻음 (최대 3)"
+    },
+    {
+      "id": 9828,
+      "nameKo": "카포를 위하여",
+      "nameEn": "For the Capo",
+      "descKo": "[편성 1번 인격 전용 효과]\n[Bullet]을 소모하는 스킬 사용 시 다음 효과 적용\n- 다음 턴에 [Agility] 3 얻음. (턴 당 1회)\n- 적중 시 [VibrationExplosion]. [Vibration] 횟수 1 소모 (턴 당 2회)\n- 합 승리 후 적중시 대상에게 [Combustion]과 [Vibration](특수 화상과 특수 진동을 포함)이 함께 존재할 경우, [Combustion]과 [Vibration]의 위력 합만큼 분노 피해를 입힘. (턴 당 2회)\n\n분노 공명을 4 이상 발동하였다면, 다음 효과 적용\n- 분노 속성 스킬을 사용할 경우, 스킬의 코인 위력 2 증가\n- 적중 시 [Bullet]을 소모하였다면, 피해량 +30%"
+    },
+    {
+      "id": 9829,
+      "nameKo": "중지의 규율",
+      "nameEn": "Rules of the Middle",
+      "descKo": "타격 유형 기본 스킬의 코인 위력 +1, 중지 소속 인격은 효과가 강화되어 코인 위력 +2\n아군 피격 시 다음 턴에 모든 아군이 [AttackUp] 2 얻음 (턴 당 최대 3회)\n\n아래 효과는 전투 내 중지 소속 인격이 3인 이상일 때 추가로 발동.\n전투 시작 시 질투 공명 수 만큼 [Enhancement] 1 얻음, [Protection] 1 얻음 (최대 3)\n중지 소속 인격이 질투 속성 기본 스킬을 사용할 때 [SuperCoin]으로 변경되며, 받는 피해량이 50% 감소,\n이번 턴과 다음 턴에 [HitDamageUp] 2 얻음"
+    },
+    {
+      "id": 9830,
+      "nameKo": "꼬미의 작은 선물",
+      "nameEn": "Kkomi's Mini-Gift",
+      "descKo": "스테이지 첫 턴 시작시 또는 대기 해제되는 모든 아군에게 [VerEmergencyCandy] 3 부여\n이전 턴에 [VerEmergencyCandy]이 소모되지 않았으면, 턴 시작 시 [VerHunger] 1 부여"
+    },
+    {
+      "id": 9831,
+      "nameKo": "시테러 연구집",
+      "nameEn": "Sea Terror Notes",
+      "descKo": "적에게 입히는 피해량 +10%.\n- 이번 전투 동안 처치한 적 또는 파괴된 부위 하나당 피해량 추가로 +1% (최대 20%만큼 추가로 증가).\n- 같은 부위 중복 파괴하는 경우에도 적용.\n- 등장 적에 시테러가 포함되어 있으면, 위 효과가 조건 없이 최대로 발동됨."
+    },
+    {
+      "id": 9832,
+      "nameKo": "황금으로 만든 나침반",
+      "nameEn": "Goldforged Compass",
+      "descKo": "더하기 코인 스킬 사용 시 정신력 5 회복, 빼기 코인 스킬 사용 시 정신력 5 감소 (이 효과로 정신력이 -40 미만이 되지 않음, 인격 별로 턴당 1회).\n\n턴 시작 시 정신력이 최대거나 -30 이하면, [ResultEnhancement] 증가 1, [Protection] 2 얻음."
+    },
+    {
+      "id": 9833,
+      "nameKo": "은빛 열쇠 모음",
+      "nameEn": "Silver Key Bundle",
+      "descKo": "보스 전투일 경우, 턴 시작 시 제일 적게 보유한 E.G.O 자원 3종 +1.\n\n턴 종료 시 이번 턴에 E.G.O 스킬을 사용했다면, 현재 보유한 가장 적은 E.G.O 자원 +3 (턴당 1회)."
+    },
+    {
+      "id": 9834,
+      "nameKo": "말린 시테러",
+      "nameEn": "Sea Terror Jerky",
+      "descKo": "턴 시작 시, 모든 적(환상체일 경우, 부위)에게 [DefenseDown] 3 부여.\n- 등장 적에 시테러가 포함되어 있으면 효과가 강화되어, 대신 [DefenseDown] 7 부여."
+    },
+    {
+      "id": 9835,
+      "nameKo": "밝게 빛나는 등불",
+      "nameEn": "Brilliant Lamplight",
+      "descKo": "[편성 순서가 제일 빠른 인격에게 효과 적용]\n\n매 턴마다 처음으로 사용한 공격 스킬의 최종 위력 +3.\n사용한 공격 스킬이 E.G.O 스킬이면 효과가 강화되어, 대신 최종 위력 +4, 피해량 +25%.\n\n전투 시작 시 자신에게 [NervousImpairment]이 있다면, 최대 4까지 소모하고 대신 (소모한 수치 x 2)만큼 [Combustion] 얻음."
+    },
+    {
+      "id": 9836,
+      "nameKo": "오래된 악보",
+      "nameEn": "Aged Sheet Music",
+      "descKo": "E.G.O 스킬을 포함한 공격 스킬로 단일 대상(환상체일 경우, 부위) 공격 적중 시 피해량 +10%.\n[Sinking] 위력, [Sinking] 횟수 또는 특수 침잠을 부여하는 스킬이면 효과가 강화되어, 대신 피해량 +25%.\n\n[파도의 만가 이스마엘 E.G.O 전용 효과]\n이 E.G.O 스킬로 공격하는 대상이 1명일 경우, 마지막 코인의 위력 +4, 피해량 +20%."
+    },
+    {
+      "id": 9837,
+      "nameKo": "금속 구성체",
+      "nameEn": "Metal Construct",
+      "descKo": "턴 시작 시, 모든 아군이 [TakeHpHealIncrease] 2 얻음.\n[Burst] 위력 또는 [Burst] 횟수를 부여하는 공격 스킬을 보유한 인격이면 효과가 강화되어, 대신 [TakeHpHealIncrease] 4 얻음.\n\n[명령 : 용해 파우스트  E.G.O 전용 효과]\n이 E.G.O 스킬의 효과, 패시브로 회복한 체력 회복 수치의 초과량이 보호막으로 전환됨"
+    },
+    {
+      "id": 9838,
+      "nameKo": "달을 담은 술잔",
+      "nameEn": "Moonmirror Wine Cup",
+      "descKo": "턴 시작 시 모든 아군의 정신력 5 회복. 정신력이 최대일 경우, 대신 초과된 정신력 수치만큼 [Breath] 얻음 (최대 5).\n[Breath] 위력 또는 [Breath] 횟수를 부여하거나 획득하는 공격 스킬 사용 시, [Breath] 횟수 2 얻음 (인격 별로 턴당 1회).\n\n[영작오 홍루 E.G.O 전용 효과]\n- 각성 : 이 E.G.O 스킬을 사용할 때, 정신력을 소모하는 대신 그 수치만큼 회복\n- 침식 : 이 E.G.O 스킬을 사용할 때, 소모하는 정신력 수치 -50%"
+    },
+    {
+      "id": 9839,
+      "nameKo": "고풍스러운 페이퍼 나이프",
+      "nameEn": "Classical-design Letter Opener",
+      "descKo": "공격 가중치가 2 이상인 스킬의 피해량 +15%.\n[Vibration] 위력, [Vibration] 횟수 또는 특수 진동을 부여하는 스킬이면 효과가 강화되어, 대신 피해량 +(15 + 공격 가중치 x 5)% (최대 50%).\n\n[눈부시지 않은 영광 그레고르 E.G.O 전용 효과]\n- 각성 : E.G.O 스킬의 코인을 재사용할 때마다 피해량 +20% (최대 60%)\n- 침식 : 공격 시작 전, 소모한 [MlynarWaiting] 10당 [AttackDmgUp] 1 얻음 (최대 4)"
+    },
+    {
+      "id": 9840,
+      "nameKo": "W사 보급 모자",
+      "nameEn": "W Corp. Standard Issue Cap",
+      "descKo": "[Charge] 횟수 또는 특수 충전을 획득하는 스킬 사용 종료 시, 획득한 수치만큼 [EmergencyChargeForceField] 얻음 (인격당 최대 7)"
+    },
+    {
+      "id": 9841,
+      "nameKo": "C형 정리 요원 장비 세트",
+      "nameEn": "Cleanup Agent Gear Set C",
+      "descKo": "[Charge] 횟수 또는 특수 충전을 획득하는 스킬 사용 종료 시, 획득한 수치만큼 [EmergencyChargeForceField] 얻음 (인격당 최대 7)\n\n[Charge] 횟수 또는 특수 충전을 소모하는 스킬의 피해량 +([Charge] 횟수 또는 특수 충전을 획득하거나 소모하는 스킬을 보유한 인격이 편성된 수)% (편성 인원 포함)\n\n[Charge] 횟수 또는 특수 충전을 획득하거나 소모하는 스킬 1의 합 위력 +3, 피해량 +15%\n- 해당 스킬 사용 시, [Charge] 횟수 4, [ChargeForceField] 1 얻음 (인격당 턴당 1회)\n\nW사 소속 인격이면, 아래의 효과 적용\n- 스킬(E.G.O 스킬 포함)로 적에게 피해를 입혔다면, [TakeHpHealReduce] 2 부여 (중첩 불가)\n- 전투 중 스킬의 직접적인 피해를 제외한 효과에 의해 체력 피해를 입었다면, [ChargeForceField] 5 얻음 (인격당 턴당 1회)\n- 스킬 2의 합 위력 +3, 피해량 +15%\n- 턴 시작 시, 이번 턴 동안 스킬 3의 피해량 +(전투에 참여한 W사 소속 인격 수 x 6.25)%\n- 턴 시작 시, W사 2등급 직원에게 [PlusCoinValueUp] 1 부여\n- 턴 시작 시, [ChargeLoad]를 (전투에 참여한 W사 소속 인격 수/3)만큼 얻음 (최대 2. 소수점 내림)\n편성 순서가 가장 빠른 자신의 기본 스킬로 [DimensionRift]을 부여하는 인격 중 W사 소속이 아닌 인격 1인을 W사 소속으로 취급함"
+    },
+    {
+      "id": 9842,
+      "nameKo": "피로 된 살점, 살점으로 된 피",
+      "nameEn": "Bloody Flesh, Fleshy Blood",
+      "descKo": "[BloodDinner]을 소모하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외. 편성 인원 포함)\n\n웨이브 첫 턴 시작 시, [BloodDinner]을 (편성된 수 x 20)만큼 생성하고, 모든 대상에게 [Laceration], [Laceration] 횟수를 3만큼 부여 (웨이브 첫 턴당 [BloodDinner] 생산량 최대 100)\n\n아군이 받는 [Laceration] 피해량이 (편성된 수 x 10)% 감소 ([Laceration] 최소 피해량 1. 최대 40%)\n- 감소된 피해량은 [BloodDinner]의 저장량에 영향을 주지 않음\n\n적이 받는 [Laceration] 피해량이 (편성된 수 x 5)% 증가 (최대 20%)"
+    },
+    {
+      "id": 9843,
+      "nameKo": "경혈식 글레이브",
+      "nameEn": "Hardblood Glaive",
+      "descKo": "[BloodDinner]을 소모하는 공격 스킬을 보유한 인격이 편성된 수에 따라 기프트 효과 강화 (E.G.O 스킬 제외. 편성 인원 포함)\n\n스테이지 시작 시, 모든 아군이 [BloodArmorCasting]을 (편성된 수 - 2)만큼 얻음 (최대 3)"
+    },
+    {
+      "id": 9991,
+      "nameKo": "어두운 잔영",
+      "nameEn": "Dark Vestige",
+      "descKo": "1등급 E.G.O 기프트로 취급되며, 상점에서 판매하거나 합성에서 재료로 사용할 수 있다."
+    },
+    {
+      "id": 9992,
+      "nameKo": "아스라한 잔영",
+      "nameEn": "Faint Vestige",
+      "descKo": "2등급 E.G.O 기프트로 취급되며, 상점에서 판매하거나 합성에서 재료로 사용할 수 있다."
+    },
+    {
+      "id": 9993,
+      "nameKo": "빛나는 잔영",
+      "nameEn": "Twinkling Vestige",
+      "descKo": "3등급 E.G.O 기프트로 취급되며, 상점에서 판매하거나 합성에서 재료로 사용할 수 있다."
+    },
+    {
+      "id": 9994,
+      "nameKo": "찬란한 잔영",
+      "nameEn": "Brilliant Vestige",
+      "descKo": "4등급 E.G.O 기프트로 취급되며, 상점에서 판매하거나 합성에서 재료로 사용할 수 있다."
+    },
+    {
+      "id": 9995,
+      "nameKo": "달의 잔영",
+      "nameEn": "Lunar Vestige",
+      "descKo": "5등급 E.G.O 기프트로 취급되며, 상점에서 판매하거나 합성에서 재료로 사용할 수 있다."
+    }
+  ],
+  "themePacks": {
+    "1001": "잊혀진 자들",
+    "1002": "속하지 못하는",
+    "1003": "카지노 푸어",
+    "1004": "공장 자동화",
+    "1005": "사랑할 수 없는",
+    "1006": "못과 망치",
+    "1007": "신앙과 침식",
+    "1008": "마주하지 않는",
+    "1009": "둥지, 공방, 기술",
+    "1010": "낙화",
+    "1011": "흘리는 것들",
+    "1012": "변하지 않는",
+    "1013": "레이크 월드",
+    "1014": "기어오는 심연",
+    "1015": "악으로 규정되는",
+    "1016": "저택의 부산물",
+    "1017": "어느 세계",
+    "1018": "마음이 어긋나는",
+    "1019": "다시 열린 라만차랜드",
+    "1020": "끝나지 않는 행렬",
+    "1021": "꿈이 끝나는",
+    "1022": "사대 가문과 욕망",
+    "1023": "바라볼 수밖에 없는",
+    "1024": "현혹, 방황, 불신",
+    "1025": "교본",
+    "1026": "검과 작품",
+    "1027": "끊어지지 않는",
+    "1101": "헬스치킨",
+    "1102": "우.미.다",
+    "1103": "20번구의 기적",
+    "1104": "육참골단",
+    "1105": "시간살인시간",
+    "1106": "워프특급 살인사건",
+    "1107": "자색 정오의 시련",
+    "1108": "1호선",
+    "1109": "2호선",
+    "1110": "3호선",
+    "1111": "4호선 - 제 3 구간",
+    "1112": "4호선 - 제 4 구간",
+    "1113": "20번구의 기적 BokGak",
+    "1114": "탄환이 찍은 마침표",
+    "1115": "LCB 정기검진",
+    "1116": "육참골단 BokGak",
+    "1117": "심야청소",
+    "1118": "5호선",
+    "1119": "증오와 절망",
+    "1120": "시간살인시간 BokGak",
+    "1121": "절차탁춘",
+    "1122": "선의의 순례",
+    "1123": "워프특급 살인사건 BokGak",
+    "1124": "호박색 어스름의 시련",
+    "1125": "LCB 정기검진 BokGak",
+    "1126": "타래 엮기",
+    "1127": "심야청소 BokGak",
+    "1128": "경험기억",
+    "1201": "가르고 베는 이들",
+    "1202": "베어낼 것",
+    "1203": "꿰고 뚫는 이들",
+    "1204": "꿰뚫을 것",
+    "1205": "부수고 깨뜨릴 이들",
+    "1206": "바스라질 것",
+    "1301": "억눌린 분노",
+    "1302": "해방된 분노",
+    "1303": "감정에 짓눌리는 것",
+    "1304": "빠져드는 색욕",
+    "1305": "옭아매는 색욕",
+    "1306": "감정에 홀리는 것",
+    "1307": "헛도는 나태",
+    "1308": "멎어버린 나태",
+    "1309": "감정 앞에 게으른 것 ",
+    "1310": "먹어치운 탐식",
+    "1311": "넘쳐흐른 탐식",
+    "1312": "감정에 굶주린 것",
+    "1313": "전락하는 우울",
+    "1314": "가라앉은 우울",
+    "1315": "감정에 침수된 것",
+    "1316": "허세짙은 오만",
+    "1317": "독선적인 오만",
+    "1318": "감정에 복종한 것",
+    "1319": "초라한 질투",
+    "1320": "처량한 질투",
+    "1321": "감정으로 평가된 것",
+    "1401": "타오르는 일렁임",
+    "1402": "화왕지절",
+    "1403": "새어나온 적혈",
+    "1404": "시산혈해",
+    "1405": "어지러운 파동",
+    "1406": "이상진역",
+    "1407": "부서뜨리는 외력",
+    "1408": "파죽지세",
+    "1409": "잠겨드는 아림",
+    "1410": "침잠쇄도",
+    "1411": "내쉬어진 한숨",
+    "1412": "순환호흡",
+    "1413": "차오르는 동력",
+    "1414": "벽력섬전",
+    "1501": "N사 신 구인회",
+    "1502": "개화하는 녹림",
+    "1503": "3호선 - 종착역",
+    "1504": "영겁의 굴레",
+    "1505": "우.미.다 게.판",
+    "1506": "끝도 없이 막힌 길",
+    "1507": "혈귀가 되지 못한 자들",
+    "1508": "아름다운 목소리",
+    "1509": "녹빛 여명의 시련",
+    "1510": "어느 도서관의 어떤 책 속으로",
+    "1511": "코드 퍼플",
+    "1512": "무게를 진 자들",
+    "1513": "1호선 : 광기",
+    "1514": "축복의 카니발",
+    "1515": "페어리테일",
+    "1516": "핏물진 비린내",
+    "1517": "즉결처형의 시간",
+    "1518": "라만차랜드의 주인",
+    "1519": "삽시호",
+    "1520": "한 봄 밤의 꿈 2",
+    "3001": "뽕.황"
+  }
+}

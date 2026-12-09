@@ -44,7 +44,7 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
   - Jolly Plushie = IV / Poise / sloth
   - Hot ‘n Juicy Drumstick (MD) = III / Burn / wrath
 
-### T3. 클라이언트 이름·ID 결합 — 대기 (선행: T1)
+### T3. 클라이언트 이름·ID 결합 — 완료 (선행: T1)
 
 - 범위: `scripts/fetch-localize.ts`, `scripts/names.ts`, `data/raw/localize-<커밋해시>.json`, 테스트
 - LocalizeLimbusCompany를 얕게 받아 `KR/EGOgift*.json`, `EN/EGOgift*.json`, `KR/MirrorDungeonTheme-*.json`만 가져온다 (sparse checkout 권장). 받은 원본은 `data/cache/`에만 두고 커밋하지 않는다. 필요한 필드만 뽑은 추출본을 커밋한다 (D-013).
