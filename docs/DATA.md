@@ -75,6 +75,7 @@ for (const line of raw.split('\n')) {
 - 파일 이름 규칙: `File:<imgname 또는 name> Gift.png`
 - 조회: `https://limbuscompany.wiki.gg/api.php?action=query&format=json&prop=imageinfo&iiprop=url&redirects=1&titles=<제목|제목|...>` (한 번에 50개까지). `normalized`·`redirects`를 따라가야 한다.
 - 결과 예: `https://limbuscompany.wiki.gg/images/Fragment_of_Hellfire_Gift.png?1d5870` (256×256 PNG). 뒤의 `?해시`까지 그대로 저장한다.
+- 조회 결과는 `data/raw/icons-<YYYY-MM-DD>.json` 스냅샷으로 남기고 `data:build`는 이것만 읽는다 (`scripts/fetch-icons.ts`, D-019). 2026-12-09에 위키 기프트 475개 전부 기본 이름으로 URL을 받았다.
 - 다른 출처 페이지에서 불러와도 뜨는 것을 확인했다 (리퍼러 있음·없음 둘 다, 2026-12-09). `referrerpolicy="no-referrer"`로 넣는다.
 - 위키가 파일 이름을 바꾸면 깨진다. 이미지 오류 시 자리만 남기고 숨긴다.
 - Claude 아티팩트 같은 외부 이미지 차단 환경에서는 안 뜬다.
