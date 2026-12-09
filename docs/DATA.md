@@ -177,6 +177,7 @@ interface SetProgress {
   mistakes: number;
   guesses: { k: string; g: number[] }[]; // k: 고른 Gift.id 정렬 후 ','로 이음 (중복 제출 판정), g: 고른 카드 각각의 묶음 인덱스 (공유 이모지)
   done: boolean;
+  hint?: number;         // 힌트로 공개한 묶음 인덱스 (groups 기준). 키가 있으면 이 세트에서 힌트를 쓴 것 (D-014, D-030)
 }
 interface SavedState { v: 2; cur: string; sets: Record<string, SetProgress>; } // cur·sets 키는 Puzzle.id
 ```

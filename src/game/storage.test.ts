@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { SavedState } from '../types.ts';
 import { fakeSet } from '../testing/fakes.ts';
 import { resolvePuzzle } from './resolve.ts';
-import { freshProgress, submitGuess } from './progress.ts';
+import { freshProgress, revealHint, submitGuess } from './progress.ts';
 import { STORAGE_KEY, initialState, parseState } from './storage.ts';
 
 const mk = (id: string, no: number, base: number) => { const s = fakeSet(id, no, base); return resolvePuzzle(s.puzzle, s.gifts); };
@@ -91,5 +91,30 @@ describe('parseState', () => {
     const out = parseState(JSON.stringify(broken), [A(), B()], rnd);
     expect(out.sets.a!.guesses).toEqual([]);
     expect(out.sets.b!.guesses).toEqual([]);
+  });
+  it('힌트 기록을 복원한다', () => {
+    const st = saved();
+    revealHint(A(), st.sets.a!);
+    const out = parseState(JSON.stringify(st), [A(), B()], rnd);
+    expect(out.sets.a!.hint).toBe(1);
+    expect(out.sets.a).toEqual(st.sets.a);
+  });
+  it('hint 필드가 없는 옛 저장본은 진행을 유지하고 힌트는 안 쓴 상태다', () => {
+    const st = saved();
+    expect('hint' in st.sets.a!).toBe(false);
+    const out = parseState(JSON.stringify(st), [A(), B()], rnd);
+    expect(out.sets.a).toEqual(st.sets.a);
+    expect(out.sets.a!.hint).toBeUndefined();
+  });
+  it('hint 값이 0~3 정수가 아니면 그 세트만 초기화한다', () => {
+    for (const bad of [4, -1, 1.5, '1', null]) {
+      const st = saved();
+      const raw = JSON.parse(JSON.stringify(st));
+      raw.sets.a.hint = bad;
+      const out = parseState(JSON.stringify(raw), [A(), B()], rnd);
+      expect(out.sets.a!.guesses, String(bad)).toEqual([]);
+      expect('hint' in out.sets.a!).toBe(false);
+      expect(out.sets.b).toEqual(st.sets.b);
+    }
   });
 });

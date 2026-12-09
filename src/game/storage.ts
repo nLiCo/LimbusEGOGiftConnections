@@ -21,6 +21,8 @@ function validProgress(rp: ResolvedPuzzle, s: unknown): s is SetProgress {
   if (p.hash !== rp.hash || typeof p.done !== 'boolean') return false;
   if (!isInt(p.mistakes) || p.mistakes < 0 || p.mistakes > 4) return false;
   if (!isGroupIndexList(p.solved) || !isGroupIndexList(p.missed)) return false;
+  // hint는 나중에 생긴 선택 필드다. 없으면 힌트를 안 쓴 것이고, 있는데 0~3 정수가 아니면 모양이 틀린 것으로 본다 (D-030)
+  if ('hint' in p && !isGroupIndexList([p.hint])) return false;
   if (!Array.isArray(p.order) || !p.order.every((id) => isInt(id) && rp.byId.has(id)) || new Set(p.order).size !== p.order.length) return false;
   if (!p.done && p.order.length !== 16 - 4 * p.solved.length) return false;
   if (!p.done && p.order.some((id) => p.solved!.includes(rp.groupOf.get(id)!))) return false;

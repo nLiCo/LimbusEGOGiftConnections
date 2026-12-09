@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { fakeSet } from '../testing/fakes.ts';
 import { resolvePuzzle } from './resolve.ts';
-import { freshProgress, shareText, submitGuess } from './progress.ts';
+import { freshProgress, hintAvailable, hintGroup, hintIds, revealHint, shareText, submitGuess } from './progress.ts';
 
 const rp = () => { const s = fakeSet('a', 7, 1, '시험 세트'); return resolvePuzzle(s.puzzle, s.gifts); };
 // 가짜 세트: 묶음 g의 카드 id는 g*4+1 .. g*4+4
@@ -13,6 +13,7 @@ describe('freshProgress', () => {
     const s = freshProgress(p, () => 0.5);
     expect([...s.order].sort((a, b) => a - b)).toEqual(Array.from({ length: 16 }, (_, i) => i + 1));
     expect(s).toMatchObject({ hash: p.hash, solved: [], missed: [], mistakes: 0, guesses: [], done: false });
+    expect('hint' in s).toBe(false);
   });
 });
 
@@ -87,5 +88,75 @@ describe('shareText', () => {
     submitGuess(p, s, [9, 1, 2, 3]);
     submitGuess(p, s, ids(3));
     expect(shareText(p, s)).toBe('림버스 기프트 커넥션 #7 시험 세트\n🟦🟨🟨🟨\n🟪🟪🟪🟪');
+  });
+});
+
+describe('힌트 (D-014)', () => {
+  // 가짜 세트의 level은 묶음 인덱스와 같다 (0·1·2·3)
+  const withLevels = (levels: (0 | 1 | 2 | 3)[]) => {
+    const f = fakeSet('a', 7, 1, '시험 세트');
+    f.puzzle.groups.forEach((g, i) => { g.level = levels[i]!; });
+    return resolvePuzzle(f.puzzle, f.gifts);
+  };
+
+  it('남은 묶음 중 level이 가장 낮은 묶음의 처음 두 장을 공개한다', () => {
+    const p = withLevels([2, 0, 3, 1]); const s = freshProgress(p, Math.random);
+    expect(revealHint(p, s)).toEqual({ kind: 'shown', group: 1 });
+    expect(s.hint).toBe(1);
+    expect(hintIds(p, s)).toEqual([5, 6]);
+  });
+  it('맞힌 것으로 처리하지 않고 실수도 바꾸지 않는다', () => {
+    const p = rp(); const s = freshProgress(p, Math.random);
+    const before = structuredClone(s);
+    revealHint(p, s);
+    expect({ ...s, hint: undefined }).toEqual({ ...before, hint: undefined });
+  });
+  it('세트당 1회: 두 번째는 막히고 공개한 묶음도 그대로다', () => {
+    const p = rp(); const s = freshProgress(p, Math.random);
+    revealHint(p, s);
+    submitGuess(p, s, ids(0));
+    expect(revealHint(p, s)).toEqual({ kind: 'used' });
+    expect(s.hint).toBe(0);
+  });
+  it('가장 쉬운 묶음을 이미 맞혔으면 다음으로 낮은 level을 고른다', () => {
+    const p = rp(); const s = freshProgress(p, Math.random);
+    submitGuess(p, s, ids(0));
+    expect(hintGroup(p, s)).toBe(1);
+    expect(revealHint(p, s)).toEqual({ kind: 'shown', group: 1 });
+    expect(hintIds(p, s)).toEqual([5, 6]);
+  });
+  it('level이 같으면 groups 배열 순서로 앞선 묶음을 고른다 (D-017)', () => {
+    const p = withLevels([3, 1, 1, 2]); const s = freshProgress(p, Math.random);
+    expect(hintGroup(p, s)).toBe(1);
+    submitGuess(p, s, ids(1));
+    expect(hintGroup(p, s)).toBe(2);
+  });
+  it('공개한 묶음을 맞히면 표시할 카드는 없지만 사용 기록은 남는다', () => {
+    const p = rp(); const s = freshProgress(p, Math.random);
+    revealHint(p, s);
+    submitGuess(p, s, ids(0));
+    expect(hintIds(p, s)).toEqual([]);
+    expect(s.hint).toBe(0);
+  });
+  it('끝난 세트에서는 쓸 수 없다', () => {
+    const p = rp(); const s = freshProgress(p, Math.random);
+    for (const g of [0, 1, 2, 3]) submitGuess(p, s, ids(g));
+    expect(revealHint(p, s)).toEqual({ kind: 'ignored' });
+    expect('hint' in s).toBe(false);
+  });
+  it('남은 묶음이 하나뿐이면 알려 줄 게 없어 쓰지 않는다 (D-030)', () => {
+    const p = rp(); const s = freshProgress(p, Math.random);
+    for (const g of [0, 1]) submitGuess(p, s, ids(g));
+    expect(hintAvailable(s)).toBe(true);
+    submitGuess(p, s, ids(2));
+    expect(hintAvailable(s)).toBe(false);
+    expect(revealHint(p, s)).toEqual({ kind: 'ignored' });
+    expect('hint' in s).toBe(false);
+  });
+  it('공유 문구 제목 줄 끝에 💡를 붙인다', () => {
+    const p = rp(); const s = freshProgress(p, Math.random);
+    revealHint(p, s);
+    submitGuess(p, s, ids(0));
+    expect(shareText(p, s)).toBe('림버스 기프트 커넥션 #7 시험 세트 💡\n🟨🟨🟨🟨');
   });
 });

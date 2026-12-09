@@ -189,6 +189,110 @@ describe('세트 이동', () => {
   });
 });
 
+describe('힌트 (D-014)', () => {
+  const hinted = () => qa('.tile.hint').map((t) => t.textContent);
+  const hintBtn = () => q<HTMLButtonElement>('#hint')!;
+  const remount = () => {
+    handles.forEach((h) => h.destroy()); handles = [];
+    document.body.innerHTML = '';
+    root = start([A.puzzle, B.puzzle, C.puzzle], [...A.gifts, ...B.gifts, ...C.gifts]);
+  };
+
+  it('가장 쉬운 묶음의 처음 두 장을 표시한다. 맞힌 것도 실수도 아니다', () => {
+    expect(hinted()).toEqual([]);
+    click('hint');
+    expect(hinted().sort()).toEqual(['가짜1', '가짜2']);
+    expect(msg()).toBe('표시한 두 장은 같은 묶음이다.');
+    expect(qa('.tile')).toHaveLength(16);
+    expect(q('.row')).toBeNull();
+    expect(usedPips()).toBe(0);
+    expect(saved().sets.a!.hint).toBe(0);
+  });
+  it('두 번째는 막고 안내만 한다', () => {
+    click('hint');
+    click('hint');
+    expect(msg()).toBe('힌트를 이미 썼다.');
+    expect(saved().sets.a!.hint).toBe(0);
+  });
+  it('섞어도, 선택해도 표시가 남는다', () => {
+    click('hint');
+    click('shuf');
+    pick('가짜1');
+    expect(hinted().sort()).toEqual(['가짜1', '가짜2']);
+    expect(tile('가짜1').getAttribute('aria-pressed')).toBe('true');
+  });
+  it('새로고침해도 표시가 돌아온다', () => {
+    click('hint');
+    remount();
+    expect(hinted().sort()).toEqual(['가짜1', '가짜2']);
+    click('hint');
+    expect(msg()).toBe('힌트를 이미 썼다.');
+  });
+  it('가장 쉬운 묶음을 이미 맞혔으면 다음 낮은 level을 표시한다', () => {
+    submit(...grp(1, 0));
+    click('hint');
+    expect(hinted().sort()).toEqual(['가짜5', '가짜6']);
+  });
+  it('공개한 묶음을 맞히면 표시가 사라지고 힌트는 쓴 상태로 남는다', () => {
+    click('hint');
+    submit(...grp(1, 0));
+    expect(hinted()).toEqual([]);
+    click('hint');
+    expect(msg()).toBe('힌트를 이미 썼다.');
+  });
+  it('세트마다 따로 쓴다', () => {
+    click('hint');
+    qa('.tab')[1]!.click();
+    expect(hinted()).toEqual([]);
+    click('hint');
+    expect(hinted().sort()).toEqual(['가짜101', '가짜102']);
+  });
+  it('끝난 세트에서는 힌트 버튼이 꺼진다', () => {
+    expect(hintBtn().disabled).toBe(false);
+    for (const g of [0, 1, 2, 3]) submit(...grp(1, g));
+    expect(hintBtn().disabled).toBe(true);
+  });
+  it('남은 묶음이 하나면 힌트 버튼이 꺼지고 눌러도 쓰이지 않는다', () => {
+    for (const g of [0, 1]) submit(...grp(1, g));
+    expect(hintBtn().disabled).toBe(false);
+    submit(...grp(1, 2));
+    expect(hintBtn().disabled).toBe(true);
+    hintBtn().dispatchEvent(new MouseEvent('click'));
+    expect('hint' in saved().sets.a!).toBe(false);
+    expect(hinted()).toEqual([]);
+  });
+  it('힌트를 쓰면 실수 0번이어도 "클리어"이고 공유 문구 제목 줄 끝에 💡', () => {
+    click('hint');
+    for (const g of [3, 2, 1, 0]) submit(...grp(1, g));
+    expect(q('#endH')!.textContent).toBe('클리어');
+    expect(q('#endP')!.textContent).toBe('실수 0번, 힌트 1번으로 네 묶음을 모두 찾았다.');
+    expect(q('#share')!.textContent).toBe('림버스 기프트 커넥션 #11 첫째 💡\n🟪🟪🟪🟪\n🟦🟦🟦🟦\n🟩🟩🟩🟩\n🟨🟨🟨🟨');
+  });
+  it('힌트를 안 쓰면 끝 화면 문구가 전과 같다', () => {
+    for (const g of [0, 1, 2, 3]) submit(...grp(1, g));
+    expect(q('#endP')!.textContent).toBe('실수 0번으로 네 묶음을 모두 찾았다.');
+  });
+  it('이 세트 다시: 힌트를 다시 쓸 수 있다', () => {
+    click('hint');
+    for (const g of [0, 1, 2, 3]) submit(...grp(1, g));
+    click('retry');
+    expect(hinted()).toEqual([]);
+    expect('hint' in saved().sets.a!).toBe(false);
+    click('hint');
+    expect(hinted()).toHaveLength(2);
+  });
+  it('hint 필드가 없는 옛 저장본도 진행을 유지하고 힌트를 쓸 수 있다', () => {
+    submit(...grp(1, 2));
+    const st = saved();
+    expect('hint' in st.sets.a!).toBe(false);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(st));
+    remount();
+    expect(q('.row.l2')).not.toBeNull();
+    click('hint');
+    expect(hinted().sort()).toEqual(['가짜1', '가짜2']);
+  });
+});
+
 describe('결과 복사', () => {
   it('클립보드에 공유 문구를 쓴다', async () => {
     const writeText = vi.fn().mockResolvedValue(undefined);

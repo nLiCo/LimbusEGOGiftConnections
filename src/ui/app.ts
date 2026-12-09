@@ -1,4 +1,4 @@
-import { freshProgress, shareText, shuffle, submitGuess } from '../game/progress.ts';
+import { freshProgress, hintAvailable, hintIds, revealHint, shareText, shuffle, submitGuess } from '../game/progress.ts';
 import { resolvePuzzle, type ResolvedPuzzle } from '../game/resolve.ts';
 import { readState, writeState } from '../game/storage.ts';
 import type { Gift, Puzzle, SavedState } from '../types.ts';
@@ -45,17 +45,23 @@ export function mount(root: HTMLElement, opts: AppOptions): AppHandle {
     const rp = cur(); const s = prog();
     $('tabs').innerHTML = tabsHTML(puzzles, state);
     const rows = s.solved.map((gi) => rowHTML(rp, s, gi, false)).concat(s.missed.map((gi) => rowHTML(rp, s, gi, true)));
-    const tiles = s.order.map((id) => tileHTML(rp.byId.get(id)!, sel.includes(id)));
+    const hinted = hintIds(rp, s);
+    const tiles = s.order.map((id) => tileHTML(rp.byId.get(id)!, sel.includes(id), hinted.includes(id)));
     $('board').innerHTML = rows.join('') + tiles.join('');
     $('pips').innerHTML = pipsHTML(s.mistakes);
     $<HTMLButtonElement>('sub').disabled = s.done || sel.length !== 4;
     $<HTMLButtonElement>('clr').disabled = s.done || !sel.length;
     $<HTMLButtonElement>('shuf').disabled = s.done;
+    $<HTMLButtonElement>('hint').disabled = !hintAvailable(s);
     $('end').classList.toggle('on', s.done);
     if (s.done) {
       const win = s.solved.length === 4;
-      $('endH').textContent = win ? (s.mistakes ? '클리어' : '퍼펙트 클리어') : '파멸';
-      $('endP').textContent = win ? `실수 ${s.mistakes}번으로 네 묶음을 모두 찾았다.` : '실수 4번. 남은 묶음은 점선 띠로 공개했다.';
+      const usedHint = s.hint !== undefined;
+      // 끝 화면에 실수 횟수를 적으므로, 힌트를 쓴 판은 실수 0번이어도 퍼펙트가 아니다 (D-030)
+      $('endH').textContent = win ? (s.mistakes || usedHint ? '클리어' : '퍼펙트 클리어') : '파멸';
+      $('endP').textContent = win
+        ? `실수 ${s.mistakes}번${usedHint ? ', 힌트 1번' : ''}으로 네 묶음을 모두 찾았다.`
+        : '실수 4번. 남은 묶음은 점선 띠로 공개했다.';
       $('share').textContent = shareText(rp, s);
       $('next').textContent = puzzles.every((p) => state.sets[p.puzzle.id]!.done) ? '처음 세트로' : '다음 세트';
     }
@@ -102,6 +108,12 @@ export function mount(root: HTMLElement, opts: AppOptions): AppHandle {
     }),
     on($('sub'), 'click', submit),
     on($('clr'), 'click', () => { sel = []; render(); }),
+    on($('hint'), 'click', () => {
+      const r = revealHint(cur(), prog());
+      if (r.kind === 'ignored') return;
+      if (r.kind === 'used') { say('힌트를 이미 썼다.'); return; }
+      say('표시한 두 장은 같은 묶음이다.'); render(); save();
+    }),
     on($('shuf'), 'click', () => { const s = prog(); s.order = shuffle(s.order, random); render(); save(); }),
     on($('retry'), 'click', () => { state.sets[state.cur] = freshProgress(cur(), random); sel = []; say(''); render(); save(); }),
     on($('next'), 'click', () => {

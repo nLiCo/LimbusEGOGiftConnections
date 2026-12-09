@@ -19,6 +19,7 @@ export function shellHTML(): string {
 <div class="bar">
   <div class="pips" id="pips" aria-label="남은 실수"></div>
   <div class="btns">
+    <button class="btn" id="hint" type="button">힌트</button>
     <button class="btn" id="shuf" type="button">섞기</button>
     <button class="btn" id="clr" type="button">선택 해제</button>
     <button class="btn go" id="sub" type="button">제출</button>
@@ -54,8 +55,9 @@ export function rowHTML(rp: ResolvedPuzzle, s: SetProgress, gi: number, missed: 
   return `<div class="row l${g.level}${missed ? ' missed' : ''}"><h3>${esc(g.label)}</h3><div class="its">${its}</div>${s.done ? `<p class="note">${esc(g.note)}</p>` : ''}</div>`;
 }
 
-export function tileHTML(gift: Gift, selected: boolean): string {
-  return `<button class="tile" type="button" data-id="${gift.id}" aria-pressed="${selected}">${icon(gift, 'ic')}<span>${esc(gift.nameKo)}</span></button>`;
+/** hinted: 힌트로 공개한 카드 (D-014). 선택 강조와 따로 보인다. */
+export function tileHTML(gift: Gift, selected: boolean, hinted = false): string {
+  return `<button class="tile${hinted ? ' hint' : ''}" type="button" data-id="${gift.id}" aria-pressed="${selected}">${icon(gift, 'ic')}<span>${esc(gift.nameKo)}</span></button>`;
 }
 
 export function pipsHTML(mistakes: number): string {
