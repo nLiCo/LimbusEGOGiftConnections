@@ -122,15 +122,60 @@ interface Gift {
   fusionOf?: number[]; // 융합 전용이면 재료 ID
 }
 
+// gifts.json 최상위
+interface GiftData {
+  generatedAt: string;   // ISO 날짜
+  sources: string[];     // 결합에 쓴 data/raw/ 파일 이름들
+  gifts: Gift[];
+}
+
+// 판정 규칙. 키 뜻은 docs/PUZZLE_DESIGN.md. 여러 키는 AND.
+interface Condition {
+  keyword?: Keyword;
+  notKeyword?: Keyword;
+  tier?: Tier;
+  tierMin?: Tier;        // EX는 tierMin/tierMax를 만족하지 않는다
+  tierMax?: Tier;
+  nameHas?: string;      // nameKo 부분 문자열
+  themePack?: string;    // 테마팩 한국어 이름
+  fusionOnly?: boolean;
+  members?: string[];    // wikiKey 목록 (D-008)
+}
+interface Predicate { strict: Condition; loose?: Condition; } // loose가 없으면 strict와 같다
+
+// puzzles/*.json 한 파일 (사람이 씀)
 interface PuzzleGroup {
   level: 0 | 1 | 2 | 3;
   label: string;
   note: string;          // 함정 해설 한 줄
-  members: number[];     // Gift.id 4개
-  predicate: Predicate;  // 검증기가 쓰는 판정 규칙, docs/PUZZLE_DESIGN.md 참고
+  members: string[];     // wikiKey 4개 (D-008)
+  predicate: Predicate;
+}
+interface Puzzle {
+  id: string;            // 파일 이름과 같은 슬러그. 진행 저장 키 (D-009)
+  no: number;            // 공유 문구 번호. 한 번 정하면 바꾸지 않는다
+  title: string;
+  groups: PuzzleGroup[]; // 4개
+  verifiedAt?: string;   // --stamp가 씀 (D-010)
+  snapshot?: Record<string, GiftSnapshot>; // wikiKey → 검증 시점 값. --stamp가 씀
+}
+interface GiftSnapshot {
+  tier: Tier;
+  keyword: Keyword;
+  nameKo: string;        // 이름 묶음·nameHas가 기대는 값
 }
 
-interface Puzzle { id: string; title: string; groups: PuzzleGroup[]; verifiedAt: string; }
+// 브라우저 저장 (D-009)
+interface SetProgress {
+  hash: string;          // groups[i].members(묶음 순서 포함)만의 해시. 다르면 이 세트만 초기화
+  order: number[];       // 남은 카드의 Gift.id 순서
+  solved: number[];      // 맞힌 묶음 인덱스 (groups 기준)
+  missed: number[];      // 실패로 공개된 묶음 인덱스
+  mistakes: number;
+  guesses: { k: string; g: number[] }[]; // k: 고른 Gift.id 정렬 후 ','로 이음 (중복 제출 판정), g: 고른 카드 각각의 묶음 인덱스 (공유 이모지)
+  done: boolean;
+}
+interface SavedState { v: 2; cur: string; sets: Record<string, SetProgress>; } // cur·sets 키는 Puzzle.id
 ```
 
-`gifts.json`에는 생성 날짜와 원본 스냅샷 파일 이름을 같이 넣는다.
+`--stamp` 외에는 `puzzles/*.json`을 스크립트가 고치지 않는다.

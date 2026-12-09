@@ -17,7 +17,7 @@
 
 ## 기술 스택
 
-`docs/DECISIONS.md`의 D-001 제안안이다. 사람이 바꾸면 이 절도 같이 고친다.
+`docs/DECISIONS.md`의 D-001(확정)이다. 사람이 바꾸면 이 절도 같이 고친다.
 
 - 웹: Vite + TypeScript, 프레임워크 없이 DOM 직접 조작
 - 데이터 스크립트: Node + TypeScript (`tsx`로 실행)
@@ -48,6 +48,7 @@ scripts/        데이터 수집·결합·검증 스크립트
 puzzles/        사람이 쓰는 퍼즐 정의 (세트당 JSON 하나)
 data/raw/       수집한 원본 스냅샷 (날짜 붙여 커밋)
 docs/           기획·데이터·설계 문서
+prototype/      채팅에서 만든 단일 HTML 프로토타입 (동작·문구 기준, 고치지 않음)
 ```
 
 ## 반드시 지킬 것

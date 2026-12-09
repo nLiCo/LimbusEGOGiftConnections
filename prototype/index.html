@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>림버스 기프트 커넥션</title>
+<meta name="claude:search" content="림버스 컴퍼니 E.G.O 기프트 16개를 공통점 있는 4개씩 네 묶음으로 나누는 커넥션 스타일 퍼즐 게임. 세 세트가 있고 실수는 네 번까지 허용된다. 어두운 바탕에 기프트 아이콘과 이름이 적힌 카드가 4×4로 놓이고, 맞힌 묶음은 죄악 색 띠로 바뀌며 티어와 키워드가 공개된다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a game, hushed and a little ominous like the Mirror Dungeon
+   IDEA the E.G.O gift shelf of a Mirror Dungeon run: dark framed cards, solved sets turn into sin-coloured bands
+   PICTURE the 4x4 board itself, full width under a modest title
+   COLOUR near-black ground, bone-white ink, blood red for selection, sloth/gluttony/gloom/envy hues for the four tiers of difficulty
+   TYPE Noto Serif KR 900 for title and cards + IBM Plex Sans KR for UI
+   LAYOUT title row with set tabs, board, mistake pips and buttons beneath; one column on phones */
+:root{color-scheme:dark;--bg:#110e10;--panel:#1d181b;--card:#262024;--edge:#3d3338;--ink:#ece6dc;--mute:#a59a93;--red:#b8232c;--red2:#e0464c;--c0:#e8c14a;--c1:#7fb24a;--c2:#4f9bd6;--c3:#9a63c9}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip;background:radial-gradient(120% 70% at 50% -10%,#2a1418 0%,var(--bg) 60%) fixed,var(--bg)}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:clamp(20px,4vw,44px) max(16px,4vw) 48px}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 20px;margin-bottom:18px}
+h1{font:900 clamp(30px,6vw,44px)/1.05 "Noto Serif KR",serif;letter-spacing:-.02em;margin:0}
+h1 small{display:block;font:600 15px/1.4 "IBM Plex Sans KR",sans-serif;color:var(--mute);letter-spacing:0;margin-top:8px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{min-height:44px;padding:8px 14px;white-space:nowrap;border:1px solid var(--edge);background:var(--panel);border-radius:6px;cursor:pointer;font-weight:600;font-size:15px;color:var(--mute)}
+.tab[aria-pressed=true]{color:var(--ink);border-color:var(--red2);box-shadow:inset 0 -3px 0 var(--red)}
+.tab .st{margin-left:6px;font-size:13px}
+.tab:focus-visible,.tile:focus-visible,.btn:focus-visible{outline:2px solid var(--red2);outline-offset:2px}
+</style>
+<div class="wrap">
+<div class="top">
+  <h1 id="ptitle">림버스 기프트 커넥션<small>공통점 있는 기프트 4개씩, 네 묶음을 찾아라</small></h1>
+  <div class="tabs" id="tabs" role="group" aria-label="세트 선택"></div>
+</div>
+
+<style>
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tile{position:relative;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;text-align:center;min-height:104px;padding:8px 4px;border:1px solid var(--edge);border-radius:6px;background:linear-gradient(180deg,#2d262a,var(--card));cursor:pointer;font:700 clamp(14px,2.6vw,17px)/1.25 "Noto Serif KR",serif;word-break:keep-all;overflow-wrap:anywhere;transition:transform .12s,background .12s,border-color .12s;user-select:none;-webkit-tap-highlight-color:transparent}
+.tile::before{content:"";position:absolute;inset:4px;border:1px solid #ffffff10;border-radius:3px;pointer-events:none}
+.tile:hover{border-color:#6d5a60}
+.tile .ic{width:clamp(40px,10vw,60px);aspect-ratio:1;object-fit:contain;flex:none;filter:drop-shadow(0 2px 3px #000a);pointer-events:none}
+@media(min-width:601px){.tile{min-height:116px;gap:6px}}
+.tile[aria-pressed=true]{background:linear-gradient(180deg,var(--red2),var(--red));border-color:#ff8a8a;color:#fff;transform:translateY(-2px)}
+.tile.shake{animation:shake .38s}
+@keyframes shake{20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+.row{grid-column:1/-1;border-radius:6px;padding:12px 14px;color:#141012;animation:pop .35s ease-out}
+@keyframes pop{from{transform:scale(.96);opacity:.4}to{transform:none;opacity:1}}
+.row.l0{background:var(--c0)}.row.l1{background:var(--c1)}.row.l2{background:var(--c2)}.row.l3{background:var(--c3)}
+.row.missed{outline:2px dashed #fff8;outline-offset:-5px}
+.row h3{margin:0;font:900 17px/1.3 "Noto Serif KR",serif;text-align:center}
+.row .its{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:6px;font-size:15px;font-weight:600}
+.row .its span{white-space:nowrap;display:inline-flex;align-items:center}
+.row .its img{width:26px;height:26px;object-fit:contain;margin-right:4px}
+.row .its i{font-style:normal;font-weight:400;font-size:13px;opacity:.75;margin-left:4px}
+.row .note{margin:6px 0 0;text-align:center;font-size:13px;opacity:.85}
+</style>
+<div class="board" id="board" aria-live="polite"></div>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.pips{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:15px}
+.pip{width:14px;height:14px;border-radius:50%;background:var(--red2);box-shadow:0 0 0 2px #0006}
+.pip.used{background:transparent;box-shadow:inset 0 0 0 2px var(--edge)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{min-height:44px;padding:8px 18px;border-radius:22px;border:1px solid var(--edge);background:var(--panel);cursor:pointer;font-weight:600;font-size:15px}
+.btn:hover:not(:disabled){border-color:#7a666c}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.go{background:var(--ink);color:#141012;border-color:var(--ink)}
+.msg{min-height:26px;margin-top:12px;text-align:center;font-weight:600;color:var(--red2)}
+.end{display:none;margin-top:8px;padding:18px;border:1px solid var(--edge);border-radius:8px;background:var(--panel);text-align:center}
+.end.on{display:block}
+.end h2{margin:0 0 4px;font:900 24px/1.2 "Noto Serif KR",serif}
+.end p{margin:0 0 12px;color:var(--mute)}
+.end pre{margin:0 auto 12px;font:16px/1.25 system-ui;white-space:pre-wrap}
+.foot{margin-top:28px;font-size:13px;color:var(--mute);line-height:1.6}
+.foot a{color:var(--mute)}
+@media(max-width:600px){.top{flex-direction:column;align-items:stretch}.tabs{flex-wrap:nowrap}.tabs .tab{flex:1 1 0;padding:8px 4px;font-size:14px}.tab .st{margin-left:3px}.bar{justify-content:center}.board{gap:6px}.tile{padding:6px 4px}}
+</style>
+<div class="bar">
+  <div class="pips" id="pips" aria-label="남은 실수"></div>
+  <div class="btns">
+    <button class="btn" id="shuf" type="button">섞기</button>
+    <button class="btn" id="clr" type="button">선택 해제</button>
+    <button class="btn go" id="sub" type="button">제출</button>
+  </div>
+</div>
+<div class="msg" id="msg" role="status"></div>
+<div class="end" id="end">
+  <h2 id="endH"></h2>
+  <p id="endP"></p>
+  <pre id="share"></pre>
+  <div class="btns" style="justify-content:center">
+    <button class="btn" id="copy" type="button">결과 복사</button>
+    <button class="btn" id="retry" type="button">이 세트 다시</button>
+    <button class="btn go" id="next" type="button">다음 세트</button>
+  </div>
+</div>
+<p class="foot">기프트 이름은 한국어 클라이언트 텍스트, 티어·키워드는 <a href="https://limbuscompany.wiki.gg/wiki/List_of_E.G.O_Gifts">Limbus Company Wiki</a> 데이터(2026년 12월 기준)를 썼다. 시즌 개편으로 바뀐 기프트는 위키 기준. 아이콘은 파일에 담지 않고 위키에서 바로 불러오니 인터넷 연결이 필요하다.</p>
+</div>
+
+<script>
+{
+const P = [{"t":"감전 주의","g":[{"l":"4등급 '○○ 조각' 시리즈","n":"키워드별 4등급 조각. 뒤엉킨 뼛조각은 함정","lv":0,"it":[["업화 조각","IV","화상","https://limbuscompany.wiki.gg/images/Fragment_of_Hellfire_Gift.png?1d5870"],["잠식 조각","IV","침잠","https://limbuscompany.wiki.gg/images/Fragment_of_Decay_Gift.png?57e77d"],["타성 조각","IV","진동","https://limbuscompany.wiki.gg/images/Fragment_of_Inertia_Gift.png?c8ace0"],["교만 조각","IV","호흡","https://limbuscompany.wiki.gg/images/Fragment_of_Conceit_Gift.png?4ee3a7"]]},{"l":"뼈다귀","n":"키워드는 제각각, 이름이 전부 뼈","lv":1,"it":[["뼈 말뚝","I","파열","https://limbuscompany.wiki.gg/images/Bone_Stake_Gift.png?e478d8"],["유골 부스러기","II","침잠","https://limbuscompany.wiki.gg/images/Skeletal_Crumbs_Gift.png?8266b2"],["뒤엉킨 뼛조각","II","침잠","https://limbuscompany.wiki.gg/images/Tangled_Bones_Gift.png?e092d4"],["수집하는 해골","II","관통","https://limbuscompany.wiki.gg/images/Gathering_Skulls_Gift.png?8afc71"]]},{"l":"충전 기프트","n":"전기 같은 이름 6개 중 진짜 충전은 넷","lv":2,"it":[["야간투시경","II","충전","https://limbuscompany.wiki.gg/images/Nightvision_Goggles_Gift.png?d7786f"],["휴대용 전지 소켓","II","충전","https://limbuscompany.wiki.gg/images/Portable_Battery_Socket_Gift.png?a8aa41"],["미니어처 전봇대","II","충전","https://limbuscompany.wiki.gg/images/Miniature_Telepole_Gift.png?8848bb"],["피뢰침","III","충전","https://limbuscompany.wiki.gg/images/Lightning_Rod_Gift.png?24a2c0"]]},{"l":"파열 기프트","n":"배터리와 벼락가지는 전기가 아니라 파열","lv":3,"it":[["근무용 통상 배터리","III","파열","https://limbuscompany.wiki.gg/images/Standard-duty_Battery_Gift.png?e273e0"],["벼락가지","III","파열","https://limbuscompany.wiki.gg/images/Thunderbranch_Gift.png?3d9c98"],["가시 올가미","II","파열","https://limbuscompany.wiki.gg/images/Barbed_Lasso_Gift.png?d81dfc"],["유연 화약","II","파열","https://limbuscompany.wiki.gg/images/Smoking_Gunpowder_Gift.png?19c902"]]}]},{"t":"망가진 추억","g":[{"l":"상점 쇼핑 기프트","n":"거울 던전 상점·보상 관련 무키워드","lv":0,"it":[["리베이트 토큰","II","무키워드","https://limbuscompany.wiki.gg/images/Rebate_Token_Gift.png?34ac9f"],["신상품 팜플렛","II","무키워드","https://limbuscompany.wiki.gg/images/New_Release_Pamphlet_Gift.png?c59fc7"],["특별 카탈로그","II","무키워드","https://limbuscompany.wiki.gg/images/Special_Catalogue_Gift.png?d71f4a"],["사전 예약 할인권","III","무키워드","https://limbuscompany.wiki.gg/images/Pre-order_Discount_Gift.png?fc6072"]]},{"l":"부서지고 깨지고 고장난 것","n":"바스라진 기억은 함정","lv":1,"it":[["부서진 리볼버","I","파열","https://limbuscompany.wiki.gg/images/Broken_Revolver_Gift.png?e9d4fe"],["깨진 안경","II","무키워드","https://limbuscompany.wiki.gg/images/Broken_Glasses_Gift.png?d39c91"],["고장난 나침반","III","침잠","https://limbuscompany.wiki.gg/images/Broken_Compass_Gift.png?305951"],["부서진 바이올린","III","무키워드","https://limbuscompany.wiki.gg/images/Broken_Violin_Gift.png?171919"]]},{"l":"4등급 이상의 '○○ 기억'","n":"어느 날의 기억은 2등급 호흡이라 함정","lv":2,"it":[["구멍난 기억","IV","관통","https://limbuscompany.wiki.gg/images/Punctured_Memory_Gift.png?fab686"],["잘려나간 기억","IV","참격","https://limbuscompany.wiki.gg/images/Sundered_Memory_Gift.png?c95039"],["바스라진 기억","IV","타격","https://limbuscompany.wiki.gg/images/Crushed_Memory_Gift.png?356832"],["달의 기억","V","무키워드","https://limbuscompany.wiki.gg/images/Lunar_Memory_Gift.png?2145ff"]]},{"l":"호흡 기프트","n":"추억·회상 이름이 모인 호흡","lv":3,"it":[["어느 날의 기억","II","호흡","https://limbuscompany.wiki.gg/images/Recollection_of_a_Certain_Day_Gift.png?6b2665"],["추억","III","호흡","https://limbuscompany.wiki.gg/images/Reminiscence_Gift.png?a55113"],["추억의 펜던트","I","호흡","https://limbuscompany.wiki.gg/images/Pendant_of_Nostalgia_Gift.png?47ae6d"],["네잎클로버","III","호흡","https://limbuscompany.wiki.gg/images/Four-leaf_Clover_Gift.png?6c05dd"]]}]},{"t":"피 냄새","g":[{"l":"인형","n":"작고 나쁠 인형은 출혈이지만 여기","lv":0,"it":[["저주 인형","I","무키워드","https://limbuscompany.wiki.gg/images/Voodoo_Doll_Gift.png?2d7fbb"],["낡은 목각 인형","II","호흡","https://limbuscompany.wiki.gg/images/Old_Wooden_Doll_Gift.png?c066f6"],["작고 나쁠 인형","II","출혈","https://limbuscompany.wiki.gg/images/Little_and_To-be-Naughty_Plushie_Gift.png?ad268a"],["기쁜 봉제인형","IV","호흡","https://limbuscompany.wiki.gg/images/Jolly_Plushie_Gift.png?33406a"]]},{"l":"출혈 기프트","n":"피안개만 이름에 피가 있음","lv":1,"it":[["녹슨 입마개","I","출혈","https://limbuscompany.wiki.gg/images/Rusted_Muzzle_Gift.png?ece50a"],["억류된 찬송","I","출혈","https://limbuscompany.wiki.gg/images/Arrested_Hymn_Gift.png?3be248"],["경외심","II","출혈","https://limbuscompany.wiki.gg/images/Awe_Gift.png?5e2218"],["피안개","IV","출혈","https://limbuscompany.wiki.gg/images/Bloody_Mist_Gift.png?a0deab"]]},{"l":"헬스치킨 테마팩 고유 기프트","n":"실과 바늘도 헬스치킨 소속","lv":2,"it":[["뜨거운 육즙 다리살","III","화상","https://limbuscompany.wiki.gg/images/Hot_%E2%80%98n_Juicy_Drumstick_Gift.png?d354cb"],["목이 뻑뻑 가슴살","III","파열","https://limbuscompany.wiki.gg/images/Dry-to-the-Bone_Breast_Gift.png?28c327"],["탱고 닭양념장","III","무키워드","https://limbuscompany.wiki.gg/images/Tango_Marinade_Gift.png?b314a8"],["오염된 실과 바늘","II","출혈","https://limbuscompany.wiki.gg/images/Contaminated_Needle_%26_Thread_Gift.png?a056ce"]]},{"l":"이름엔 피, 출혈은 아님","n":"고혈(膏血)에도 피가 숨어 있음","lv":3,"it":[["혈액 포집팩","I","무키워드","https://limbuscompany.wiki.gg/images/Phlebotomy_Pack_Gift.png?4fb3b5"],["블러디 가젯","I","무키워드","https://limbuscompany.wiki.gg/images/Bloody_Gadget_Gift.png?4fa0f2"],["핏빛 갈기","II","무키워드","https://limbuscompany.wiki.gg/images/Blood-red_Mane_Gift.png?33f543"],["고혈","II","진동","https://limbuscompany.wiki.gg/images/Blood%2C_Sweat%2C_and_Tears_Gift.png?a0a812"]]}]}];
+const SIN = ['🟨','🟩','🟦','🟪'];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const fresh = pi => ({ order: shuffle(P[pi].g.flatMap((g, gi) => g.it.map((_, ii) => gi + '-' + ii))), solved: [], missed: [], mistakes: 0, guesses: [], done: false });
+let S = { cur: 0, p: P.map((_, i) => fresh(i)) };
+let sel = [];
+const KEY = 'limbus-gift-connections-v1';
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function load(d) {
+  if (d && d.p && d.p.length === P.length) return d;
+  try { const v = JSON.parse(localStorage.getItem(KEY)); if (v && v.p && v.p.length === P.length) return v; } catch (e) {}
+  return null;
+}
+const item = id => { const [g, i] = id.split('-').map(Number); return { g, it: P[S.cur].g[g].it[i] }; };
+
+function renderTabs() {
+  $('tabs').innerHTML = P.map((p, i) => {
+    const s = S.p[i]; const st = s.done ? (s.solved.length === 4 ? '✓' : '✕') : (s.solved.length ? s.solved.length + '/4' : '');
+    return `<button class="tab" type="button" data-i="${i}" aria-pressed="${i === S.cur}">${i + 1} ${esc(p.t)}<span class="st">${st}</span></button>`;
+  }).join('');
+}
+function rowHTML(gi, missed) {
+  const g = P[S.cur].g[gi];
+  return `<div class="row l${g.lv}${missed ? ' missed' : ''}"><h3>${esc(g.l)}</h3><div class="its">${g.it.map(t => `<span><img src="${esc(t[3])}" alt="" referrerpolicy="no-referrer">${esc(t[0])}<i>${esc(t[1])} · ${esc(t[2])}</i></span>`).join('')}</div>${S.p[S.cur].done ? `<p class="note">${esc(g.n)}</p>` : ''}</div>`;
+}
+function render() {
+  const s = S.p[S.cur];
+  renderTabs();
+  const rows = s.solved.map(gi => rowHTML(gi, false)).concat(s.missed.map(gi => rowHTML(gi, true)));
+  const tiles = s.order.map(id => `<button class="tile" type="button" data-id="${id}" aria-pressed="${sel.includes(id)}"><img class="ic" src="${esc(item(id).it[3])}" alt="" referrerpolicy="no-referrer" draggable="false"><span>${esc(item(id).it[0])}</span></button>`);
+  $('board').innerHTML = rows.join('') + tiles.join('');
+  $('pips').innerHTML = '남은 실수 ' + [0, 1, 2, 3].map(i => `<span class="pip${i < s.mistakes ? ' used' : ''}"></span>`).join('');
+  $('sub').disabled = s.done || sel.length !== 4;
+  $('clr').disabled = s.done || !sel.length;
+  $('shuf').disabled = s.done;
+  const end = $('end');
+  end.classList.toggle('on', s.done);
+  if (s.done) {
+    const win = s.solved.length === 4;
+    $('endH').textContent = win ? (s.mistakes ? '클리어' : '퍼펙트 클리어') : '파멸';
+    $('endP').textContent = win ? `실수 ${s.mistakes}번으로 네 묶음을 모두 찾았다.` : '실수 4번. 남은 묶음은 점선 띠로 공개했다.';
+    $('share').textContent = shareText();
+    $('next').textContent = S.p.every(x => x.done) ? '처음 세트로' : '다음 세트';
+  }
+}
+function shareText() {
+  const s = S.p[S.cur];
+  return `림버스 기프트 커넥션 #${S.cur + 1} ${P[S.cur].t}\n` + s.guesses.map(g => g.g.map(gi => SIN[P[S.cur].g[gi].lv]).join('')).join('\n');
+}
+document.addEventListener('error', e => { if (e.target.tagName === 'IMG') e.target.style.visibility = 'hidden'; }, true);
+function say(t) { $('msg').textContent = t; }
+
+function submit() {
+  const s = S.p[S.cur];
+  if (s.done || sel.length !== 4) return;
+  const key = sel.slice().sort().join(',');
+  if (s.guesses.some(g => g.k === key)) { say('이미 제출한 조합이다.'); return; }
+  const gs = sel.map(id => +id.split('-')[0]);
+  s.guesses.push({ k: key, g: gs });
+  const cnt = {}; gs.forEach(g => cnt[g] = (cnt[g] || 0) + 1);
+  const best = Math.max(...Object.values(cnt));
+  if (best === 4) {
+    s.solved.push(gs[0]);
+    s.order = s.order.filter(id => !sel.includes(id));
+    sel = [];
+    say('');
+    if (s.solved.length === 4) s.done = true;
+  } else {
+    s.mistakes++;
+    const picked = sel.slice();
+    say(best === 3 ? '하나 차이!' : '아니다.');
+    if (s.mistakes >= 4) {
+      s.done = true;
+      s.missed = [0, 1, 2, 3].filter(g => !s.solved.includes(g));
+      s.order = []; sel = [];
+      say('');
+    } else {
+      render(); save();
+      picked.forEach(id => { const el = document.querySelector(`.tile[data-id="${id}"]`); if (el) { el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); } });
+      return;
+    }
+  }
+  render(); save();
+}
+
+$('board').addEventListener('click', e => {
+  const t = e.target.closest('.tile'); if (!t) return;
+  const s = S.p[S.cur]; if (s.done) return;
+  const id = t.dataset.id;
+  if (sel.includes(id)) sel = sel.filter(x => x !== id);
+  else if (sel.length < 4) sel.push(id);
+  say(''); render();
+});
+$('tabs').addEventListener('click', e => {
+  const t = e.target.closest('.tab'); if (!t) return;
+  S.cur = +t.dataset.i; sel = []; say(''); render(); save();
+});
+$('sub').addEventListener('click', submit);
+$('clr').addEventListener('click', () => { sel = []; render(); });
+$('shuf').addEventListener('click', () => { const s = S.p[S.cur]; s.order = shuffle(s.order); render(); save(); });
+$('retry').addEventListener('click', () => { S.p[S.cur] = fresh(S.cur); sel = []; say(''); render(); save(); });
+$('next').addEventListener('click', () => {
+  const nxt = [1, 2, 3].map(k => (S.cur + k) % P.length).find(i => !S.p[i].done);
+  S.cur = nxt === undefined ? 0 : nxt; sel = []; say(''); render(); save();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(shareText()); say('복사했다.'); } catch (e) { say('복사가 막혀 있다. 위 결과를 직접 선택해 복사해 줘.'); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && sel.length === 4 && !e.target.closest('.tab,.btn')) submit(); });
+
+function start(d) { const v = load(d); if (v) S = v; render(); }
+window.claude?.hot?.snapshot?.(() => S);
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? null);
+}
+</script>
+</body>
+</html>
