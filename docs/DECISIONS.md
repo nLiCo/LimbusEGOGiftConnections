@@ -176,6 +176,16 @@
 - 검토한 대안: Cloudflare Pages. 비공개 저장소도 무료이고 브랜치마다 미리보기 주소가 생기지만, 계정과 연결이 하나 더 는다.
 - 결과: 무료 요금제에서는 저장소가 공개여야 한다. 공개하면 `data/raw/`의 클라이언트 텍스트 추출본과 `src/data/gifts.json`(설명 포함)도 공개된다 (원본 LocalizeLimbusCompany 저장소도 공개). 주소가 `https://<사용자>.github.io/LimbusEGOGiftConnections/` 하위 경로라 Vite `base`를 맞춘다. 같은 `github.io` 출처를 사용자의 다른 Pages 사이트와 공유하므로 localStorage 키는 지금처럼 프로젝트 이름을 붙인 키를 쓴다. O-1을 닫는다.
 
+### D-033. Vite `base`는 production 모드에서만 Pages 하위 경로로 둔다 — 확정 (2026-12-10, T9)
+- 결정: `vite.config.ts`에서 `mode === 'production'`이면 `base`를 `/LimbusEGOGiftConnections/`, 아니면 `/`로 둔다. `npm run build`와 `npm run preview`가 하위 경로를 쓰고, `npm run dev`와 Vitest는 루트를 쓴다.
+- 이유: `vite preview`도 `command`가 `'serve'`라서 `command === 'build'`로 가르면 미리보기는 루트로 뜨는데 `dist/index.html`은 하위 경로의 JS·CSS를 찾아 404가 난다. 미리보기로 배포본과 같은 경로를 확인하려면 mode로 가른다.
+- 결과: 경로는 저장소 이름에 묶인다. 저장소 이름을 바꾸거나 사용자 도메인을 붙이면 `PAGES_BASE`를 고친다. 코드에 루트 절대 경로 참조는 `index.html`의 `/src/main.ts`뿐이고 빌드가 바꿔 쓴다. 퍼즐·기프트는 번들에 들어가고 아이콘·글꼴은 외부 URL이라 경로 영향이 없다.
+
+### D-034. 배포 워크플로는 Node 22에서 검사 넷을 통과해야 배포한다 — 확정 (2026-12-10, T9)
+- 결정: `.github/workflows/deploy.yml`. `main` push와 `workflow_dispatch`에 돈다. build 작업이 `npm ci` → `typecheck` → `test` → `puzzles:check` → `configure-pages` → `build` → `upload-pages-artifact` 순으로 하고, deploy 작업은 `needs: build`로 `deploy-pages`를 돈다. 액션은 2026-12-10 기준 최신 메이저(checkout v7, setup-node v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5)를 쓴다. `concurrency: pages`, 진행 중인 배포는 끊지 않는다.
+- Node: `node-version: 22`. D-012의 최소 버전 메이저로 검사해 22에 없는 API를 쓰면 CI가 잡는다. 로컬은 Node 24라 Node 22·npm 10 조합은 로컬에서 확인하지 않았다. 첫 CI 실행이 첫 확인이다. 실패하면 배포 전에 멈추므로 잘못된 배포는 나가지 않는다.
+- 이유: 검사가 하나라도 실패하면 배포하지 않게 한 작업 안에 순서대로 둔다. Pages를 켜기 전에 돈 실행은 `configure-pages`에서 실패하므로 손으로 다시 돌릴 수 있게 `workflow_dispatch`를 둔다.
+
 ## 아직 안 정한 것
 
 - ~~O-1. 배포 위치~~ — 닫힘 (2026-12-10, D-032: GitHub Pages)

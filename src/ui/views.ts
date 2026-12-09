@@ -37,6 +37,7 @@ export function shellHTML(): string {
   </div>
 </div>
 <p class="foot">기프트 이름은 한국어 클라이언트 텍스트, 티어·키워드는 <a href="https://limbuscompany.wiki.gg/wiki/List_of_E.G.O_Gifts">Limbus Company Wiki</a> 데이터(2026년 12월 기준)를 썼다. 시즌 개편으로 바뀐 기프트는 위키 기준. 아이콘은 파일에 담지 않고 위키에서 바로 불러오니 인터넷 연결이 필요하다.</p>
+<p class="foot" id="rights">비공식 팬 프로젝트다. 림버스 컴퍼니와 모든 게임 자산의 권리는 Project Moon에 있다.</p>
 </div>`;
 }
 

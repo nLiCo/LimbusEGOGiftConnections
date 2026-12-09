@@ -66,4 +66,5 @@ h1 small{display:block;font:600 15px/1.4 "IBM Plex Sans KR",sans-serif;color:var
 .end pre{margin:0 auto 12px;font:16px/1.25 system-ui;white-space:pre-wrap}
 .foot{margin-top:28px;font-size:13px;color:var(--mute);line-height:1.6}
 .foot a{color:var(--mute)}
+.foot+.foot{margin-top:0}
 @media(max-width:600px){.top{flex-direction:column;align-items:stretch}.tabs{width:100%}.bar{justify-content:center}.bar .btn{padding:8px 14px}.board{gap:6px}.tile{padding:6px 4px}}
