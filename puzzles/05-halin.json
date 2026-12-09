@@ -1,0 +1,183 @@
+{
+  "id": "05-halin",
+  "no": 5,
+  "title": "할인 행사",
+  "groups": [
+    {
+      "level": 0,
+      "label": "상점 비용 30% 감소",
+      "note": "일반석 할인 바우처는 이름만 할인. 워프특급 살인사건 기프트",
+      "members": [
+        "Renewed Merch",
+        "Prestige Card",
+        "Trial Plan Guide",
+        "Pre-order Discount"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Renewed Merch",
+            "Prestige Card",
+            "Trial Plan Guide",
+            "Pre-order Discount"
+          ]
+        },
+        "loose": {
+          "members": [
+            "Renewed Merch",
+            "Prestige Card",
+            "Trial Plan Guide",
+            "Pre-order Discount",
+            "Economy Class Discount Voucher"
+          ]
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "워프특급 살인사건 테마팩 고유 기프트",
+      "note": "이름이 닮은 과충전된 배터리·영구동력 서보모터는 융합 결과",
+      "members": [
+        "Prosthetic Joint Servos",
+        "Cardiovascular Reactive Module",
+        "Portable Barrier Battery",
+        "Economy Class Discount Voucher"
+      ],
+      "predicate": {
+        "strict": {
+          "themePack": "워프특급 살인사건"
+        },
+        "loose": {
+          "members": [
+            "Prosthetic Joint Servos",
+            "Cardiovascular Reactive Module",
+            "Portable Barrier Battery",
+            "Economy Class Discount Voucher",
+            "Overcharged Battery",
+            "Perpetual Generator Servos"
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "융합으로만 나옴",
+      "note": "넷 다 워프특급 살인사건 계열 재료로 만든 융합 결과. 과충전된 배터리·영구동력 서보모터는 이름도 닮았다",
+      "members": [
+        "Hearts-powered Jewel",
+        "Cleanup Agent Gear Set C",
+        "Overcharged Battery",
+        "Perpetual Generator Servos"
+      ],
+      "predicate": {
+        "strict": {
+          "fusionOnly": true
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "코스트가 늘어나는 기프트",
+      "note": "망치·항아리·인형 이름이지만 모두 코스트를 불린다",
+      "members": [
+        "Milepost of Survival",
+        "Golden Urn",
+        "Voracious Hammer",
+        "Bongy Plush"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Milepost of Survival",
+            "Golden Urn",
+            "Voracious Hammer",
+            "Bongy Plush"
+          ]
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-10",
+  "snapshot": {
+    "Renewed Merch": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "리뉴얼 굿즈"
+    },
+    "Prestige Card": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "프레스티지 카드"
+    },
+    "Trial Plan Guide": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "체험형 플랜 가이드"
+    },
+    "Pre-order Discount": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "사전 예약 할인권"
+    },
+    "Prosthetic Joint Servos": {
+      "tier": "II",
+      "keyword": "charge",
+      "nameKo": "의체관절 서보모터"
+    },
+    "Cardiovascular Reactive Module": {
+      "tier": "II",
+      "keyword": "charge",
+      "nameKo": "심장 리액트 모듈"
+    },
+    "Portable Barrier Battery": {
+      "tier": "III",
+      "keyword": "charge",
+      "nameKo": "휴대용 역장 배터리"
+    },
+    "Economy Class Discount Voucher": {
+      "tier": "I",
+      "keyword": "none",
+      "nameKo": "일반석 할인 바우처"
+    },
+    "Hearts-powered Jewel": {
+      "tier": "IV",
+      "keyword": "charge",
+      "nameKo": "하츠 파워드 쥬얼"
+    },
+    "Cleanup Agent Gear Set C": {
+      "tier": "IV",
+      "keyword": "charge",
+      "nameKo": "C형 정리 요원 장비 세트"
+    },
+    "Overcharged Battery": {
+      "tier": "IV",
+      "keyword": "charge",
+      "nameKo": "과충전된 배터리"
+    },
+    "Perpetual Generator Servos": {
+      "tier": "IV",
+      "keyword": "charge",
+      "nameKo": "영구동력 서보모터"
+    },
+    "Milepost of Survival": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "생존의 이정표"
+    },
+    "Golden Urn": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "황금색 항아리"
+    },
+    "Voracious Hammer": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "게걸스러운 망치"
+    },
+    "Bongy Plush": {
+      "tier": "IV",
+      "keyword": "none",
+      "nameKo": "봉이 인형"
+    }
+  }
+}

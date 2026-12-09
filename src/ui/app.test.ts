@@ -28,6 +28,12 @@ const click = (id: string) => q(`#${id}`)!.click();
 // 오답 뒤에도 선택이 남으므로 먼저 해제하고 고른다
 const submit = (...ns: string[]) => { click('clr'); pick(...ns); click('sub'); };
 const msg = () => q('#msg')!.textContent;
+// 세트 고르기는 제목 하나 + 양옆 화살표다 (D-029)
+const title = () => q('.tab')!.textContent;
+const step = (d: 1 | -1) => q<HTMLButtonElement>(`.nav[data-step="${d}"]`)!.click();
+const goto = (n: number) => { for (let k = 0; k < 10 && !title()!.startsWith(`${n} `); k++) step(1); };
+/** 다음 화살표로 한 바퀴 돌며 제목을 모은다. 끝나면 처음 세트로 돌아와 있다. */
+const allTitles = () => { const out: string[] = []; const first = title(); do { out.push(title()!); step(1); } while (title() !== first && out.length < 10); return out; };
 const usedPips = () => qa('.pip.used').length;
 const saved = () => JSON.parse(localStorage.getItem(STORAGE_KEY)!) as SavedState;
 
@@ -39,9 +45,11 @@ beforeEach(() => {
 afterEach(() => { handles.forEach((h) => h.destroy()); handles = []; });
 
 describe('첫 화면', () => {
-  it('타일 16개, 세트 탭 3개, 남은 실수 점 4개', () => {
+  it('타일 16개, 세트 제목 하나와 화살표 둘, 남은 실수 점 4개', () => {
     expect(qa('.tile')).toHaveLength(16);
-    expect(qa('.tab').map((t) => t.textContent)).toEqual(['1 첫째', '2 둘째', '3 셋째']);
+    expect(qa('.tab')).toHaveLength(1);
+    expect(qa('.nav').map((b) => b.getAttribute('aria-label'))).toEqual(['이전 세트', '다음 세트']);
+    expect(allTitles()).toEqual(['1 첫째', '2 둘째', '3 셋째']);
     expect(qa('.pip')).toHaveLength(4);
     expect(q('h1')!.textContent).toContain('림버스 기프트 커넥션');
     expect((q('#sub') as HTMLButtonElement).disabled).toBe(true);
@@ -131,7 +139,7 @@ describe('제출', () => {
     expect(qa('.row .note').map((n) => n.textContent)).toEqual(['해설 a-3', '해설 a-2', '해설 a-1', '해설 a-0']);
     expect(q('#share')!.textContent).toBe('림버스 기프트 커넥션 #11 첫째\n🟪🟪🟪🟪\n🟦🟦🟦🟦\n🟩🟩🟩🟩\n🟨🟨🟨🟨');
     expect((q('#sub') as HTMLButtonElement).disabled).toBe(true);
-    expect(qa('.tab')[0]!.textContent).toBe('1 첫째✓');
+    expect(title()).toBe('1 첫째✓');
   });
   it('실수가 있는 승리는 "클리어"', () => {
     submit(...names([1, 2, 5, 6]));
@@ -148,36 +156,47 @@ describe('제출', () => {
     expect(qa('.row')).toHaveLength(4);
     expect(qa('.tile')).toHaveLength(0);
     expect(usedPips()).toBe(4);
-    expect(qa('.tab')[0]!.textContent).toBe('1 첫째✕');
+    expect(title()).toBe('1 첫째✕');
     expect(q('#share')!.textContent).toBe('림버스 기프트 커넥션 #11 첫째\n🟩🟩🟩🟩\n🟨🟨🟦🟦\n🟨🟨🟪🟪\n🟨🟨🟦🟦\n🟨🟨🟪🟪');
   });
 });
 
 describe('세트 이동', () => {
-  it('탭을 누르면 그 세트로, 선택은 비워진다', () => {
+  it('다음 화살표를 누르면 다음 세트로, 선택은 비워진다', () => {
     pick('가짜1');
-    qa('.tab')[1]!.click();
-    expect(qa('.tab')[1]!.getAttribute('aria-pressed')).toBe('true');
+    step(1);
+    expect(title()).toBe('2 둘째');
     expect(qa('.tile').map((t) => t.textContent).sort()).toEqual(names(Array.from({ length: 16 }, (_, i) => 101 + i)).sort());
     expect(qa('.tile[aria-pressed=true]')).toHaveLength(0);
   });
-  it('탭에 진행 상태: n/4', () => {
+  it('화살표는 끝에서 반대쪽 끝으로 돈다', () => {
+    step(-1);
+    expect(title()).toBe('3 셋째');
+    step(1);
+    expect(title()).toBe('1 첫째');
+    expect(saved().cur).toBe('a');
+  });
+  it('세트가 하나면 화살표를 끈다', () => {
+    const el = start([A.puzzle], A.gifts, document.body.appendChild(document.createElement('div')));
+    expect(qa('.nav', el).every((b) => (b as HTMLButtonElement).disabled)).toBe(true);
+  });
+  it('제목에 진행 상태: n/4', () => {
     submit(...grp(1, 0));
-    expect(qa('.tab')[0]!.textContent).toBe('1 첫째1/4');
+    expect(title()).toBe('1 첫째1/4');
   });
   it('다음 세트: 아직 안 끝난 다음 세트로 간다', () => {
     for (const g of [0, 1, 2, 3]) submit(...grp(1, g));
     click('next');
-    expect(qa('.tab')[1]!.getAttribute('aria-pressed')).toBe('true');
+    expect(title()).toBe('2 둘째');
   });
   it('모든 세트를 끝냈으면 버튼이 "처음 세트로"', () => {
     for (const [i, base] of [[0, 1], [1, 101], [2, 201]] as const) {
-      qa('.tab')[i]!.click();
+      goto(i + 1);
       for (const g of [0, 1, 2, 3]) submit(...grp(base, g));
     }
     expect(q('#next')!.textContent).toBe('처음 세트로');
     click('next');
-    expect(qa('.tab')[0]!.getAttribute('aria-pressed')).toBe('true');
+    expect(title()).toBe('1 첫째✓');
   });
   it('이 세트 다시: 이 세트만 새로 시작한다', () => {
     for (const g of [0, 1, 2, 3]) submit(...grp(1, g));
@@ -210,7 +229,7 @@ describe('저장과 복원 (D-009)', () => {
   const play = () => {
     submit(...grp(1, 2));
     submit(...names([1, 2, 5, 6]));
-    qa('.tab')[1]!.click();
+    goto(2);
     submit(...names([101, 102, 105, 106]));
   };
   const remount = (puzzles: Puzzle[], gifts: Gift[]) => {
@@ -234,14 +253,14 @@ describe('저장과 복원 (D-009)', () => {
   });
   it('새로고침하면 세트·정답·실수·카드 순서가 그대로 돌아온다', () => {
     play();
-    qa('.tab')[0]!.click();
+    goto(1);
     const orderA = qa('.tile').map((t) => t.textContent);
     remount(all.map((s) => s.puzzle), allGifts);
-    expect(qa('.tab')[0]!.getAttribute('aria-pressed')).toBe('true');
+    expect(title()).toBe('1 첫째1/4');
     expect(qa('.tile').map((t) => t.textContent)).toEqual(orderA);
     expect(q('.row.l2')).not.toBeNull();
     expect(usedPips()).toBe(1);
-    qa('.tab')[1]!.click();
+    goto(2);
     expect(qa('.tile')).toHaveLength(16);
     expect(usedPips()).toBe(1);
   });
@@ -256,10 +275,10 @@ describe('저장과 복원 (D-009)', () => {
     play();
     const D = fakeSet('d', 14, 401, '넷째');
     remount([...all.map((s) => s.puzzle), D.puzzle], [...allGifts, ...D.gifts]);
-    expect(qa('.tab').map((t) => t.textContent)).toEqual(['1 첫째1/4', '2 둘째', '3 셋째', '4 넷째']);
-    expect(qa('.tab')[1]!.getAttribute('aria-pressed')).toBe('true');
+    expect(title()).toBe('2 둘째');
     expect(usedPips()).toBe(1);
-    qa('.tab')[0]!.click();
+    expect(allTitles()).toEqual(['2 둘째', '3 셋째', '4 넷째', '1 첫째1/4']);
+    goto(1);
     expect(q('.row.l2')).not.toBeNull();
   });
   it('퍼즐 members를 고친 세트만 초기화된다', () => {
@@ -268,7 +287,7 @@ describe('저장과 복원 (D-009)', () => {
     [edited.groups[0], edited.groups[1]] = [edited.groups[1]!, edited.groups[0]!];
     remount([A.puzzle, edited, C.puzzle], allGifts);
     expect(usedPips()).toBe(0); // 현재 세트 b가 초기화됨
-    qa('.tab')[0]!.click();
+    goto(1);
     expect(q('.row.l2')).not.toBeNull();
     expect(usedPips()).toBe(1);
   });
@@ -277,7 +296,7 @@ describe('저장과 복원 (D-009)', () => {
     const edited = structuredClone(A.puzzle);
     edited.groups[2]!.label = '고친 라벨';
     remount([edited, B.puzzle, C.puzzle], allGifts);
-    qa('.tab')[0]!.click();
+    goto(1);
     expect(q('.row.l2 h3')!.textContent).toBe('고친 라벨');
   });
   it('데이터 문제로 세트를 못 풀어 건너뛴 동안에도 그 세트 진행을 지우지 않는다', () => {
@@ -286,11 +305,10 @@ describe('저장과 복원 (D-009)', () => {
     const broken = structuredClone(B.puzzle);
     broken.groups[0]!.members[0] = 'Missing';
     remount([A.puzzle, broken, C.puzzle], allGifts);
-    expect(qa('.tab')).toHaveLength(2);
-    qa('.tab')[0]!.click(); // 저장이 일어난다
+    expect(allTitles()).toHaveLength(2); // 화살표를 누르므로 저장이 일어난다
     err.mockRestore();
     remount(all.map((s) => s.puzzle), allGifts);
-    qa('.tab')[1]!.click();
+    goto(2);
     expect(usedPips()).toBe(1);
   });
   it('저장소가 깨져 있어도 처음부터 시작한다', () => {
@@ -316,7 +334,7 @@ describe('풀 수 없는 퍼즐', () => {
     const err = vi.spyOn(console, 'error').mockImplementation(() => {});
     document.body.innerHTML = '';
     root = start([A.puzzle, bad], [...A.gifts, ...B.gifts]);
-    expect(qa('.tab')).toHaveLength(1);
+    expect(allTitles()).toEqual(['1 첫째']);
     expect(err).toHaveBeenCalled();
     err.mockRestore();
   });

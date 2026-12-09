@@ -1,0 +1,167 @@
+{
+  "id": "04-buljosim",
+  "no": 4,
+  "title": "불조심",
+  "groups": [
+    {
+      "level": 0,
+      "label": "화상 기프트",
+      "note": "잔불·재점화 플러그·훔쳐온 불꽃도 화상이지만 각각 LCB·융합 묶음",
+      "members": [
+        "Pain of Stifled Rage",
+        "Pinpoint Logic Circuit",
+        "Polarization",
+        "Hellterfly’s Dream"
+      ],
+      "predicate": {
+        "strict": {
+          "keyword": "burn"
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "이름엔 '불', 화상은 아님",
+      "note": "불결함(不)과 선불(拂)도 글자는 불",
+      "members": [
+        "Snuffed Candlestick",
+        "Squalidity",
+        "Snuffed Lantern",
+        "Prepaid Time Receipt"
+      ],
+      "predicate": {
+        "strict": {
+          "nameHas": "불",
+          "notKeyword": "burn"
+        },
+        "loose": {
+          "nameHas": "불"
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "LCB 정기검진 테마팩 고유 기프트",
+      "note": "고위험 작전용 장비는 통상 작전용 장비와 작전 승인 카드로 만드는 융합 결과라 테마팩 고유가 아님",
+      "members": [
+        "Regular Operational Gear",
+        "Operation Authorization Card",
+        "Embers",
+        "Re-ignition Plug"
+      ],
+      "predicate": {
+        "strict": {
+          "themePack": "LCB 정기검진"
+        },
+        "loose": {
+          "members": [
+            "Regular Operational Gear",
+            "Operation Authorization Card",
+            "Embers",
+            "Re-ignition Plug",
+            "High-risk Operational Gear"
+          ]
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "융합으로만 나옴",
+      "note": "그림자 괴물은 불 꺼진 랜턴과 촛대를 합쳐 만든다",
+      "members": [
+        "Shadow Monster",
+        "Epicenter",
+        "High-risk Operational Gear",
+        "Purloined Flame"
+      ],
+      "predicate": {
+        "strict": {
+          "fusionOnly": true
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "snapshot": {
+    "Pain of Stifled Rage": {
+      "tier": "II",
+      "keyword": "burn",
+      "nameKo": "울화통"
+    },
+    "Pinpoint Logic Circuit": {
+      "tier": "II",
+      "keyword": "burn",
+      "nameKo": "일점타격논리회로"
+    },
+    "Polarization": {
+      "tier": "I",
+      "keyword": "burn",
+      "nameKo": "편광"
+    },
+    "Hellterfly’s Dream": {
+      "tier": "II",
+      "keyword": "burn",
+      "nameKo": "지옥나비의 꿈"
+    },
+    "Snuffed Candlestick": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "불 꺼진 촛대"
+    },
+    "Squalidity": {
+      "tier": "II",
+      "keyword": "bleed",
+      "nameKo": "불결함"
+    },
+    "Snuffed Lantern": {
+      "tier": "I",
+      "keyword": "tremor",
+      "nameKo": "불 꺼진 랜턴"
+    },
+    "Prepaid Time Receipt": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "선불 시간 영수증"
+    },
+    "Regular Operational Gear": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "통상 작전용 장비"
+    },
+    "Operation Authorization Card": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "작전 승인 카드"
+    },
+    "Embers": {
+      "tier": "III",
+      "keyword": "burn",
+      "nameKo": "잔불"
+    },
+    "Re-ignition Plug": {
+      "tier": "III",
+      "keyword": "burn",
+      "nameKo": "재점화 플러그"
+    },
+    "Shadow Monster": {
+      "tier": "III",
+      "keyword": "tremor",
+      "nameKo": "그림자 괴물"
+    },
+    "Epicenter": {
+      "tier": "III",
+      "keyword": "tremor",
+      "nameKo": "진원점"
+    },
+    "High-risk Operational Gear": {
+      "tier": "IV",
+      "keyword": "none",
+      "nameKo": "고위험 작전용 장비"
+    },
+    "Purloined Flame": {
+      "tier": "IV",
+      "keyword": "burn",
+      "nameKo": "훔쳐온 불꽃"
+    }
+  }
+}

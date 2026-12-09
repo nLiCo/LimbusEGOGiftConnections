@@ -39,12 +39,16 @@ export function shellHTML(): string {
 </div>`;
 }
 
+/** 지금 세트 제목 하나와 양옆 화살표. 세트가 늘어도 한 줄에 들어간다 (D-029). */
 export function tabsHTML(puzzles: ResolvedPuzzle[], state: SavedState): string {
-  return puzzles.map((rp, i) => {
-    const s = state.sets[rp.puzzle.id]!;
-    const st = s.done ? (s.solved.length === 4 ? '✓' : '✕') : (s.solved.length ? `${s.solved.length}/4` : '');
-    return `<button class="tab" type="button" data-id="${esc(rp.puzzle.id)}" aria-pressed="${rp.puzzle.id === state.cur}">${i + 1} ${esc(rp.puzzle.title)}<span class="st">${st}</span></button>`;
-  }).join('');
+  const i = puzzles.findIndex((rp) => rp.puzzle.id === state.cur);
+  const rp = puzzles[i]!;
+  const s = state.sets[rp.puzzle.id]!;
+  const st = s.done ? (s.solved.length === 4 ? '✓' : '✕') : (s.solved.length ? `${s.solved.length}/4` : '');
+  const off = puzzles.length < 2 ? ' disabled' : '';
+  return `<button class="nav" type="button" data-step="-1" aria-label="이전 세트"${off}>‹</button>`
+    + `<span class="tab" aria-live="polite">${i + 1} ${esc(rp.puzzle.title)}<span class="st">${st}</span></span>`
+    + `<button class="nav" type="button" data-step="1" aria-label="다음 세트"${off}>›</button>`;
 }
 
 export function rowHTML(rp: ResolvedPuzzle, s: SetProgress, gi: number, missed: boolean): string {
