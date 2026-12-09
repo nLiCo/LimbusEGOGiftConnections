@@ -1,0 +1,173 @@
+{
+  "id": "01-gamjeon",
+  "no": 1,
+  "title": "감전 주의",
+  "groups": [
+    {
+      "level": 0,
+      "label": "4등급 '○○ 조각' 시리즈",
+      "note": "키워드별 4등급 조각. 뒤엉킨 뼛조각은 함정",
+      "members": [
+        "Fragment of Hellfire",
+        "Fragment of Decay",
+        "Fragment of Inertia",
+        "Fragment of Conceit"
+      ],
+      "predicate": {
+        "strict": {
+          "tier": "IV",
+          "nameHas": "조각"
+        },
+        "loose": {
+          "nameHas": "조각"
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "뼈다귀",
+      "note": "키워드는 제각각, 이름이 전부 뼈",
+      "members": [
+        "Skeletal Crumbs",
+        "Gathering Skulls",
+        "Bone Stake",
+        "Tangled Bones"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Skeletal Crumbs",
+            "Gathering Skulls",
+            "Bone Stake",
+            "Tangled Bones"
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "충전 기프트",
+      "note": "전기 같은 이름 6개 중 진짜 충전은 넷",
+      "members": [
+        "Nightvision Goggles",
+        "Portable Battery Socket",
+        "Miniature Telepole",
+        "Lightning Rod"
+      ],
+      "predicate": {
+        "strict": {
+          "keyword": "charge"
+        },
+        "loose": {
+          "members": [
+            "Nightvision Goggles",
+            "Portable Battery Socket",
+            "Miniature Telepole",
+            "Lightning Rod",
+            "Standard-duty Battery",
+            "Thunderbranch"
+          ]
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "파열 기프트",
+      "note": "배터리와 벼락가지는 전기가 아니라 파열",
+      "members": [
+        "Barbed Lasso",
+        "Smoking Gunpowder",
+        "Standard-duty Battery",
+        "Thunderbranch"
+      ],
+      "predicate": {
+        "strict": {
+          "keyword": "rupture"
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "snapshot": {
+    "Fragment of Hellfire": {
+      "tier": "IV",
+      "keyword": "burn",
+      "nameKo": "업화 조각"
+    },
+    "Fragment of Decay": {
+      "tier": "IV",
+      "keyword": "sinking",
+      "nameKo": "잠식 조각"
+    },
+    "Fragment of Inertia": {
+      "tier": "IV",
+      "keyword": "tremor",
+      "nameKo": "타성 조각"
+    },
+    "Fragment of Conceit": {
+      "tier": "IV",
+      "keyword": "poise",
+      "nameKo": "교만 조각"
+    },
+    "Skeletal Crumbs": {
+      "tier": "II",
+      "keyword": "sinking",
+      "nameKo": "유골 부스러기"
+    },
+    "Gathering Skulls": {
+      "tier": "II",
+      "keyword": "pierce",
+      "nameKo": "수집하는 해골"
+    },
+    "Bone Stake": {
+      "tier": "I",
+      "keyword": "rupture",
+      "nameKo": "뼈 말뚝"
+    },
+    "Tangled Bones": {
+      "tier": "II",
+      "keyword": "sinking",
+      "nameKo": "뒤엉킨 뼛조각"
+    },
+    "Nightvision Goggles": {
+      "tier": "II",
+      "keyword": "charge",
+      "nameKo": "야간투시경"
+    },
+    "Portable Battery Socket": {
+      "tier": "II",
+      "keyword": "charge",
+      "nameKo": "휴대용 전지 소켓"
+    },
+    "Miniature Telepole": {
+      "tier": "II",
+      "keyword": "charge",
+      "nameKo": "미니어처 전봇대"
+    },
+    "Lightning Rod": {
+      "tier": "III",
+      "keyword": "charge",
+      "nameKo": "피뢰침"
+    },
+    "Barbed Lasso": {
+      "tier": "II",
+      "keyword": "rupture",
+      "nameKo": "가시 올가미"
+    },
+    "Smoking Gunpowder": {
+      "tier": "II",
+      "keyword": "rupture",
+      "nameKo": "유연 화약"
+    },
+    "Standard-duty Battery": {
+      "tier": "III",
+      "keyword": "rupture",
+      "nameKo": "근무용 통상 배터리"
+    },
+    "Thunderbranch": {
+      "tier": "III",
+      "keyword": "rupture",
+      "nameKo": "벼락가지"
+    }
+  }
+}

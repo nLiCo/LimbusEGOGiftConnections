@@ -1,6 +1,6 @@
 import { normalizeKey } from '../keys.ts';
 import type { Gift, Puzzle } from '../types.ts';
-import { puzzleHash } from './puzzle-hash.ts';
+import { puzzleHash } from '../puzzle/hash.ts';
 
 /** 퍼즐 하나를 Gift에 묶어 둔 것. UI와 진행 로직은 이것만 본다. */
 export interface ResolvedPuzzle {
@@ -14,8 +14,7 @@ export interface ResolvedPuzzle {
 }
 
 /**
- * 임시 조회: wikiKey로 Gift를 찾는다 (D-008). T7이 실제 데이터(src/data/gifts.json)와
- * 연결할 때 gifts 인자만 바꾸면 된다.
+ * wikiKey로 Gift를 찾는다 (D-008). 앱에서는 gifts가 퍼즐에 쓰인 기프트만이라 (D-021) 선형 탐색으로 충분하다.
  */
 export function findGift(gifts: Gift[], wikiKey: string): Gift | undefined {
   const k = normalizeKey(wikiKey);
