@@ -21,7 +21,7 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 
 ## 1단계
 
-### T1. 스캐폴딩 — 대기
+### T1. 스캐폴딩 — 완료
 
 - 범위: `package.json`, `tsconfig.json`, `vite.config.ts`, `vitest` 설정, `.gitignore`, `src/main.ts`(빈 화면), `src/types.ts`, `src/keys.ts`, `scripts/`·`puzzles/`·`data/raw/`·`src/data/` 폴더
 - `src/types.ts`는 `docs/DATA.md` 5절 스키마를 그대로 옮긴다 (`Gift`, `GiftData`, `Condition`, `Predicate`, `Puzzle`, `PuzzleGroup`, `SetProgress`, `SavedState`). 2단계 작업들이 이 파일을 공유하므로 여기서 확정한다.

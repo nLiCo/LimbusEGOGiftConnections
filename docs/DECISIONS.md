@@ -49,6 +49,11 @@
 - 이유: `Gift.themePack`·`fusionOf`를 채우는 작업이 계획에 없었다. 출처 묶음은 플레이테스트에서 가장 좋았던 종류라 T8에 필요하다.
 - 결과: T7은 헬스치킨 묶음을 `members` 판정으로 이관한다. T12가 끝나면 `themePack` 판정으로 바꾼다.
 
+### D-012. Node 최소 버전 22.12, 도구 버전 — 확정 (2026-12-09)
+- 결정: `package.json`의 `engines.node`는 `>=22.12.0`. Vite 8, Vitest 5, TypeScript 7, tsx 4를 쓰고 `@types/node`는 22대로 고정한다.
+- 이유: Vitest 5가 Node 22.12 이상을 요구한다. `@types/node`를 최소 버전에 맞춰 스크립트가 22에 없는 API를 쓰지 않게 한다.
+- 결과: npm 스크립트 실행 파일은 `scripts/data-fetch.ts`, `scripts/data-build.ts`, `scripts/puzzles-check.ts`. 각 작업은 npm 스크립트 항목을 고치지 않고 해당 `scripts/*.ts` 파일만 채운다. 의존성 추가는 `AGENTS.md`의 겹치는 파일 규칙을 따른다.
+
 ## 아직 안 정한 것
 
 - O-1. 배포 위치: GitHub Pages / Cloudflare Pages / 안 함. 공개 배포 전에 O-4를 먼저 확인한다.
