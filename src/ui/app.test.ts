@@ -59,6 +59,12 @@ describe('첫 화면', () => {
     expect(root.innerHTML).not.toContain('data:');
     for (const img of qa('img')) expect(img.getAttribute('src')).toMatch(/^https:\/\//);
   });
+  it('하단에 출처와 비공식 팬 프로젝트·권리 표기가 있다 (D-031)', () => {
+    const foot = qa('.foot').map((p) => p.textContent).join(' ');
+    expect(foot).toContain('Limbus Company Wiki');
+    expect(foot).toContain('클라이언트 텍스트');
+    expect(q('#rights')!.textContent).toBe('비공식 팬 프로젝트다. 림버스 컴퍼니와 모든 게임 자산의 권리는 Project Moon에 있다.');
+  });
   it('기프트 이름은 HTML로 해석하지 않는다', () => {
     const evil = fakeSet('x', 9, 301);
     evil.gifts[0]!.nameKo = '<b id="boom">굵게</b>';

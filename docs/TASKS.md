@@ -339,7 +339,7 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 
 ## 4단계 (사람이 고른 뒤 시작)
 
-- T9. 배포 — GitHub Pages (D-032). D-031 조건을 배포 전에 채운다: 화면에 비공식 팬 프로젝트·Project Moon 권리 표기 추가, README에 권리자 요청 시 내리는 연락 방법 추가, 광고·결제·후원 링크 없음 확인
+- T9. 배포 — GitHub Pages (D-032). D-031 조건을 배포 전에 채운다: 화면에 비공식 팬 프로젝트·Project Moon 권리 표기 추가, README에 권리자 요청 시 내리는 연락 방법 추가, 광고·결제·후원 링크 없음 확인 — 사람 단계 대기 (아래 절)
 - T10. 힌트 (같은 묶음 카드 두 장 공개, D-014) — 완료 (아래 절)
 - T11. 데일리 모드 — 날짜로 세트 고정, 세트가 충분히 쌓인 뒤
 - T13. 판 만드는 방법론 정리 — 배포(T9) 뒤, 세트를 늘리는 작업의 하나로 한다 (2026-12-10 사람 지시)
@@ -351,6 +351,25 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
     - BokGak 전용 기프트 피하기 (D-028)
     - 근거 모으기(설명문 인용, 테마팩·융합 위키 문서, D-026)
   - T8에서 쓴 일회용 스크립트(이름→wikiKey 변환, 판 위 설명문 훑기, 개수 세기)를 `scripts/`의 작성 도우미로 만들지 이때 정한다.
+
+### T9. 배포 — 사람 단계 대기 (2026-12-10)
+
+- 범위: `vite.config.ts`(`base`), `.github/workflows/deploy.yml`, `src/ui/views.ts`(하단 문구), `src/styles.css`(하단 문단 간격), `src/ui/app.test.ts`(하단 문구 테스트), `README.md`, `docs/DECISIONS.md`(D-033·D-034)
+- 결과:
+  - `base`: 빌드·미리보기는 `/LimbusEGOGiftConnections/`, 개발 서버·Vitest는 `/` (D-033).
+  - 워크플로: `main` push·손 실행 → `npm ci` → typecheck → test → puzzles:check → configure-pages → build → upload-pages-artifact, 통과하면 deploy-pages. Node 22 (D-034).
+  - 하단 문구: 기존 출처 문단 아래에 "비공식 팬 프로젝트다. 림버스 컴퍼니와 모든 게임 자산의 권리는 Project Moon에 있다."를 둔다 (D-031 조건 2).
+  - README: 플레이 주소 `https://nlico.github.io/LimbusEGOGiftConnections/`, 배포 절, 권리자가 요청하면 내린다는 문장과 연락처(저장소 Issues) (D-031 조건 4).
+  - 광고·결제·후원 링크 없음 (D-031 조건 1): `src/`(`src/data/` 포함), `index.html`, `vite.config.ts`, `scripts/`, `puzzles/`와 빌드 결과 `dist/`에서 ko-fi·patreon·paypal·toss.·donat·sponsor·adsense·googlesyndication·analytics·buymeacoffee·후원·광고·결제를 대소문자 무시로 찾았고 하나도 없다. `package-lock.json`의 `sponsors` 주소는 의존성 메타데이터라 배포본에 들어가지 않는다. 빌드 결과가 부르는 외부 주소는 `limbuscompany.wiki.gg`(아이콘·출처 링크)와 `fonts.googleapis.com`(글꼴)뿐이다.
+  - localStorage 키는 `limbus-gift-connections-v2`로 프로젝트 이름이 붙어 있어 D-032의 `github.io` 출처 공유 조건을 이미 채운다.
+  - 확인: 깨끗한 워크트리(`node_modules`·`data/cache` 없음)에서 `npm ci` → `npm run typecheck` → `npm test`(16파일 402개) → `npm run puzzles:check`(6세트 통과) → `npm run build`(JS 52.72 kB, gzip 14.33 kB) 통과. `dist/index.html`의 JS·CSS가 `/LimbusEGOGiftConnections/assets/`를 가리키고, `vite preview`에서 하위 경로의 페이지·JS·CSS가 200, 루트 `/assets/…`는 404다. 개발 서버는 루트에서 `/src/main.ts`를 낸다. Orca 내장 브라우저 360px로 미리보기를 열어 여섯 세트 모두 카드 16장·아이콘 16개가 불러와지고, `scrollWidth` = `clientWidth`(세로 스크롤바 제외 345), 요소 오른쪽 끝 최대값 345, 새 하단 문구까지 넘침 없음, 콘솔 오류 없음, 네트워크 응답 80개 모두 200을 확인했다.
+  - 워크플로 문법: actionlint가 이 컴퓨터에 없어 돌리지 못했다. pyyaml로 읽어 트리거(`main` push, `workflow_dispatch`), 권한(`contents: read`, `pages: write`, `id-token: write`), build 단계 순서, `deploy.needs == build`, `github-pages` 환경을 확인했다. 액션 메이저 버전과 입력 이름은 각 저장소의 태그와 `action.yml`에서 확인했다. Node 22·npm 10 조합과 Linux(대소문자 구분) 체크아웃은 로컬에서 돌리지 않았다. 코드가 직접 읽는 경로(`puzzles/`, `src/data/gifts.json`, `data/raw/`)는 `git ls-files`와 대소문자가 같고, `tsconfig.json`은 `forceConsistentCasingInFileNames` 기본값(켜짐)이다. 첫 CI 실행이 이 둘의 첫 확인이다.
+- 사람이 할 것 (이 순서로):
+  1. 저장소를 공개로 바꾼다 (D-032: 무료 요금제 Pages 조건. `data/raw/` 추출본과 `src/data/gifts.json`도 공개된다).
+  2. Settings → Pages → Build and deployment → Source를 "GitHub Actions"로 둔다.
+  3. Settings → General → Features에서 Issues가 켜져 있는지 본다 (README의 권리자 연락처).
+  4. `main`을 push한다. 2번 전에 push해서 실패했으면 Actions 탭에서 "Deploy to GitHub Pages"를 다시 돌린다.
+  5. 배포 뒤 `https://nlico.github.io/LimbusEGOGiftConnections/`에서 세트·아이콘이 뜨는지 본다. 그때 이 작업을 완료로 바꾼다.
 
 ### T10. 힌트 — 완료 (2026-12-09)
 
