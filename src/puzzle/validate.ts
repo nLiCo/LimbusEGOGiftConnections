@@ -38,7 +38,8 @@ export function matchesCondition(gift: Gift, cond: Condition): boolean {
     if (cond.tierMax !== undefined && t > (TIER_ORDER[cond.tierMax] ?? -Infinity)) return false;
   }
   if (cond.nameHas !== undefined && !gift.nameKo.includes(cond.nameHas)) return false;
-  if (cond.themePack !== undefined && gift.themePack !== cond.themePack) return false;
+  // 한 기프트가 테마팩 여럿에 속할 수 있다. 그중 하나라도 같으면 만족 (D-025). 클라이언트 이름의 앞뒤 공백은 무시 (D-016)
+  if (cond.themePack !== undefined && !(gift.themePacks ?? []).some((p) => p.trim() === cond.themePack!.trim())) return false;
   if (cond.fusionOnly !== undefined && (gift.fusionOf !== undefined && gift.fusionOf.length > 0) !== cond.fusionOnly) return false;
   if (cond.members !== undefined && !cond.members.some((m) => normalizeKey(m) === normalizeKey(gift.wikiKey))) return false;
   return true;
@@ -100,7 +101,8 @@ function conditionValueProblems(cond: Record<string, unknown>): string[] {
   oneOf('tierMin', TIERS.filter((t) => t !== 'EX')); // EX는 대소 비교에 쓸 수 없다
   oneOf('tierMax', TIERS.filter((t) => t !== 'EX'));
   for (const f of ['nameHas', 'themePack']) {
-    if (cond[f] !== undefined && (typeof cond[f] !== 'string' || cond[f] === '')) out.push(`${f} 값이 비어 있지 않은 문자열이어야 한다.`);
+    // themePack은 앞뒤 공백을 무시하고 비교하므로 공백만 있는 값도 빈 값이다
+    if (cond[f] !== undefined && (typeof cond[f] !== 'string' || cond[f].trim() === '')) out.push(`${f} 값이 비어 있지 않은 문자열이어야 한다.`);
   }
   if (cond.fusionOnly !== undefined && typeof cond.fusionOnly !== 'boolean') out.push('fusionOnly 값이 true/false여야 한다.');
   if (Array.isArray(cond.members) && cond.members.length === 0) out.push('members가 비어 있다.');

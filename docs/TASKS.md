@@ -181,12 +181,105 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
   - 화면 확인: 개발 서버를 Orca 내장 브라우저 360px 폭에서 띄워 세 세트 모두 카드 16장·아이콘 16개가 뜨는 것, 끝까지 풀리는 것(세트 2는 오답 한 번 포함), 가로 넘침 없음(문서 `scrollWidth` = `clientWidth`, 요소 오른쪽 끝 최대 345px, 세로 스크롤바 15px 제외), 콘솔 오류 없음을 확인했다.
   - T12가 알 것: 세트 3 헬스치킨 묶음(`groups[2]`)의 `predicate.strict`를 `{ "themePack": "헬스치킨" }`으로 바꾸고 다시 찍는다. `members` 순서는 건드리지 않는다(D-009).
 
-### T12. 테마팩·융합 출처 데이터 — 대기 (선행: T4)
+### T12. 테마팩·융합 출처 데이터 — 완료 (선행: T4)
 
 - 범위: `scripts/fetch-sources.ts`, `scripts/parse-sources.ts`, `data/raw/` 새 스냅샷, `scripts/build-data.ts`의 결합 부분, 테스트
-- 위키 `<이름> Theme Pack` 문서에서 테마팩 고유 기프트를, `Module:EgoGiftList/data`에서 융합 레시피를 뽑아 `Gift.themePack`·`fusionOf`를 채운다 (`docs/DATA.md` 출처 표). 테마팩 한국어 이름은 `KR/MirrorDungeonTheme-*.json`.
-- 먼저 두 원본의 구조를 확인해 `docs/DATA.md`에 적는다 (지금은 미확인).
-- 완료: 헬스치킨 = 뜨거운 육즙 다리살·목이 뻑뻑 가슴살·탱고 닭양념장·오염된 실과 바늘 포함, `docs/PUZZLES.md`의 융합 레시피 6개가 데이터와 일치하는지 표로 보고. 세트 3 헬스치킨 묶음을 `themePack` 판정으로 바꾸고 `puzzles:check` 통과
+- 위키 `<이름> Theme Pack` 문서에서 테마팩 고유 기프트를, `Module:EgoGiftList/data`에서 융합 레시피를 뽑아 `Gift.themePacks`·`fusionOf`를 채운다 (`docs/DATA.md` 출처 표). 테마팩 한국어 이름은 `KR/MirrorDungeonTheme-*.json`.
+- 먼저 두 원본의 구조를 확인해 `docs/DATA.md`에 적는다.
+- 완료: 헬스치킨 = 뜨거운 육즙 다리살·목이 뻑뻑 가슴살·탱고 닭양념장·오염된 실과 바늘 포함, `docs/PUZZLES.md`의 융합 레시피 6개가 데이터와 일치하는지 표로 보고. 세트 3 헬스치킨 묶음을 `themePack` 판정으로 바꾸고 `puzzles:check` 통과 (T7이 main에 합쳐진 뒤 사람이 지시)
+- 결과 (2026-12-09, 데이터 부분):
+  - 만든 것
+    - `scripts/fetch-sources.ts`: 받기. `npm run data:fetch`의 마지막 단계로 연결했다 (`scripts/data-fetch.ts`).
+    - `scripts/parse-sources.ts`: 파싱.
+    - `scripts/build-data.ts`: `fusionOf`를 붙이고 테마팩 소속을 계산해 보고한다.
+    - 스냅샷 `data/raw/wiki-egogiftlist-2026-12-09.lua`, `wiki-themepacks-2026-12-09.json`, `themepacks-en-231a8bc….json`.
+    - 테스트 `parse-sources.test.ts`·`fetch-sources.test.ts`, `build-data.test.ts`에 추가.
+    - 원본 구조는 `docs/DATA.md` 6절, 결정은 D-023·D-024·D-025.
+  - 테마팩 이름 잇기: 위키 문서에는 클라이언트 id가 없다. 클라이언트 `EN/MirrorDungeonTheme-1.json`의 영어 이름이 위키 틀 `name`과 117개 모두 하나씩 맞아, 이것을 키로 쓴다 (D-023). 못 이은 5개는 클라이언트에 아직 없는 MD8·발푸르기스 테마팩이다.
+  - `gifts.json`이 바뀐 내용
+    - `sources`에 스냅샷 3개가 추가됐다.
+    - 58개 기프트에 `fusionOf`가 붙었다.
+    - 그 밖의 값과 `generatedAt`은 같다.
+    - 183개 기프트에 `themePacks`가 붙었다 (테마팩 하나 129개, 둘 이상 54개).
+    - 같은 입력으로 두 번 만들어 바이트가 같음을 확인했다.
+  - 여러 테마팩 소속 (사람이 A안으로 결정, D-025): 한 기프트가 테마팩 여러 개의 고유 기프트일 수 있어 `Gift.themePack`(문자열)을 `themePacks`(배열)로 바꾸고, 검증기 `themePack` 조건은 포함 여부로 바꿨다. 결합된 고유 기프트 183개 중 테마팩 하나에만 속한 것이 129개, 둘 이상에 속한 것이 54개다.
+    - 대부분은 원판 + `BokGak`판이다: LCB 정기검진, 워프특급 살인사건, 시간살인시간, 20번구의 기적, 심야청소, 육참골단.
+    - 서로 다른 테마팩에 걸친 것도 있다: `Entangled Fate` 7개, `WB Flask` 5개, 라만차랜드 계열 3개, `Spiderweb Entangled in Red` 4개, `Line 4` 3·4구간 등.
+    - `BokGak`판은 클라이언트 id가 따로 있는 별개 테마팩이고, 고유 기프트 구성도 다르다.
+    - 검토한 방법:
+      - (A, 채택) `themePacks?: string[]`로 바꾸고 검증기 `themePack` 조건을 "포함"으로 바꾼다. `src/types.ts`, `src/puzzle/validate.ts`(T5), DATA.md 5절, PUZZLE_DESIGN.md 키 표를 고쳤다.
+      - (B) 문자열을 유지하고 테마팩 하나에만 속한 기프트만 채운다. LCB·시계·WARP 계열이 빠진다. 검증기가 그 테마팩 판정의 다른 정답을 놓칠 수 있다.
+      - (C) 문자열을 유지하고 원판·BokGak 쌍을 원판 이름 하나로 합친다. "…BokGak 고유" 라벨에서 틀린다.
+  - 헬스치킨 테마팩(`1101`)의 고유 기프트는 5개다: 뜨거운 육즙 다리살, 목이 뻑뻑 가슴살, 탱고 닭양념장, 오염된 실과 바늘, 날카로운 실과 바늘(`Sharp Needle & Thread (MD)`, 9705). 테스트로 고정했다. 세트 3을 `themePack` 판정으로 바꿀 때 날카로운 실과 바늘이 판에 없으면 네 장만 맞는다.
+  - 융합 레시피: 모듈의 레시피는 60개다. 58개에 `fusionOf`를 붙였고, 2개는 붙이지 못했다.
+    - `Everlasting Chains of Bond`: 위키 오타 `Enh, Tattoos`. 고치지 않았다.
+    - `Wuthering Heights`: 결과가 결합 실패(MD8).
+  - `fusionOnly` 판정 근거: 검증기는 `fusionOf`가 비어 있지 않은지만 보면 된다. 지금 구현(`src/puzzle/validate.ts`)이 이미 그렇다.
+    - `fusionOf`는 D-024 조건을 모두 만족할 때만 붙인다: 모듈 획득 경로가 융합 레시피 하나뿐, 테마팩 고유 기프트 아님, 결과·재료 전부 결합됨, 재료 분할이 하나.
+    - 클라이언트 설명에는 융합 관련 문구가 없다("융합" 0건). 위키에 안 적힌 다른 경로는 이 데이터로 알 수 없으니, 퍼즐 PR에는 결과 기프트 위키 문서도 근거로 적는다.
+  - `docs/PUZZLES.md` "출처: 융합으로만 나오는 기프트" 대조 (`gifts.json`의 `fusionOf`). 3개 일치, 3개 다름. PUZZLES.md는 고치지 않았다 (T8이 고친다).
+
+    | PUZZLES.md 레시피 | wikiKey (id) | 데이터의 재료 | 판정 |
+    |---|---|---|---|
+    | 요리 비법 전서 = 융해된 파라핀 + 만 년 동안 끓는 솥 | `Secret Cookbook` (9157) | 융해된 파라핀 + 만 년 동안 끓는 솥 | 일치 |
+    | 훔쳐온 불꽃 = 타오르는 지성 + 만년 화롯불 + 그을린 원반 | `Purloined Flame` (9158) | 타오르는 지성 + 만년 화롯불 + 그을린 원반 | 일치 |
+    | 진원점 = 보석 진동자 + 흔들리는 술통 | `Epicenter` (9166) | 보석 진동자 + 흔들리는 술통 | 일치 |
+    | 캐스크 스피리츠 = 추억의 펜던트 + 어느 날의 기억 | `Cask Spirits` (9180) | 데블스 셰어 + 엔젤스 컷 + 엔도르핀 키트 | 다름. 적힌 재료는 추억(`Reminiscence`, 9179)의 레시피 |
+    | 기쁜 봉제인형 = 포장용 상자 + 포장용 끈 | `Jolly Plushie` (9765) | 털방울 모자 + 거대한 선물 보따리 + 슬픈 봉제인형 | 다름. 적힌 재료는 선물(`Gift`, 9764)의 레시피 |
+    | 과충전된 배터리 = 생체 발전형 배터리 + 의체관절 서보모터 | `Overcharged Battery` (9741) | 생체 발전형 배터리 + 결정화된 혈액 | 다름. 적힌 재료는 자율 작동식 관절(`Automated Joints`)의 레시피 |
+
+  - T7이 알아 둘 것: 기존 세트에도 융합 관계가 있다.
+    - 세트 2 3단계 묶음: 추억은 같은 묶음의 추억의 펜던트 + 어느 날의 기억으로 만든다. 추억과 네잎클로버는 복주머니의 재료다.
+    - 세트 3: 기쁜 봉제인형·피안개(연기와 철조망 + 녹슨 입마개 + 치성)가 융합 결과다. 녹슨 입마개는 같은 세트에 있다.
+    - 묶음 판정에는 영향이 없다. 해설·함정을 쓸 때 참고한다.
+  - PUZZLES.md 테마팩 후보 4계열의 실제 소속 (T8용, `build-data`의 테마팩 소속 보고에서 스크립트로 뽑음). "소속 테마팩"은 그 기프트를 고유 기프트로 둔 테마팩이다. 융합 결과는 어느 테마팩의 고유 기프트도 아니다.
+
+    | 계열 | 기프트 | wikiKey | id | 티어 | 키워드 | 소속 테마팩 | 융합 결과면 재료 | 재료로 쓰이는 융합 |
+    |---|---|---|---|---|---|---|---|---|
+    | LCB | 점화 장갑 | `Combustion Gloves` | 9772 | III | burn | LCB 정기검진, LCB 정기검진 BokGak | — | — |
+    | LCB | 가시 전투화 | `Spiked Combat Boots` | 9773 | III | rupture | LCB 정기검진, LCB 정기검진 BokGak | — | — |
+    | LCB | 재점화 플러그 | `Re-ignition Plug` | 9774 | III | burn | LCB 정기검진, LCB 정기검진 BokGak | — | — |
+    | LCB | 강화제 Mk.4 | `Enhancer Mk.4` | 9775 | III | rupture | LCB 정기검진, LCB 정기검진 BokGak | — | — |
+    | LCB | 잔불 | `Embers` | 9776 | III | burn | LCB 정기검진, LCB 정기검진 BokGak | — | — |
+    | LCB | 잔가지 | `Twigs` | 9777 | III | rupture | LCB 정기검진, LCB 정기검진 BokGak | — | — |
+    | LCB | 통상 작전용 장비 | `Regular Operational Gear` | 9778 | III | none | LCB 정기검진, LCB 정기검진 BokGak | — | 고위험 작전용 장비 |
+    | LCB | 작전 승인 카드 | `Operation Authorization Card` | 9779 | III | none | LCB 정기검진, LCB 정기검진 BokGak | — | 고위험 작전용 장비 |
+    | LCB | 고위험 작전용 장비 | `High-risk Operational Gear` | 9780 | IV | none | — | 통상 작전용 장비 + 작전 승인 카드 | — |
+    | 시계 | 은빛 시계 케이스 | `Silver Watch Case` | 9721 | II | tremor | 시간살인시간, 시간살인시간 BokGak | — | 회중시계 : 타입 L·E |
+    | 시계 | 빛바랜 시계 케이스 | `Faded Watch Case` | 9722 | II | tremor | 시간살인시간, 시간살인시간 BokGak | — | 회중시계 : 타입 Y·P |
+    | 시계 | 에칭 시계침 | `Etched Clock Hands` | 9724 | II | tremor | 시간살인시간, 시간살인시간 BokGak | — | 회중시계 : 타입 L·Y |
+    | 시계 | 녹슨 시계침 | `Rusted Clock Hands` | 9725 | II | tremor | 시간살인시간, 시간살인시간 BokGak | — | 회중시계 : 타입 E·P |
+    | 시계 | 낙수의 잔 | `Chalice of Trickle-down` | 9726 | III | tremor | 시간살인시간, 시간살인시간 BokGak | — | — |
+    | 시계 | 선불 시간 영수증 | `Prepaid Time Receipt` | 9727 | III | none | 시간살인시간, 시간살인시간 BokGak | — | — |
+    | 시계 | 경고장 | `Warning Notice` | 9723 | II | none | 시간살인시간, 시간살인시간 BokGak | — | — |
+    | 시계 | 회중시계 : 타입 L | `Pocket Watch : Type L` | 9728 | IV | tremor | — | 은빛 시계 케이스 + 에칭 시계침 | — |
+    | 시계 | 회중시계 : 타입 E | `Pocket Watch : Type E` | 9729 | IV | tremor | — | 은빛 시계 케이스 + 녹슨 시계침 | — |
+    | 시계 | 회중시계 : 타입 Y | `Pocket Watch : Type Y` | 9730 | IV | tremor | — | 빛바랜 시계 케이스 + 에칭 시계침 | — |
+    | 시계 | 회중시계 : 타입 P | `Pocket Watch : Type P` | 9731 | IV | tremor | — | 빛바랜 시계 케이스 + 녹슨 시계침 | — |
+    | 20구 | 포장용 상자 | `Packaging Box` | 9762 | I | none | 20번구의 기적 BokGak | — | 선물 |
+    | 20구 | 포장용 끈 | `Packaging Ribbon` | 9763 | III | none | 20번구의 기적 BokGak | — | 선물 |
+    | 20구 | 선물 | `Gift` | 9764 | IV | none | — | 포장용 상자 + 포장용 끈 | — |
+    | 20구 | 기쁜 봉제인형 | `Jolly Plushie` | 9765 | IV | poise | — | 털방울 모자 + 거대한 선물 보따리 + 슬픈 봉제인형 | — |
+    | 20구 | 불 꺼진 랜턴 | `Snuffed Lantern` | 9759 | I | tremor | 20번구의 기적 BokGak | — | 그림자 괴물 |
+    | 20구 | 불 꺼진 촛대 | `Snuffed Candlestick` | 9760 | II | none | 20번구의 기적 BokGak | — | 그림자 괴물 |
+    | 20구 | 그림자 괴물 | `Shadow Monster` | 9761 | III | tremor | — | 불 꺼진 랜턴 + 불 꺼진 촛대 | — |
+    | WARP | 일반석 할인 바우처 | `Economy Class Discount Voucher` | 9732 | I | none | 워프특급 살인사건, 워프특급 살인사건 BokGak | — | — |
+    | WARP | 아이스크림 통조림 | `Canned Ice Cream` | 9733 | II | none | 워프특급 살인사건, 워프특급 살인사건 BokGak | — | — |
+    | WARP | 결정화된 혈액 | `Crystallized Blood` | 9739 | II | bleed | 워프특급 살인사건, 워프특급 살인사건 BokGak | — | 과충전된 배터리, 하츠 파워드 쥬얼 |
+    | WARP | 생체 발전형 배터리 | `Biogenerative Battery` | 9736 | II | charge | 워프특급 살인사건, 워프특급 살인사건 BokGak | — | 자율 작동식 관절, 과충전된 배터리 |
+
+    - 테마팩별 고유 기프트 전체 (한국어 이름은 `gifts.json`):
+      - LCB 정기검진: 점화 장갑, 재점화 플러그, 잔불, 가시 전투화, 강화제 Mk.4, 잔가지, 통상 작전용 장비, 작전 승인 카드
+      - LCB 정기검진 BokGak: 위 8개 + 시험 추출 : 홍염살, 시험 추출 : 초롱, 변형 추출 : AEDD, 누군가 놓쳐버린 사원증
+      - 시간살인시간: 은빛·빛바랜 시계 케이스, 에칭·녹슨 시계침, 낙수의 잔, 경고장, 선불 시간 영수증
+      - 시간살인시간 BokGak: 위 7개 + 엇낀 시간, 강제 얽힘 시퀀스 장치, 초정밀 시간 가속 장치, 긴급 부여형 수사관 배지
+      - 20번구의 기적: 털방울 모자, 거대한 선물 보따리, 슬픈 봉제인형
+      - 20번구의 기적 BokGak: 위 3개 + 불 꺼진 랜턴, 불 꺼진 촛대, 포장용 상자, 포장용 끈
+      - 워프특급 살인사건: 결정화된 혈액, E식 차원 단검, 휴대용 역장 배터리, 생체 발전형 배터리, 심장 리액트 모듈, 의체관절 서보모터, 일반석 할인 바우처, 아이스크림 통조림
+      - 워프특급 살인사건 BokGak: 위 8개 + 피로 된 살점, 살점으로 된 피, 경혈식 글레이브, 남겨진 차원 건틀릿, W사 보급 모자
+    - PUZZLES.md의 "20구의 기적 계열"은 원판이 아니라 BokGak판 고유 기프트와 융합 결과(선물·기쁜 봉제인형·그림자 괴물)가 섞인 목록이다. "LCB 정기검진 계열"의 고위험 작전용 장비, "시계 계열"의 회중시계 넷도 고유 기프트가 아니라 융합 결과다. 라벨을 "…테마팩 고유 기프트"로 쓰려면 이 구분을 따른다.
+  - 세트 3 헬스치킨 묶음 (T7 합친 뒤): `puzzles/03-pi.json` `groups[2].predicate.strict`를 `members`에서 `{ "themePack": "헬스치킨" }`으로 바꾸고 `--stamp`로 다시 찍었다. `members`와 스냅샷은 그대로라 퍼즐 해시와 진행 저장도 그대로다. 판에 있는 16장 중 이 조건에 맞는 것은 이 네 장뿐이다(날카로운 실과 바늘은 판에 없음).
+  - 확인: `npm run typecheck`, `npm test`, `npm run build`, `npm run puzzles:check`(3세트 통과) 통과. `fetch-sources.ts`는 2026-12-09에 실제로 돌려 위 스냅샷을 받았다. `data:fetch` 전체는 다시 돌리지 않았다(위키·추출본 스냅샷이 다시 쓰이므로).
 
 ### T8. 새 세트 3개 — 대기 (선행: T7, T12)
 

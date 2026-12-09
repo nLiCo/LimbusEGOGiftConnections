@@ -48,10 +48,18 @@ describe('matchesCondition', () => {
     expect(matchesCondition(g, { nameHas: 'Key' })).toBe(false);
   });
 
-  it('themePack은 정확히 같아야 하고, 값이 없는 기프트는 만족하지 않는다', () => {
-    expect(matchesCondition(gift({ themePack: '가짜팩' }), { themePack: '가짜팩' })).toBe(true);
-    expect(matchesCondition(gift({ themePack: '가짜팩' }), { themePack: '다른팩' })).toBe(false);
+  it('themePack은 기프트의 themePacks 중 하나와 같으면 만족하고, 값이 없는 기프트는 만족하지 않는다', () => {
+    expect(matchesCondition(gift({ themePacks: ['가짜팩'] }), { themePack: '가짜팩' })).toBe(true);
+    expect(matchesCondition(gift({ themePacks: ['가짜팩'] }), { themePack: '다른팩' })).toBe(false);
+    expect(matchesCondition(gift({ themePacks: ['가짜팩', '가짜팩 BokGak'] }), { themePack: '가짜팩 BokGak' })).toBe(true);
+    expect(matchesCondition(gift({ themePacks: ['가짜팩 BokGak'] }), { themePack: '가짜팩' })).toBe(false); // 부분 일치 아님
+    expect(matchesCondition(gift({ themePacks: [] }), { themePack: '가짜팩' })).toBe(false);
     expect(matchesCondition(gift(), { themePack: '가짜팩' })).toBe(false);
+  });
+
+  it('themePack은 앞뒤 공백을 무시한다 (D-016)', () => {
+    expect(matchesCondition(gift({ themePacks: ['감정 앞에 게으른 것 '] }), { themePack: '감정 앞에 게으른 것' })).toBe(true);
+    expect(matchesCondition(gift({ themePacks: ['감정 앞에 게으른 것'] }), { themePack: ' 감정 앞에 게으른 것 ' })).toBe(true);
   });
 
   it('fusionOnly', () => {
@@ -216,6 +224,8 @@ describe('validatePuzzle: 조건 값 오타', () => {
     ['nameHas', '빈 문자열', ''],
     ['nameHas', '문자열이 아님', 3],
     ['themePack', '빈 문자열', ''],
+    ['themePack', '공백만', '  '],
+    ['nameHas', '공백만', ' '],
     ['fusionOnly', '불리언이 아님', 'true'],
     ['members', '빈 배열', []],
   ];

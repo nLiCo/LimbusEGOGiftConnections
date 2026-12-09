@@ -47,12 +47,7 @@
       ],
       "predicate": {
         "strict": {
-          "members": [
-            "Hot ‘n Juicy Drumstick (MD)",
-            "Dry-to-the-Bone Breast (MD)",
-            "Tango Marinade (MD)",
-            "Contaminated Needle & Thread (MD)"
-          ]
+          "themePack": "헬스치킨"
         }
       }
     },
