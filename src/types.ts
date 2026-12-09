@@ -15,7 +15,7 @@ export interface Gift {
   sin: Sin;
   section: string;     // 위키 모듈 구역 제목 (참고용, 출처 판정에 쓰지 않음)
   icon: string | null; // 위키 이미지 URL
-  descKo?: string;     // 클라이언트 한국어 설명 (힌트 기능용)
+  descKo?: string;     // 클라이언트 한국어 설명 (퍼즐 작성·라벨 확인용, 화면에 내지 않음. D-014)
   themePack?: string;  // 확인된 경우만
   fusionOf?: number[]; // 융합 전용이면 재료 ID
 }

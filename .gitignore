@@ -1,4 +1,6 @@
 node_modules/
+# 클라이언트 텍스트 원본은 커밋하지 않는다 (D-013)
+data/cache/
 dist/
 coverage/
 *.log

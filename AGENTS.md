@@ -34,7 +34,7 @@ T1(스캐폴딩) 완료 후 유효하다. T1이 실제 스크립트 이름을 �
 | `npm run build` | 정적 빌드 (`dist/`) |
 | `npm test` | 단위 테스트 |
 | `npm run typecheck` | 타입 검사 |
-| `npm run data:fetch` | 위키·로컬라이즈 원본을 `data/raw/`에 날짜별로 저장 |
+| `npm run data:fetch` | 위키 원본과 로컬라이즈 추출본을 `data/raw/`에 날짜별로 저장 (로컬라이즈 원본은 `data/cache/`, D-013) |
 | `npm run data:build` | 원본을 결합해 `src/data/gifts.json` 생성 |
 | `npm run puzzles:check` | 모든 퍼즐의 정답 유일성·함정 규칙 검증 |
 
@@ -46,7 +46,8 @@ src/data/       생성된 데이터 (손으로 고치지 않음)
 src/types.ts    공용 타입 (Gift, Puzzle 등) — 여러 작업이 공유
 scripts/        데이터 수집·결합·검증 스크립트
 puzzles/        사람이 쓰는 퍼즐 정의 (세트당 JSON 하나)
-data/raw/       수집한 원본 스냅샷 (날짜 붙여 커밋)
+data/raw/       수집한 원본 스냅샷 (날짜 붙여 커밋). 클라이언트 텍스트는 필요한 필드만 뽑은 추출본 (D-013)
+data/cache/     받은 클라이언트 텍스트 원본 (git 무시, 커밋하지 않음)
 docs/           기획·데이터·설계 문서
 prototype/      채팅에서 만든 단일 HTML 프로토타입 (동작·문구 기준, 고치지 않음)
 ```

@@ -46,8 +46,8 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 
 ### T3. 클라이언트 이름·ID 결합 — 대기 (선행: T1)
 
-- 범위: `scripts/fetch-localize.ts`, `scripts/names.ts`, `data/raw/localize-<커밋해시>/`, 테스트
-- LocalizeLimbusCompany를 얕게 받아 `KR/EGOgift*.json`, `EN/EGOgift*.json`, `KR/MirrorDungeonTheme-*.json`만 가져온다 (sparse checkout 권장).
+- 범위: `scripts/fetch-localize.ts`, `scripts/names.ts`, `data/raw/localize-<커밋해시>.json`, 테스트
+- LocalizeLimbusCompany를 얕게 받아 `KR/EGOgift*.json`, `EN/EGOgift*.json`, `KR/MirrorDungeonTheme-*.json`만 가져온다 (sparse checkout 권장). 받은 원본은 `data/cache/`에만 두고 커밋하지 않는다. 필요한 필드만 뽑은 추출본을 커밋한다 (D-013).
 - `docs/DATA.md` 2절 규칙: BOM, MirrorDungeon 파일 우선, 9xxx ID 우선, 강화판 제외
 - 출력: `id → { nameKo, nameEn, descKo }`, 테마팩 `id → 한국어 이름`
 - 완료: `Blood, Sweat, and Tears → 9015 → 고혈`, `White Gossypium → 9020 → 흰 목화` 테스트 통과
@@ -107,5 +107,5 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 ## 4단계 (사람이 고른 뒤 시작)
 
 - T9. 배포 — `docs/DECISIONS.md` O-1 결정 후
-- T10. 힌트 (기프트 설명 보기) — 비용 규칙 결정 후
+- T10. 힌트 (같은 묶음 카드 두 장 공개, D-014) — `SetProgress` 필드 추가는 시작 때 사람 확인
 - T11. 데일리 모드 — 날짜로 세트 고정, 세트가 충분히 쌓인 뒤

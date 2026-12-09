@@ -68,6 +68,7 @@ for (const line of raw.split('\n')) {
 - 파일마다 이름이 다른 ID가 있었다 (`9020`: `KR/EGOgift_MirrorDungeon.json`은 `흰 목화`, `EN/EGOgift.json`은 `흰 국화`). MirrorDungeon 파일 값을 쓴다.
 - 테마팩 한국어 이름: `KR/MirrorDungeonTheme-*.json` (예: id `1101` = `헬스치킨`). 테마팩과 기프트의 연결은 여기 없다.
 - 결합 키: 위키 영어 이름(따옴표 정규화, 소문자) = `EN/` 이름 → ID → `KR/` 이름. 2026-12-09에 퍼즐용 48개는 모두 이렇게 붙었다.
+- 원본 파일은 커밋하지 않는다 (D-013). `data/cache/`(git 무시)에 받고, 기본 ID 기프트의 `id`·`nameKo`·`nameEn`·`descKo`와 테마팩 이름만 `data/raw/localize-<커밋해시>.json`으로 추출해 커밋한다.
 
 ## 3. 아이콘
 
@@ -117,7 +118,7 @@ interface Gift {
   sin: Sin;
   section: string;     // 위키 모듈 구역 제목 (참고용, 출처 판정에 쓰지 않음)
   icon: string | null; // 위키 이미지 URL
-  descKo?: string;     // 클라이언트 한국어 설명 (힌트 기능용)
+  descKo?: string;     // 클라이언트 한국어 설명 (퍼즐 작성·라벨 확인용, 화면에 내지 않음. D-014)
   themePack?: string;  // 확인된 경우만
   fusionOf?: number[]; // 융합 전용이면 재료 ID
 }
