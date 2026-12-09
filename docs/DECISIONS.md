@@ -67,6 +67,12 @@
 - 결정: 기본 항목은 강화판(`+`, `++`)만 뺀 수(728)다. 쓸 수 있는 기프트는 Legacy(키나 구역 제목에 `(Legacy`)·티어 없음·`(MD)`판이 있는 일반판을 뺀 475개다. 테스트는 기본 항목 ≥ 700과 단계별 개수(475 등)를 둘 다 고정한다.
 - 이유: 표본 5개는 Legacy판과 값이 같아 Legacy가 새도 잡지 못한다. 개수 고정과 `nameEn` 유일성 검사로 잡는다.
 
+### D-016. 클라이언트 텍스트 추출본의 형식과 비교 규칙 — 확정 (2026-12-09)
+- 결정: `data/raw/localize-<40자 커밋해시>.json`은 `{ gifts: [{id,nameKo,nameEn,descKo}], themePacks: {"<id>": "<한국어 이름>"} }`다 (id 오름차순, 2칸 들여쓰기, LF). 추출본은 하나만 두고 `scripts/fetch-localize.ts`가 이전 것을 지운다. 값은 파일 그대로라 앞뒤 공백도 남긴다 (예: 테마팩 `1309`는 `감정 앞에 게으른 것 `, 기프트 `2003`은 `싸늘한 환상 `).
+- 규칙: `id < 10000`만 쓴다. 파일 우선순위는 `MirrorDungeon` 포함 파일 → 그 밖의 `EGOgift*` 파일 → `EN/EGOgift.json`. 같은 순위끼리 값이 다르면 경고하고 파일명 순으로 먼저 오는 쪽을 쓴다. 한국어·영어 양쪽에 있는 ID만 낸다. 2026-12-09 기준 영어에만 있는 스토리 던전 6개(1017, 1031, 1035, 1036, 1045, 1047)는 한국어 텍스트가 없어 뺐다.
+- 영어 이름 → ID는 `resolveGiftId`(`scripts/names.ts`): `normalizeKey` 비교, 9xxx가 있으면 9xxx, 없으면 하나만 걸릴 때만 쓰고 그 밖에는 던진다 (D-008). 예: `a sign`은 1021~1024 넷이 걸려 던진다.
+- 결과: `themePack` 조건을 비교하는 쪽(T4·T5)은 양쪽을 `trim()`해서 비교한다. 아니면 `1309` 같은 이름이 조용히 안 맞는다. 받은 원본은 `data/cache/localize/`에 두고, 같은 해시를 `npx tsx scripts/fetch-localize.ts <해시>`로 주면 재현한다. `npm run data:fetch` 연결은 T2와 같이 쓰는 `scripts/data-fetch.ts`라 나중에 한다.
+
 ## 아직 안 정한 것
 
 - O-1. 배포 위치: GitHub Pages / Cloudflare Pages / 안 함. 공개 배포 전에 O-4를 먼저 확인한다.
