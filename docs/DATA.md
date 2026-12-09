@@ -21,7 +21,7 @@
 
 - Claude 클라우드 작업 공간에서는 wiki.gg 접속이 막혀 있었고, 웹 가져오기 도구로는 `?action=raw`가 robots 규칙에 막혔다.
 - 사용자 PC의 브라우저 안에서 `fetch('/wiki/Module:EgoGift/data?action=raw')`는 200으로 받아졌다.
-- 미확인: 사용자 PC의 Node `fetch`로 직접 받아지는지. Cloudflare가 브라우저가 아닌 요청을 막을 수 있다. 막히면 브라우저 콘솔에서 받아 `data/raw/`에 저장하는 방법을 쓴다 (T2에서 결정).
+- 사용자 PC의 Node `fetch`로도 받아진다 (2026-12-09, Node 24.21, 기본 User-Agent, HTTP 200, 459,012바이트). 받기: `npx tsx scripts/fetch-wiki.ts` → `data/raw/wiki-egogift-<YYYY-MM-DD>.lua`. 나중에 막히면 브라우저 콘솔에서 받아 같은 이름으로 저장한다.
 
 ### 형식
 
@@ -37,9 +37,9 @@ return {
 - 필드: `name`, `desc`, `sin`, `tier`, `cost`, `category`, `upgrade`, `imgname`, 드물게 `status1`·`status2`
 - `category`가 없으면 무키워드다.
 - 키 끝의 `+`, `++`는 강화 단계라 건너뛴다.
-- `(MD)`가 붙은 키는 스토리 던전 기프트의 거울 던전판이다 (예: `Hot ‘n Juicy Drumstick (MD)`). 거울 던전판을 쓴다.
-- `--`로 시작하는 줄이 구역 제목이다. 2026-12-09 기준 기본 항목은 728개였다.
-- 쓰지 않을 구역: `(Legacy...)`가 붙은 구역들. 옛 시즌 값이라 현재값과 다르다 (예: `Sundered Memory (Legacy MD5)`).
+- `(MD)`가 붙은 키는 스토리 던전 기프트의 거울 던전판이다 (예: `Hot ‘n Juicy Drumstick (MD)`). 거울 던전판을 쓴다. 일반판 `X`도 티어가 있으면 버린다 (2026-12-09에 6개, 값이 다른 것도 있다: `Sublimity`는 Bleed, `Sublimity (MD)`는 Slash).
+- `--`로 시작하는 줄이 구역 제목이다. 2026-12-09 기준 기본 항목(강화판 제외)은 728개였다. 아래 규칙을 적용하면 475개가 남는다 (Legacy 154, 티어 없음 93, `(MD)` 일반판 6 제외).
+- 쓰지 않을 구역: `(Legacy...)`가 붙은 구역들. 옛 시즌 값이라 현재값과 다르다 (예: `Sundered Memory (Legacy MD5)`). Legacy 구역 뒤쪽 하위 제목(`----MD6 / Mirror of Immortality` 등)에는 `(Legacy)`가 없고 키에만 붙어 있다. 그래서 키나 구역 제목 중 하나에 `(Legacy`가 있으면 버린다 (`Entry Ticket`·`Golden Entry Ticket`은 `MD2 ... (Legacy)` 구역 안에 있고 키에는 표시가 없다).
 - 스토리 던전·인터발로 구역에는 티어가 없는 항목(스토리 던전용)과 티어가 있는 항목(거울 던전 테마팩용)이 섞여 있다. 티어가 없으면 버린다.
 - 미확인: 구역 제목과 실제 소속이 항상 맞는지. 몇몇 구역은 이름과 내용이 어긋나 보였다. 출처 판정에는 구역 제목 대신 테마팩 문서를 쓴다.
 - `desc`에는 `{{StatusEffect|Burn|d}}` 같은 위키 틀이 들어 있다. 화면에 내려면 벗겨야 한다.
