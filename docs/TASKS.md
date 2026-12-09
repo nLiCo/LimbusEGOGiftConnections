@@ -55,9 +55,9 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 - 출력: `id → { nameKo, nameEn, descKo }`, 테마팩 `id → 한국어 이름`
 - 완료: `Blood, Sweat, and Tears → 9015 → 고혈`, `White Gossypium → 9020 → 흰 목화` 테스트 통과
 
-### T5. 퍼즐 검증기 — 대기 (선행: T1)
+### T5. 퍼즐 검증기 — 완료 (선행: T1)
 
-- 범위: `scripts/check-puzzles.ts`, `src/puzzle/validate.ts`, `src/puzzle/hash.ts`, 테스트
+- 범위: `scripts/puzzles-check.ts` (D-012), `src/puzzle/validate.ts`, `src/puzzle/hash.ts`, 테스트
 - `docs/PUZZLE_DESIGN.md`의 규칙 1~7, "규칙의 정확한 뜻", `predicate` 형식, `--stamp`를 구현한다.
 - 퍼즐의 `members`는 wikiKey다 (D-008). `normalizeKey`로 찾는다.
 - 퍼즐 해시 함수 `puzzleHash(puzzle)`도 여기서 만든다 (`src/puzzle/hash.ts`). T6이 진행 저장에 쓴다. 해시 대상은 `groups[i].members`(묶음 순서 포함)뿐이다 (D-009). 라벨·해설·제목을 고쳐도 해시가 같아야 한다.
