@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { fakeSet } from '../testing/fakes.ts';
 import { findGift, resolvePuzzle } from './resolve.ts';
-import { puzzleHash } from './puzzle-hash.ts';
+import { puzzleHash } from '../puzzle/hash.ts';
 
 describe('findGift', () => {
   const { gifts } = fakeSet('a', 1, 1);
@@ -41,25 +41,5 @@ describe('resolvePuzzle', () => {
     const few = structuredClone(puzzle);
     few.groups.pop();
     expect(() => resolvePuzzle(few, gifts)).toThrow();
-  });
-});
-
-describe('puzzleHash (임시 구현)', () => {
-  it('members만 본다: 라벨·해설·제목을 고쳐도 같다', () => {
-    const { puzzle } = fakeSet('a', 1, 10);
-    const edited = structuredClone(puzzle);
-    edited.title = '다른 제목';
-    edited.groups[0]!.label = '다른 라벨';
-    edited.groups[0]!.note = '다른 해설';
-    expect(puzzleHash(edited)).toBe(puzzleHash(puzzle));
-  });
-  it('묶음 순서나 멤버가 바뀌면 달라진다', () => {
-    const { puzzle } = fakeSet('a', 1, 10);
-    const swapped = structuredClone(puzzle);
-    [swapped.groups[0], swapped.groups[1]] = [swapped.groups[1]!, swapped.groups[0]!];
-    expect(puzzleHash(swapped)).not.toBe(puzzleHash(puzzle));
-    const changed = structuredClone(puzzle);
-    changed.groups[3]!.members[3] = 'Other';
-    expect(puzzleHash(changed)).not.toBe(puzzleHash(puzzle));
   });
 });

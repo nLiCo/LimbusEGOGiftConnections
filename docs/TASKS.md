@@ -161,7 +161,7 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
   - 커밋된 `gifts.json`이 `data/raw/` 최신 스냅샷으로 다시 만든 결과와 같은지 테스트가 본다(`build-data.test.ts`). 새로 받으면 `npm run data:build`를 같이 돌린다. 결합 개수(456·19)를 고정한 테스트는 2026-12-09 파일 이름을 직접 지정해서 새 날짜 스냅샷을 받아도 그대로다. 단 로컬라이즈 추출본은 하나만 두므로(D-016) 새로 받으면 그 테스트의 파일 이름과 개수를 고친다.
   - T12는 `buildGiftData`에서 `Gift` 객체를 만든 뒤 `themePack`·`fusionOf`를 붙이면 된다. 필드 순서는 DATA.md 5절이다(`icon`, `descKo` 다음).
 
-### T7. 기존 3세트 이관 — 대기 (선행: T4, T5, T6)
+### T7. 기존 3세트 이관 — 완료 (선행: T4, T5, T6)
 
 - 범위: `puzzles/01-gamjeon.json`, `puzzles/02-manggajin.json`, `puzzles/03-pi.json`, UI가 `puzzles/`를 읽게 연결
 - `docs/PUZZLES.md`의 세 세트를 옮긴다. 세트 2의 라벨을 '상점·보상 기프트'로 고친다. `no`는 1·2·3.
@@ -169,8 +169,19 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 - UI가 `puzzles/`와 `src/data/gifts.json`을 읽게 연결한다. 번들에는 퍼즐에 쓰인 기프트만 들어가게 한다 (`gifts.json` 전체를 넣지 않는다).
 - 각 퍼즐을 `--stamp`로 찍는다.
 - 완료: `puzzles:check` 통과, UI에서 세 세트가 아이콘과 함께 플레이됨, 프로토타입과 같은 세트를 나란히 놓고 카드·라벨·해설이 같음 (세트 2 라벨 제외)
+- 결과 (2026-12-09):
+  - 만든 것: `puzzles/01-gamjeon.json`·`02-manggajin.json`·`03-pi.json`(no 1·2·3, 세 파일 모두 `verifiedAt` 2026-12-09로 찍음), `scripts/vite-puzzle-gifts.ts`(번들용 Vite 플러그인, D-021)와 테스트, `src/virtual-modules.d.ts`, `src/puzzles.test.ts`(프로토타입 대조·힌트 두 장 검사). 고친 것: `src/main.ts`, `vite.config.ts`(플러그인 등록), `src/game/resolve.ts`·`resolve.test.ts`(`puzzleHash`를 `src/puzzle/hash.ts`에서 가져옴, 임시 해시 테스트는 `hash.test.ts`와 겹쳐 뺌). 지운 것: `src/fixtures/sample-puzzle.ts`·`.test.ts`, `src/game/puzzle-hash.ts`.
+  - 해시 함수가 바뀌어(FNV-1a → cyrb53) T6 임시 데이터로 저장된 진행은 세트별로 초기화된다. 세트 id가 같아 저장 키 자체는 그대로다.
+  - 판정 규칙: 라벨이 키워드·티어·이름인 묶음은 그 조건(`keyword`, `tier`+`nameHas`, `nameHas`+`tierMin`, `nameHas`), 의미 묶음(뼈다귀, 상점·보상, 부서지고 깨지고 고장난 것, 헬스치킨)은 `members`다. '이름엔 피, 출혈은 아님'은 `notKeyword: bleed` + `members`. `loose`에 넣은 함정 후보: 조각 묶음 `nameHas: 조각`(뒤엉킨 뼛조각), 충전 묶음 전기 이름 6개(근무용 통상 배터리·벼락가지), 부서진 것 묶음 바스라진 기억, 기억 묶음 `nameHas: 기억`(어느 날의 기억), 피 묶음 피안개. 뼈 말뚝(파열)·작고 나쁠 인형·오염된 실과 바늘(출혈)은 엄격 조건에서 이미 다른 묶음에 걸려 5개 이상 겹침 함정이 된다.
+  - 묶음 안 카드 순서 (D-014 힌트, D-022): 프로토타입 순서에서 바꾼 묶음은 셋이다. 세트 1 뼈다귀 `Skeletal Crumbs, Gathering Skulls, Bone Stake, Tangled Bones`(뼈 말뚝은 파열이라 함정), 세트 1 파열 `Barbed Lasso, Smoking Gunpowder, Standard-duty Battery, Thunderbranch`, 세트 2 호흡 `Reminiscence, Pendant of Nostalgia, Four-leaf Clover, Recollection of a Certain Day`. 나머지는 프로토타입 순서 그대로다.
+  - 라벨 근거: 상점·보상 기프트는 `descKo`로 확인했다. 리베이트 토큰 "상점에서 강화 진행 시, 20% 확률로 소모한 비용을 돌려받음", 신상품 팜플렛 "상점에서 새로고침 진행 시, 20% 확률로 소모한 비용을 돌려받음", 특별 카탈로그 "전투 보상 카드 등장 수 +1", 사전 예약 할인권 "상점에서 일반 새로 고침 비용 30% 감소". 헬스치킨은 위키 https://limbuscompany.wiki.gg/wiki/Hell%27s_Chicken_Theme_Pack 의 "Unique E.G.O Gifts" 절에 네 기프트가 모두 있다(2026-12-09 확인. 같은 절에 Sharp Needle & Thread도 있다). 테마팩 한국어 이름은 추출본 `themePacks["1101"]` = `헬스치킨`.
+  - 세트 3 '이름엔 피, 출혈은 아님'은 이름에 글자 '피'가 든 것이 핏빛 갈기뿐이지만(혈액·블러디·고혈) 뜻으로 피라서 그대로 둔다. 사람이 리뷰에서 정했다 (2026-12-09). 세트 1 뼈다귀 해설 '이름이 전부 뼈'(유골·해골)도 같은 기준이다.
+  - `puzzles:check`: 세 세트 통과. 경고는 세트 3의 죄악 4개 겹침 둘(나태: 기쁜 봉제인형·억류된 찬송·피안개·고혈 / 색욕: 탱고 닭양념장·오염된 실과 바늘·블러디 가젯·핏빛 갈기)로 `docs/PUZZLES.md`에 적힌 것과 같다.
+  - 번들: `npm run build` 결과 JS 29.20 kB(gzip 9.07 kB). 기프트 48개만 들어가고 `descKo`는 없다(`gifts.json`은 341 KB).
+  - 화면 확인: 개발 서버를 Orca 내장 브라우저 360px 폭에서 띄워 세 세트 모두 카드 16장·아이콘 16개가 뜨는 것, 끝까지 풀리는 것(세트 2는 오답 한 번 포함), 가로 넘침 없음(문서 `scrollWidth` = `clientWidth`, 요소 오른쪽 끝 최대 345px, 세로 스크롤바 15px 제외), 콘솔 오류 없음을 확인했다.
+  - T12가 알 것: 세트 3 헬스치킨 묶음(`groups[2]`)의 `predicate.strict`를 `{ "themePack": "헬스치킨" }`으로 바꾸고 다시 찍는다. `members` 순서는 건드리지 않는다(D-009).
 
-### T12. 테마팩·융합 출처 데이터 — 진행: 데이터 완료, 세트 3 헬스치킨 묶음 전환은 사람 지시 대기 (선행: T4)
+### T12. 테마팩·융합 출처 데이터 — 완료 (선행: T4)
 
 - 범위: `scripts/fetch-sources.ts`, `scripts/parse-sources.ts`, `data/raw/` 새 스냅샷, `scripts/build-data.ts`의 결합 부분, 테스트
 - 위키 `<이름> Theme Pack` 문서에서 테마팩 고유 기프트를, `Module:EgoGiftList/data`에서 융합 레시피를 뽑아 `Gift.themePacks`·`fusionOf`를 채운다 (`docs/DATA.md` 출처 표). 테마팩 한국어 이름은 `KR/MirrorDungeonTheme-*.json`.
@@ -267,7 +278,8 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
       - 워프특급 살인사건: 결정화된 혈액, E식 차원 단검, 휴대용 역장 배터리, 생체 발전형 배터리, 심장 리액트 모듈, 의체관절 서보모터, 일반석 할인 바우처, 아이스크림 통조림
       - 워프특급 살인사건 BokGak: 위 8개 + 피로 된 살점, 살점으로 된 피, 경혈식 글레이브, 남겨진 차원 건틀릿, W사 보급 모자
     - PUZZLES.md의 "20구의 기적 계열"은 원판이 아니라 BokGak판 고유 기프트와 융합 결과(선물·기쁜 봉제인형·그림자 괴물)가 섞인 목록이다. "LCB 정기검진 계열"의 고위험 작전용 장비, "시계 계열"의 회중시계 넷도 고유 기프트가 아니라 융합 결과다. 라벨을 "…테마팩 고유 기프트"로 쓰려면 이 구분을 따른다.
-  - 확인: `npm run typecheck`, `npm test`(363개), `npm run build` 통과. `npm run puzzles:check`는 퍼즐이 없어 통과("검사할 퍼즐 없음"). `fetch-sources.ts`는 2026-12-09에 실제로 돌려 위 스냅샷을 받았다. `data:fetch` 전체는 다시 돌리지 않았다(위키·추출본 스냅샷이 다시 쓰이므로).
+  - 세트 3 헬스치킨 묶음 (T7 합친 뒤): `puzzles/03-pi.json` `groups[2].predicate.strict`를 `members`에서 `{ "themePack": "헬스치킨" }`으로 바꾸고 `--stamp`로 다시 찍었다. `members`와 스냅샷은 그대로라 퍼즐 해시와 진행 저장도 그대로다. 판에 있는 16장 중 이 조건에 맞는 것은 이 네 장뿐이다(날카로운 실과 바늘은 판에 없음).
+  - 확인: `npm run typecheck`, `npm test`, `npm run build`, `npm run puzzles:check`(3세트 통과) 통과. `fetch-sources.ts`는 2026-12-09에 실제로 돌려 위 스냅샷을 받았다. `data:fetch` 전체는 다시 돌리지 않았다(위키·추출본 스냅샷이 다시 쓰이므로).
 
 ### T8. 새 세트 3개 — 대기 (선행: T7, T12)
 

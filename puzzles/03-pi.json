@@ -1,0 +1,169 @@
+{
+  "id": "03-pi",
+  "no": 3,
+  "title": "피 냄새",
+  "groups": [
+    {
+      "level": 0,
+      "label": "인형",
+      "note": "작고 나쁠 인형은 출혈이지만 여기",
+      "members": [
+        "Voodoo Doll",
+        "Old Wooden Doll",
+        "Little and To-be-Naughty Plushie",
+        "Jolly Plushie"
+      ],
+      "predicate": {
+        "strict": {
+          "nameHas": "인형"
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "출혈 기프트",
+      "note": "피안개만 이름에 피가 있음",
+      "members": [
+        "Rusted Muzzle",
+        "Arrested Hymn",
+        "Awe",
+        "Bloody Mist"
+      ],
+      "predicate": {
+        "strict": {
+          "keyword": "bleed"
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "헬스치킨 테마팩 고유 기프트",
+      "note": "실과 바늘도 헬스치킨 소속",
+      "members": [
+        "Hot ‘n Juicy Drumstick (MD)",
+        "Dry-to-the-Bone Breast (MD)",
+        "Tango Marinade (MD)",
+        "Contaminated Needle & Thread (MD)"
+      ],
+      "predicate": {
+        "strict": {
+          "themePack": "헬스치킨"
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "이름엔 피, 출혈은 아님",
+      "note": "고혈(膏血)에도 피가 숨어 있음",
+      "members": [
+        "Phlebotomy Pack",
+        "Bloody Gadget",
+        "Blood-red Mane (MD)",
+        "Blood, Sweat, and Tears"
+      ],
+      "predicate": {
+        "strict": {
+          "notKeyword": "bleed",
+          "members": [
+            "Phlebotomy Pack",
+            "Bloody Gadget",
+            "Blood-red Mane (MD)",
+            "Blood, Sweat, and Tears"
+          ]
+        },
+        "loose": {
+          "members": [
+            "Phlebotomy Pack",
+            "Bloody Gadget",
+            "Blood-red Mane (MD)",
+            "Blood, Sweat, and Tears",
+            "Bloody Mist"
+          ]
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "snapshot": {
+    "Voodoo Doll": {
+      "tier": "I",
+      "keyword": "none",
+      "nameKo": "저주 인형"
+    },
+    "Old Wooden Doll": {
+      "tier": "II",
+      "keyword": "poise",
+      "nameKo": "낡은 목각 인형"
+    },
+    "Little and To-be-Naughty Plushie": {
+      "tier": "II",
+      "keyword": "bleed",
+      "nameKo": "작고 나쁠 인형"
+    },
+    "Jolly Plushie": {
+      "tier": "IV",
+      "keyword": "poise",
+      "nameKo": "기쁜 봉제인형"
+    },
+    "Rusted Muzzle": {
+      "tier": "I",
+      "keyword": "bleed",
+      "nameKo": "녹슨 입마개"
+    },
+    "Arrested Hymn": {
+      "tier": "I",
+      "keyword": "bleed",
+      "nameKo": "억류된 찬송"
+    },
+    "Awe": {
+      "tier": "II",
+      "keyword": "bleed",
+      "nameKo": "경외심"
+    },
+    "Bloody Mist": {
+      "tier": "IV",
+      "keyword": "bleed",
+      "nameKo": "피안개"
+    },
+    "Hot ‘n Juicy Drumstick (MD)": {
+      "tier": "III",
+      "keyword": "burn",
+      "nameKo": "뜨거운 육즙 다리살"
+    },
+    "Dry-to-the-Bone Breast (MD)": {
+      "tier": "III",
+      "keyword": "rupture",
+      "nameKo": "목이 뻑뻑 가슴살"
+    },
+    "Tango Marinade (MD)": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "탱고 닭양념장"
+    },
+    "Contaminated Needle & Thread (MD)": {
+      "tier": "II",
+      "keyword": "bleed",
+      "nameKo": "오염된 실과 바늘"
+    },
+    "Phlebotomy Pack": {
+      "tier": "I",
+      "keyword": "none",
+      "nameKo": "혈액 포집팩"
+    },
+    "Bloody Gadget": {
+      "tier": "I",
+      "keyword": "none",
+      "nameKo": "블러디 가젯"
+    },
+    "Blood-red Mane (MD)": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "핏빛 갈기"
+    },
+    "Blood, Sweat, and Tears": {
+      "tier": "II",
+      "keyword": "tremor",
+      "nameKo": "고혈"
+    }
+  }
+}
