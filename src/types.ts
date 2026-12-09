@@ -16,7 +16,7 @@ export interface Gift {
   section: string;     // 위키 모듈 구역 제목 (참고용, 출처 판정에 쓰지 않음)
   icon: string | null; // 위키 이미지 URL
   descKo?: string;     // 클라이언트 한국어 설명 (퍼즐 작성·라벨 확인용, 화면에 내지 않음. D-014)
-  themePack?: string;  // 확인된 경우만
+  themePacks?: string[]; // 고유 기프트로 둔 테마팩 한국어 이름들 (trim, 테마팩 id 순). 확인된 경우만 (D-025)
   fusionOf?: number[]; // 융합 전용이면 재료 ID
 }
 
@@ -35,7 +35,7 @@ export interface Condition {
   tierMin?: Tier;        // EX는 tierMin/tierMax를 만족하지 않는다
   tierMax?: Tier;
   nameHas?: string;      // nameKo 부분 문자열
-  themePack?: string;    // 테마팩 한국어 이름
+  themePack?: string;    // 테마팩 한국어 이름. 기프트의 themePacks에 들어 있으면 만족 (D-025)
   fusionOnly?: boolean;
   members?: string[];    // wikiKey 목록 (D-008)
 }

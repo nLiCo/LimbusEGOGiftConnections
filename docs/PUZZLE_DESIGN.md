@@ -71,7 +71,7 @@
 | `keyword` / `notKeyword` | 키워드가 같음 / 다름 |
 | `tier` / `tierMin` / `tierMax` | 티어 조건 |
 | `nameHas` | 한국어 이름에 글자 포함 |
-| `themePack` | 테마팩 고유 기프트 |
+| `themePack` | 그 테마팩의 고유 기프트 (기프트의 `themePacks`에 이 한국어 이름이 있음. 원판과 BokGak판은 다른 테마팩) |
 | `fusionOnly` | 융합으로만 나옴 |
 | `members` | 사람이 판단한 wikiKey 목록 (의미 묶음용). `loose`에는 함정 후보까지 넣는다 |
 

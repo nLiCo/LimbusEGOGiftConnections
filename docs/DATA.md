@@ -9,8 +9,9 @@
 | 위키 `Module:EgoGift/data` | 티어, 키워드, 죄악 속성, 코스트, 영어 설명, 이미지 이름 | 현재값의 기준. 가장 최신 |
 | LocalizeLimbusCompany 저장소 `KR/`, `EN/` | 한국어·영어 이름, 한국어 설명, 클라이언트 ID | 게임 클라이언트 텍스트 그대로 |
 | 위키 `api.php` imageinfo | 아이콘 이미지 URL | 파일은 받지 않고 URL만 저장 |
-| 위키 `Module:EgoGiftList/data` | 융합 레시피 (`event` 필드) | 미확인: 전체 구조는 아직 안 봄 |
-| 위키 `<이름> Theme Pack` 문서 | 테마팩별 고유 기프트 | 헬스치킨만 확인함 |
+| 위키 `Module:EgoGiftList/data` | 융합 레시피 (`event` 필드) | 6절. 2026-12-09 확인 |
+| 위키 `<이름> Theme Pack` 문서 | 테마팩별 고유 기프트 (`ThemePackInfo` 틀의 `unique`) | 6절. 2026-12-09 확인 |
+| LocalizeLimbusCompany `EN/MirrorDungeonTheme-*.json` | 테마팩 id → 영어 이름 (위키 테마팩과 한국어 이름을 잇는 키) | 6절, D-023 |
 | flaglow/LimbusStaticData | 교차 확인용 | 2025-01 덤프라 낡았다. 현재값으로 쓰지 않는다 |
 
 ## 1. 위키 모듈 (`Module:EgoGift/data`)
@@ -120,7 +121,7 @@ interface Gift {
   section: string;     // 위키 모듈 구역 제목 (참고용, 출처 판정에 쓰지 않음)
   icon: string | null; // 위키 이미지 URL
   descKo?: string;     // 클라이언트 한국어 설명 (퍼즐 작성·라벨 확인용, 화면에 내지 않음. D-014)
-  themePack?: string;  // 확인된 경우만
+  themePacks?: string[]; // 고유 기프트로 둔 테마팩 한국어 이름들 (trim, 테마팩 id 순). 확인된 경우만 (D-025)
   fusionOf?: number[]; // 융합 전용이면 재료 ID
 }
 
@@ -139,7 +140,7 @@ interface Condition {
   tierMin?: Tier;        // EX는 tierMin/tierMax를 만족하지 않는다
   tierMax?: Tier;
   nameHas?: string;      // nameKo 부분 문자열
-  themePack?: string;    // 테마팩 한국어 이름
+  themePack?: string;    // 테마팩 한국어 이름. 기프트의 themePacks에 들어 있으면 만족 (D-025)
   fusionOnly?: boolean;
   members?: string[];    // wikiKey 목록 (D-008)
 }
@@ -181,3 +182,87 @@ interface SavedState { v: 2; cur: string; sets: Record<string, SetProgress>; } /
 ```
 
 `--stamp` 외에는 `puzzles/*.json`을 스크립트가 고치지 않는다.
+
+## 6. 테마팩·융합 출처 (T12)
+
+2026-12-09에 받아 확인했다. 받기는 `scripts/fetch-sources.ts`(`npm run data:fetch`의 마지막 단계), 파싱은 `scripts/parse-sources.ts`, 결합은 `scripts/build-data.ts`.
+
+### 스냅샷
+
+| 파일 | 내용 |
+|---|---|
+| `data/raw/wiki-egogiftlist-<YYYY-MM-DD>.lua` | `Module:EgoGiftList/data?action=raw` 원문 그대로 (약 35KB) |
+| `data/raw/wiki-themepacks-<YYYY-MM-DD>.json` | `{ listedBy, fetchedAt, pages: { <문서 제목>: <ThemePackInfo 틀 원문> \| null } }`. 문서 전체(약 660KB)가 아니라 틀만 남긴다. 이벤트 본문이 고쳐질 때마다 diff가 생기지 않게 하려고서다 |
+| `data/raw/themepacks-en-<커밋해시>.json` | `{ "<id>": "<영어 이름>" }`. 로컬라이즈 추출본과 같은 커밋의 `EN/MirrorDungeonTheme-*.json`에서 `id`·`name`만 뽑는다 (D-013과 같은 방식, D-023) |
+
+`data:build`는 셋이 다 있을 때만 출처를 결합한다. 모듈·테마팩 스냅샷 날짜가 위키 스냅샷(`wiki-egogift-<날짜>.lua`)과 다르면 경고한다(`fetch-sources.ts`만 실패한 경우). `pickSources`가 고를 때 하나라도 빠졌으면 경고한다. 영어 이름 파일은 추출본과 커밋 해시가 같은 것만 쓴다.
+
+### 테마팩 문서
+
+- 목록: `api.php?action=query&list=embeddedin&eititle=Template:ThemePackInfo&einamespace=0`. 2026-12-09에 122개였다. `Category:Floor Theme Pack Pages`에는 같은 122개와 목록 문서 2개·하위 분류 4개가 같이 들어 있다. Normal/Hard/Extreme/Long Battle 분류의 문서는 모두 이 122개 안에 있다.
+- 원문: `prop=revisions&rvprop=content&rvslots=main`으로 50개씩 받는다. 응답에 `continue`가 있으면(원문 일부 빠짐) 멈춘다.
+- 틀 형식:
+
+  ```
+  {{ThemePackInfo
+  |color=#c72e1f
+  |name=Hell's Chicken
+  |img=Hell's Chicken Theme Pack.png
+  |source=[[Intervallo I: Hell's Chicken]]
+  |length=6 nodes
+  |normal=2F
+  |hard=2F
+  |unique=Hot ‘n Juicy Drumstick (MD); Contaminated Needle & Thread (MD); Dry-to-the-Bone Breast (MD); Tango Marinade (MD); Sharp Needle & Thread (MD)
+  }}
+  ```
+
+- 고유 기프트: 틀의 `unique`를 `;`로 나눈 것이다. 공용 기프트는 섞이지 않는다. 본문 "E.G.O Gift Rates" 표에서 `Unique Gifts`(같은 목록을 `{{GiftList|...}}`로 다시 씀)와 `Featured Gifts`(공용, `{{#invoke:GiftList|Category|MD1}}`처럼 분류로 부름)가 나뉜다. 2026-12-09에 122개 문서 모두 `unique`와 `Unique Gifts` 목록이 같았다(`Yield My Flesh...` 두 문서만 `unique`에서 `(MD)`를 뺐다). `unique`가 없는 문서(감정·키워드 계열 등 45개)는 고유 기프트가 없다.
+- 이름은 `(MD)`를 붙이기도 빼기도 한다. 위키 기프트의 `wikiKey`와 `nameEn` 둘 다로 찾는다 (`buildNameIndex`). 서로 다른 기프트가 같은 이름에 걸리면 그 이름은 사전에서 빼고 `data:build` 보고에 낸다. 그 이름을 쓰는 출처 항목만 결합하지 못하고 빌드는 계속한다 (2026-12-09에는 0개).
+- 한 기프트가 여러 테마팩의 고유 기프트일 수 있다. 2026-12-09에 고유 기프트 198개 중 54개다. 대부분 원판과 `BokGak`판에 같이 있고(LCB 정기검진, 워프특급 살인사건, 시간살인시간, 20번구의 기적, 심야청소, 육참골단), 몇 개는 서로 다른 테마팩 여럿에 걸친다(`Entangled Fate` 7개, `WB Flask` 5개, 라만차랜드 계열 3개, `Spiderweb Entangled in Red` 4개, `Line 4` 3·4구간 등). `BokGak`판은 클라이언트에서도 따로 id가 있는 별개 테마팩이다(예: `1103` `20번구의 기적`, `1113` `20번구의 기적 BokGak`). 고유 기프트 구성도 다르다(포장용 상자·포장용 끈은 BokGak판에만 있다).
+
+### 위키 테마팩 ↔ 한국어 이름
+
+- 틀의 `name`(앞뒤 공백 제거, 연속 공백 하나로)과 클라이언트 `EN/MirrorDungeonTheme-*.json`의 `name`이 같으면 같은 id다. 그 id로 `KR/MirrorDungeonTheme-*.json`(추출본 `themePacks`)의 한국어 이름을 쓴다(trim, D-016). 문서 제목은 쓰지 않는다(`Line 4 - Section 4 Theme Pack`의 `name`은 `Line 4 - Section #4`).
+- `Gift.themePacks`: 이은 테마팩 중 그 기프트를 `unique`에 둔 것의 한국어 이름(trim)을 테마팩 id 순으로 담는다 (D-025). 클라이언트에 없는 테마팩은 담지 않는다. 2026-12-09에 183개 기프트에 붙었다(하나 129개, 둘 이상 54개).
+- 2026-12-09: 122개 중 117개가 하나씩 이어졌고, 클라이언트 117개도 전부 쓰였다. 못 이은 5개(`An Anarchy of Colors`, `Creed of Preservation`, `Readvent of Gluttony`, `Storefront Campout`, `The Wedge in the Wake of Dawnbreak`)는 클라이언트 텍스트에 아직 없는 테마팩이다. T4의 결합 실패 19개(MD8·발푸르기스 10)와 같은 원인이다.
+
+### `Module:EgoGiftList/data`
+
+```lua
+local p = {}
+p.MainGifts = {
+	{ gift = "Hellterfly’s Dream", event = "[[Ardor Blossom Moth]]" },
+	{ gift = "Little and To-be-Naughty Plushie" },
+	{ gift = "Reminiscence", event = "'''Fuse E.G.O Gifts:''' <br> Pendant of Nostalgia, and Recollection of a Certain Day" },
+	{ gift = "A Certain Philosophy", event = 'When "failing" a Fusion with ...' },
+}
+p.ThemedGifts = {
+	{ gift = "Hot ‘n Juicy Drumstick (MD)", event = "Hell's Chicken" },
+	{ gift = "La Manchaland All-day Pass (MD)", event = "La Manchaland Re-opening <br> The Infinite Procession <br> The Dream Ending" },
+	{ gift = "Gift", event = "'''Fuse E.G.O Gifts:''' <br> Packaging Box, and Packaging Ribbon" },
+}
+p.ExtremeGifts = { ... }   p.CursedGifts = { ... }
+p.FusionGifts = { -- WIP (비어 있음)
+p.EnchancableGifts = { "Rusted Muzzle", ... }   -- 이름만 나열
+p.StoryGifts = { -- WIP
+```
+
+- 한 줄에 `{ gift = "...", event = "..." }` 하나. 파서는 이 형식이 아닌 항목(필드 순서가 다르거나 여러 줄에 걸친 것)을 만나면 멈춘다. 빠진 항목이 다른 획득 경로이면 `fusionOf`가 잘못 붙기 때문이다. `event`는 없거나, 큰따옴표 또는 작은따옴표 문자열이다. 표는 `MainGifts` 216, `ThemedGifts` 230, `ExtremeGifts` 14, `CursedGifts` 8항목(2026-12-09). 같은 기프트가 두 번 나오기도 한다(`Hollow Pride`, `Pride of the Knight`).
+- `event`는 획득 경로다: 이상 현상 이벤트 링크(`[[...]]`), 테마팩 영어 이름(`<br>`로 여럿), 융합 레시피, 기타 문장.
+- 융합 레시피: `'''Fuse E.G.O Gifts:''' <br> A, B, and C`. `<br>` 앞뒤 공백이 없기도 하다. 재료 구분은 `, and ` / `, ` / ` and `가 섞여 있다. 기프트 이름에도 쉼표와 `and`가 들어 있어(`Once, A Blessing`, `Blood, Sweat, and Tears`) 구분자로 자르지 않는다. 위키 기프트 이름 사전으로 나눌 수 있는 방법을 모두 세어 한 가지일 때만 쓴다 (`segmentIngredients`). 재료 이름도 `(MD)`를 빼고 쓰기도 한다(`Rusted Hilt`).
+- 2026-12-09: 레시피 60개(`MainGifts` 21, `ThemedGifts` 39) 중 59개를 나눴다. 못 나눈 1개는 위키 오타다(`Everlasting Chains of Bond`의 재료 `Enh, Tattoos - The Middle`, 실제 이름은 `Enh. Tattoos - The Middle`). 자동으로 고치지 않는다.
+- `ThemedGifts`의 테마팩 이름은 테마팩 문서보다 덜 완전하다: 원판만 적고 BokGak판은 빼거나(두 출처가 다른 기프트 대부분이 이 경우), 문서에만 있는 테마팩(`Pilgrimage of Compassion` 등 10개)이 있다. 테마팩 소속은 문서로 판정하고 이 필드는 쓰지 않는다.
+
+### `fusionOf`를 붙이는 규칙 (D-024)
+
+검증기의 `fusionOnly`는 `fusionOf`가 비어 있지 않은지를 본다. 그래서 `fusionOf`는 "융합으로만 나온다"는 주장이다. 모듈은 기프트마다 획득 경로 하나만 적으므로, 레시피가 있다는 것만으로는 융합 전용이라고 할 수 없다. 다음을 모두 만족할 때만 붙인다.
+
+1. 재료를 한 가지로만 나눌 수 있다.
+2. 결과와 재료가 전부 `gifts.json`에 있다. 일부 재료만 붙이지 않는다.
+3. 결과가 어느 테마팩 문서의 `unique`에도 없다.
+4. 모듈에 같은 결과의 다른 항목(융합 아닌 `event`, 또는 `event` 없이 이름만 있는 일반 획득 항목)이 없다.
+5. 같은 결과의 레시피가 하나다. 재료를 나누지 못한 레시피도 센다.
+
+`fusionOf`는 재료 `Gift.id`를 모듈에 적힌 순서대로 담는다. 2026-12-09: 60개 중 58개에 붙였다. 못 붙인 2개는 위 오타 1개와 결과가 결합 실패인 `Wuthering Heights`(MD8) 1개다. 3·4·5번에 걸린 것은 없다.
+
+남는 한계: 위키가 적지 않은 다른 획득 경로(예: 상점 진열)가 있으면 이 데이터로는 모른다. 클라이언트 설명(`descKo`)에는 융합 관련 문구가 없다(2026-12-09, "융합" 0건).
