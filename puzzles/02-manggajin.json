@@ -1,0 +1,177 @@
+{
+  "id": "02-manggajin",
+  "no": 2,
+  "title": "망가진 추억",
+  "groups": [
+    {
+      "level": 0,
+      "label": "상점·보상 기프트",
+      "note": "거울 던전 상점·보상 관련 무키워드",
+      "members": [
+        "Rebate Token",
+        "New Release Pamphlet",
+        "Special Catalogue",
+        "Pre-order Discount"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Rebate Token",
+            "New Release Pamphlet",
+            "Special Catalogue",
+            "Pre-order Discount"
+          ]
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "부서지고 깨지고 고장난 것",
+      "note": "바스라진 기억은 함정",
+      "members": [
+        "Broken Revolver",
+        "Broken Glasses",
+        "Broken Compass",
+        "Broken Violin"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Broken Revolver",
+            "Broken Glasses",
+            "Broken Compass",
+            "Broken Violin"
+          ]
+        },
+        "loose": {
+          "members": [
+            "Broken Revolver",
+            "Broken Glasses",
+            "Broken Compass",
+            "Broken Violin",
+            "Crushed Memory"
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "4등급 이상의 '○○ 기억'",
+      "note": "어느 날의 기억은 2등급 호흡이라 함정",
+      "members": [
+        "Punctured Memory",
+        "Sundered Memory",
+        "Crushed Memory",
+        "Lunar Memory"
+      ],
+      "predicate": {
+        "strict": {
+          "nameHas": "기억",
+          "tierMin": "IV"
+        },
+        "loose": {
+          "nameHas": "기억"
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "호흡 기프트",
+      "note": "추억·회상 이름이 모인 호흡",
+      "members": [
+        "Reminiscence",
+        "Pendant of Nostalgia",
+        "Four-leaf Clover",
+        "Recollection of a Certain Day"
+      ],
+      "predicate": {
+        "strict": {
+          "keyword": "poise"
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "snapshot": {
+    "Rebate Token": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "리베이트 토큰"
+    },
+    "New Release Pamphlet": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "신상품 팜플렛"
+    },
+    "Special Catalogue": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "특별 카탈로그"
+    },
+    "Pre-order Discount": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "사전 예약 할인권"
+    },
+    "Broken Revolver": {
+      "tier": "I",
+      "keyword": "rupture",
+      "nameKo": "부서진 리볼버"
+    },
+    "Broken Glasses": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "깨진 안경"
+    },
+    "Broken Compass": {
+      "tier": "III",
+      "keyword": "sinking",
+      "nameKo": "고장난 나침반"
+    },
+    "Broken Violin": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "부서진 바이올린"
+    },
+    "Punctured Memory": {
+      "tier": "IV",
+      "keyword": "pierce",
+      "nameKo": "구멍난 기억"
+    },
+    "Sundered Memory": {
+      "tier": "IV",
+      "keyword": "slash",
+      "nameKo": "잘려나간 기억"
+    },
+    "Crushed Memory": {
+      "tier": "IV",
+      "keyword": "blunt",
+      "nameKo": "바스라진 기억"
+    },
+    "Lunar Memory": {
+      "tier": "V",
+      "keyword": "none",
+      "nameKo": "달의 기억"
+    },
+    "Reminiscence": {
+      "tier": "III",
+      "keyword": "poise",
+      "nameKo": "추억"
+    },
+    "Pendant of Nostalgia": {
+      "tier": "I",
+      "keyword": "poise",
+      "nameKo": "추억의 펜던트"
+    },
+    "Four-leaf Clover": {
+      "tier": "III",
+      "keyword": "poise",
+      "nameKo": "네잎클로버"
+    },
+    "Recollection of a Certain Day": {
+      "tier": "II",
+      "keyword": "poise",
+      "nameKo": "어느 날의 기억"
+    }
+  }
+}

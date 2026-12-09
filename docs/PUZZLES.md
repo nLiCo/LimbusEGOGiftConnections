@@ -2,7 +2,7 @@
 
 ## 검증된 세트
 
-2026-12-09 위키 데이터 기준으로 정답 유일성(엄격·느슨 모두)과 우연한 4개 묶음 없음을 스크립트로 확인했다. T7에서 `puzzles/*.json`으로 옮긴다.
+2026-12-09 위키 데이터 기준으로 정답 유일성(엄격·느슨 모두)과 우연한 4개 묶음 없음을 스크립트로 확인했다. T7에서 `puzzles/01-gamjeon.json`·`02-manggajin.json`·`03-pi.json`으로 옮겼다. 기준은 그 파일들이다. 아래 표의 기프트 순서는 프로토타입 순서이고, 파일의 `members` 순서(힌트용 처음 두 장, D-022)와 다를 수 있다.
 
 표의 영어 이름은 위키 모듈 키(wikiKey)와 다를 수 있다. 예를 들어 헬스치킨 기프트는 키에 `(MD)`가 붙는다 (`Hot ‘n Juicy Drumstick (MD)`). 옮길 때 `gifts.json`에서 실제 키를 확인한다.
 
@@ -19,7 +19,7 @@
 
 | 난이도 | 라벨 | 기프트 | 해설 |
 |---|---|---|---|
-| 0 | 상점 쇼핑 기프트 → '상점·보상 기프트'로 고칠 것 | 리베이트 토큰 (Rebate Token, II, 무), 신상품 팜플렛 (New Release Pamphlet, II, 무), 특별 카탈로그 (Special Catalogue, II, 무), 사전 예약 할인권 (Pre-order Discount, III, 무) | 거울 던전 상점·보상 관련 무키워드 |
+| 0 | 상점·보상 기프트 (프로토타입은 '상점 쇼핑 기프트') | 리베이트 토큰 (Rebate Token, II, 무), 신상품 팜플렛 (New Release Pamphlet, II, 무), 특별 카탈로그 (Special Catalogue, II, 무), 사전 예약 할인권 (Pre-order Discount, III, 무) | 거울 던전 상점·보상 관련 무키워드 |
 | 1 | 부서지고 깨지고 고장난 것 | 부서진 리볼버 (Broken Revolver, I, 파열), 깨진 안경 (Broken Glasses, II, 무), 고장난 나침반 (Broken Compass, III, 침잠), 부서진 바이올린 (Broken Violin, III, 무) | 바스라진 기억은 함정 |
 | 2 | 4등급 이상의 '○○ 기억' | 구멍난 기억 (Punctured Memory, IV, 관통), 잘려나간 기억 (Sundered Memory, IV, 참격), 바스라진 기억 (Crushed Memory, IV, 타격), 달의 기억 (Lunar Memory, V, 무) | 어느 날의 기억은 2등급 호흡이라 함정 |
 | 3 | 호흡 기프트 | 어느 날의 기억 (Recollection of a Certain Day, II), 추억 (Reminiscence, III), 추억의 펜던트 (Pendant of Nostalgia, I), 네잎클로버 (Four-leaf Clover, III) | 추억·회상 이름이 모인 호흡 |
