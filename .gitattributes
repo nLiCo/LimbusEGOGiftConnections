@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# 스크립트가 만들거나 다시 쓰는 파일은 작업 트리에서도 LF로 둔다.
+# Windows(core.autocrlf)에서 data:build·--stamp 뒤 내용이 같은데 "수정됨"으로 뜨는 걸 막는다.
+src/data/** text eol=lf
+data/raw/** text eol=lf
+puzzles/*.json text eol=lf
