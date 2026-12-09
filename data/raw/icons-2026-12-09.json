@@ -1,0 +1,1907 @@
+{
+  "wikiSnapshot": "wiki-egogift-2026-12-09.lua",
+  "wikiSha256": "90139a551542d7eabf27eff392c15e07aa2aa1b4d764a3175da899caccedf1ae",
+  "fetchedAt": "2026-12-09",
+  "icons": {
+    "A Certain Philosophy": {
+      "title": "File:A Certain Philosophy Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/A_Certain_Philosophy_Gift.png?ce5403"
+    },
+    "A Drop": {
+      "title": "File:A Drop Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/A_Drop_Gift.png?1be42a"
+    },
+    "A Maestro's Ring-Turned-Artwork": {
+      "title": "File:A Maestro's Ring-Turned-Artwork Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/A_Maestro%27s_Ring-Turned-Artwork_Gift.png?b7fe6d"
+    },
+    "A Small, Lovely Violin": {
+      "title": "File:A Small, Lovely Violin Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/A_Small%2C_Lovely_Violin_Gift.png?b606c5"
+    },
+    "Aged Sheet Music": {
+      "title": "File:Aged Sheet Music Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Aged_Sheet_Music_Gift.png?583f28"
+    },
+    "Ancient Effigy": {
+      "title": "File:Ancient Effigy Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ancient_Effigy_Gift.png?d5e795"
+    },
+    "Angel's Cut": {
+      "title": "File:Angel's Cut Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Angel%27s_Cut_Gift.png?783d78"
+    },
+    "Another Round!": {
+      "title": "File:Another Round! Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Another_Round%21_Gift.png?d7d7e5"
+    },
+    "Anti-Ovine Grounding Plug": {
+      "title": "File:Anti-Ovine Grounding Plug Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Anti-Ovine_Grounding_Plug_Gift.png?2a3f16"
+    },
+    "Ardent Flower": {
+      "title": "File:Ardent Flower Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ardent_Flower_Gift.png?1c727f"
+    },
+    "Arrested Hymn": {
+      "title": "File:Arrested Hymn Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Arrested_Hymn_Gift.png?3be248"
+    },
+    "Artistic Sense": {
+      "title": "File:Artistic Sense Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Artistic_Sense_Gift.png?7a5644"
+    },
+    "Artwork: Evolving Pulsation": {
+      "title": "File:Artwork- Evolving Pulsation Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Artwork-_Evolving_Pulsation_Gift.png?4a2584"
+    },
+    "Artwork: Ferity": {
+      "title": "File:Artwork- Ferity Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Artwork-_Ferity_Gift.png?21d926"
+    },
+    "Artwork: Pulsation": {
+      "title": "File:Artwork- Pulsation Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Artwork-_Pulsation_Gift.png?ad8172"
+    },
+    "Artwork: Taxidermied Ferity": {
+      "title": "File:Artwork- Taxidermied Ferity Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Artwork-_Taxidermied_Ferity_Gift.png?5740a0"
+    },
+    "Ashen Constellation's Blessing": {
+      "title": "File:Ashen Constellation's Blessing Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ashen_Constellation%27s_Blessing_Gift.png?67fa9b"
+    },
+    "Ashes to Ashes": {
+      "title": "File:Ashes to Ashes Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ashes_to_Ashes_Gift.png?d4394f"
+    },
+    "Automated Joints": {
+      "title": "File:Automated Joints Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Automated_Joints_Gift.png?c1caad"
+    },
+    "Average Artwork": {
+      "title": "File:Average Artwork Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Average_Artwork_Gift.png?400b64"
+    },
+    "Awe": {
+      "title": "File:Awe Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Awe_Gift.png?5e2218"
+    },
+    "Backup Body Adaptation Device": {
+      "title": "File:Backup Body Adaptation Device Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Backup_Body_Adaptation_Device_Gift.png?68d855"
+    },
+    "Baekja Water Dropper": {
+      "title": "File:Baekja Water Dropper Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Baekja_Water_Dropper_Gift.png?888345"
+    },
+    "Baleful Hwando": {
+      "title": "File:Baleful Hwando Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Baleful_Hwando_Gift.png?4192e4"
+    },
+    "Barbed Lasso": {
+      "title": "File:Barbed Lasso Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Barbed_Lasso_Gift.png?d81dfc"
+    },
+    "Beak-shaped Necklace": {
+      "title": "File:Beak-shaped Necklace Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Beak-shaped_Necklace_Gift.png?a8ea54"
+    },
+    "Bell of Truth": {
+      "title": "File:Bell of Truth Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bell_of_Truth_Gift.png?7138ef"
+    },
+    "Bio-venom Vial": {
+      "title": "File:Bio-venom Vial Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bio-venom_Vial_Gift.png?323d5a"
+    },
+    "Biogenerative Battery": {
+      "title": "File:Biogenerative Battery Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Biogenerative_Battery_Gift.png?97ba35"
+    },
+    "Black Ledger": {
+      "title": "File:Black Ledger Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Black_Ledger_Gift.png?a2cabc"
+    },
+    "Black Sheet Music": {
+      "title": "File:Black Sheet Music Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Black_Sheet_Music_Gift.png?61960c"
+    },
+    "Black Tricorne": {
+      "title": "File:Black Tricorne Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Black_Tricorne_Gift.png?702a38"
+    },
+    "Blackiron Barding": {
+      "title": "File:Blackiron Barding Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Blackiron_Barding_Gift.png?73cf87"
+    },
+    "Blanket": {
+      "title": "File:Blanket Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Blanket_GMS_Item.png?fad38d"
+    },
+    "Blood, Sweat, and Tears": {
+      "title": "File:Blood, Sweat, and Tears Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Blood%2C_Sweat%2C_and_Tears_Gift.png?a0a812"
+    },
+    "Blood-red Mane (MD)": {
+      "title": "File:Blood-red Mane Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Blood-red_Mane_Gift.png?33f543"
+    },
+    "Bloodflame Sword": {
+      "title": "File:Bloodflame Sword Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bloodflame_Sword_Gift.png?23a50c"
+    },
+    "Bloody Flesh, Fleshy Blood": {
+      "title": "File:Bloody Flesh, Fleshy Blood Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bloody_Flesh%2C_Fleshy_Blood_Gift.png?5e222c"
+    },
+    "Bloody Gadget": {
+      "title": "File:Bloody Gadget Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bloody_Gadget_Gift.png?4fa0f2"
+    },
+    "Bloody Mist": {
+      "title": "File:Bloody Mist Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bloody_Mist_Gift.png?a0deab"
+    },
+    "Blossom Scissors": {
+      "title": "File:Blossom Scissors Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Blossom_Scissors_GMS_Item.png?8c6578"
+    },
+    "Blue Starshard": {
+      "title": "File:Blue Starshard Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Blue_Starshard_Gift.png?97714b"
+    },
+    "Blue Zippo Lighter": {
+      "title": "File:Blue Zippo Lighter Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Blue_Zippo_Lighter_Gift.png?3bd1a3"
+    },
+    "Bone Stake": {
+      "title": "File:Bone Stake Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bone_Stake_Gift.png?e478d8"
+    },
+    "Bongy Plush": {
+      "title": "File:Bongy Plush Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bongy_Plush_Gift.png?769a03"
+    },
+    "Boombox of Dramatic Entrances": {
+      "title": "File:Boombox of Dramatic Entrances Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Boombox_of_Dramatic_Entrances_Gift.png?80bbb4"
+    },
+    "Bridle": {
+      "title": "File:Bridle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Bridle_Gift.png?ed4776"
+    },
+    "Brilliant Lamplight": {
+      "title": "File:Brilliant Lamplight Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Brilliant_Lamplight_Gift.png?dcab35"
+    },
+    "Brilliant Vestige": {
+      "title": "File:Brilliant Vestige Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Brilliant_Vestige_Gift.png?40703f"
+    },
+    "Broken Blade": {
+      "title": "File:Broken Blade Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Broken_Blade_Gift.png?112298"
+    },
+    "Broken Compass": {
+      "title": "File:Broken Compass Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Broken_Compass_Gift.png?305951"
+    },
+    "Broken Glasses": {
+      "title": "File:Broken Glasses Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Broken_Glasses_Gift.png?d39c91"
+    },
+    "Broken Greatsword": {
+      "title": "File:Broken Greatsword Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Broken_Greatsword_Gift.png?446972"
+    },
+    "Broken Revolver": {
+      "title": "File:Broken Revolver Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Broken_Revolver_Gift.png?e9d4fe"
+    },
+    "Broken Spearhead": {
+      "title": "File:Broken Spearhead Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Broken_Spearhead_Gift.png?738570"
+    },
+    "Broken Violin": {
+      "title": "File:Broken Violin Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Broken_Violin_Gift.png?171919"
+    },
+    "Burial Curse": {
+      "title": "File:Burial Curse Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Burial_Curse_Gift.png?22c6d8"
+    },
+    "Burning Fate": {
+      "title": "File:Burning Fate Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Burning_Fate_Gift.png?17f180"
+    },
+    "Burning Intellect": {
+      "title": "File:Burning Intellect Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Burning_Intellect_Gift.png?6ce666"
+    },
+    "Butler Style Binding Arts": {
+      "title": "File:Butler Style Binding Arts Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Butler_Style_Binding_Arts_Gift.png?9ac450"
+    },
+    "CQC Manual": {
+      "title": "File:CQC Manual Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/CQC_Manual_Gift.png?7f4798"
+    },
+    "Canned Ice Cream": {
+      "title": "File:Canned Ice Cream Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Canned_Ice_Cream_Gift.png?d32b4d"
+    },
+    "Cantabile": {
+      "title": "File:Cantabile Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cantabile_Gift.png?81ae68"
+    },
+    "Cardiovascular Reactive Module": {
+      "title": "File:Cardiovascular Reactive Module Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cardiovascular_Reactive_Module_Gift.png?ba974b"
+    },
+    "Carefully-selected Medicinal Herbs": {
+      "title": "File:Carefully-selected Medicinal Herbs Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Carefully-selected_Medicinal_Herbs_Gift.png?6e76e9"
+    },
+    "Carmilla": {
+      "title": "File:Carmilla Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Carmilla_Gift.png?e8a62e"
+    },
+    "Carousel Figurine": {
+      "title": "File:Carousel Figurine Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Carousel_Figurine_Gift.png?bffdef"
+    },
+    "Carpenter's Nail": {
+      "title": "File:Carpenter's Nail Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Carpenter%27s_Nail_Gift.png?21061d"
+    },
+    "Cartilage": {
+      "title": "File:Cartilage Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cartilage_GMS_Item.png?a801c0"
+    },
+    "Cask Spirits": {
+      "title": "File:Cask Spirits Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cask_Spirits_Gift.png?e75b50"
+    },
+    "Cetacean Heart": {
+      "title": "File:Cetacean Heart Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cetacean_Heart_Gift.png?b86fcd"
+    },
+    "Chains of Loyalty": {
+      "title": "File:Chains of Loyalty Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Chains_of_Loyalty_Gift.png?568fc7"
+    },
+    "Chalice of Trickle-down": {
+      "title": "File:Chalice of Trickle-down Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Chalice_of_Trickle-down_Gift.png?40ff0e"
+    },
+    "Chance & Choice": {
+      "title": "File:Chance & Choice Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Chance_%26_Choice_Gift.png?6bd22a"
+    },
+    "Charge-type Gloves": {
+      "title": "File:Charge-type Gloves Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Charge-type_Gloves_Gift.png?f4b576"
+    },
+    "Charred Disk": {
+      "title": "File:Charred Disk Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Charred_Disk_Gift.png?a93928"
+    },
+    "Chief Butler's Secret Arts": {
+      "title": "File:Chief Butler's Secret Arts Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Chief_Butler%27s_Secret_Arts_Gift.png?1c1e6d"
+    },
+    "Child within a Flask": {
+      "title": "File:Child within a Flask Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Child_within_a_Flask_Gift.png?a4d598"
+    },
+    "Cigarette Holder": {
+      "title": "File:Cigarette Holder Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cigarette_Holder_Gift.png?741adb"
+    },
+    "Clappity Clap!": {
+      "title": "File:Clappity Clap! Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Clappity_Clap%21_Gift.png?abef16"
+    },
+    "Clasped Sculpture": {
+      "title": "File:Clasped Sculpture Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Clasped_Sculpture_Gift.png?d460e6"
+    },
+    "Classical-design Letter Opener": {
+      "title": "File:Classical-design Letter Opener Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Classical-design_Letter_Opener_Gift.png?ec3393"
+    },
+    "Cleanup Agent Gear Set C": {
+      "title": "File:Cleanup Agent Gear Set C Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cleanup_Agent_Gear_Set_C_Gift.png?a8a273"
+    },
+    "Clear Mirror, Calm Water": {
+      "title": "File:Clear Mirror, Calm Water Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Clear_Mirror%2C_Calm_Water_Gift.png?ac9209"
+    },
+    "Clockwork Spring": {
+      "title": "File:Clockwork Spring Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Clockwork_Spring_Gift.png?b8e56d"
+    },
+    "Cloudpattern Gourd Bottle": {
+      "title": "File:Cloudpattern Gourd Bottle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cloudpattern_Gourd_Bottle_Gift.png?141962"
+    },
+    "Coffee and Cranes": {
+      "title": "File:Coffee and Cranes Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Coffee_and_Cranes_Gift.png?241493"
+    },
+    "Combustion Gloves": {
+      "title": "File:Combustion Gloves Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Combustion_Gloves_Gift.png?443eda"
+    },
+    "Compression Bandage": {
+      "title": "File:Compression Bandage Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Compression_Bandage_Gift.png?fb9579"
+    },
+    "Contained Maggots": {
+      "title": "File:Contained Maggots Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Contained_Maggots_Gift.png?adea49"
+    },
+    "Contaminated Needle & Thread (MD)": {
+      "title": "File:Contaminated Needle & Thread Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Contaminated_Needle_%26_Thread_Gift.png?a056ce"
+    },
+    "Contempt of the Gaze of Contempt": {
+      "title": "File:Contempt of the Gaze of Contempt Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Contempt_of_the_Gaze_of_Contempt_Gift.png?533f8c"
+    },
+    "Coupled Oscillation": {
+      "title": "File:Coupled Oscillation Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Coupled_Oscillation_Gift.png?a093c6"
+    },
+    "Coveting Thorn": {
+      "title": "File:Coveting Thorn Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Coveting_Thorn_Gift.png?724505"
+    },
+    "Crown of Roses": {
+      "title": "File:Crown of Roses Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Crown_of_Roses_Gift.png?ed28f0"
+    },
+    "Crown of Thorns": {
+      "title": "File:Crown of Thorns Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Crown_of_Thorns_Gift.png?12bab2"
+    },
+    "Crushed Memory": {
+      "title": "File:Crushed Memory Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Crushed_Memory_Gift.png?356832"
+    },
+    "Crushed Wooden Manacle": {
+      "title": "File:Crushed Wooden Manacle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Crushed_Wooden_Manacle_Gift.png?6d2c9e"
+    },
+    "Crystallized Blood": {
+      "title": "File:Crystallized Blood Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Crystallized_Blood_Gift.png?c4a280"
+    },
+    "Cultivation": {
+      "title": "File:Cultivation Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cultivation_Gift.png?5a89e1"
+    },
+    "Cultivation: Cut, File, Carve, Polish": {
+      "title": "File:Cultivation Cut, File, Carve, Polish Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Cultivation_Cut%2C_File%2C_Carve%2C_Polish_Gift.png?1f10d2"
+    },
+    "Curriculum Vitae": {
+      "title": "File:Curriculum Vitae Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Curriculum_Vitae_Gift.png?d63af0"
+    },
+    "Dark Vestige": {
+      "title": "File:Dark Vestige Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Dark_Vestige_Gift.png?2aa21a"
+    },
+    "Darkflame Smoking Pipe": {
+      "title": "File:Darkflame Smoking Pipe Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Darkflame_Smoking_Pipe_Gift.png?8b404c"
+    },
+    "Deathseeker": {
+      "title": "File:Deathseeker Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Deathseeker_Gift.png?12337d"
+    },
+    "Decamillennial Hearthflame": {
+      "title": "File:Decamillennial Hearthflame Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Decamillennial_Hearthflame_Gift.png?2e9986"
+    },
+    "Decamillennial Stewpot": {
+      "title": "File:Decamillennial Stewpot Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Decamillennial_Stewpot_Gift.png?a3cecb"
+    },
+    "Deceptive Accord": {
+      "title": "File:Deceptive Accord Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Deceptive_Accord_Gift.png?575793"
+    },
+    "Desperado": {
+      "title": "File:Desperado Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Desperado_Gift.png?75a46f"
+    },
+    "Devil's Share": {
+      "title": "File:Devil's Share Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Devil%27s_Share_Gift.png?13a87e"
+    },
+    "Devotion": {
+      "title": "File:Devotion Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Devotion_Gift.png?933330"
+    },
+    "Devouring Cube (MD)": {
+      "title": "File:Devouring Cube Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Devouring_Cube_Gift.png?5194a3"
+    },
+    "Dimensional Perception Modifier": {
+      "title": "File:Dimensional Perception Modifier Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Dimensional_Perception_Modifier_Gift.png?f4454f"
+    },
+    "Dimensional Recycle Bin": {
+      "title": "File:Dimensional Recycle Bin Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Dimensional_Recycle_Bin_Gift.png?20661e"
+    },
+    "Discarded Dimensional Gauntlet": {
+      "title": "File:Discarded Dimensional Gauntlet Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Discarded_Dimensional_Gauntlet_Gift.png?9e23cf"
+    },
+    "Disk Fragment": {
+      "title": "File:Disk Fragment Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Disk_Fragment_Gift.png?3547c5"
+    },
+    "Distant Star": {
+      "title": "File:Distant Star Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Distant_Star_Gift.png?364ca6"
+    },
+    "Downpour": {
+      "title": "File:Downpour Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Downpour_Gift.png?9e39f9"
+    },
+    "Dreaming Electric Sheep": {
+      "title": "File:Dreaming Electric Sheep Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Dreaming_Electric_Sheep_Gift.png?128db1"
+    },
+    "Dry-to-the-Bone Breast (MD)": {
+      "title": "File:Dry-to-the-Bone Breast Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Dry-to-the-Bone_Breast_Gift.png?28c327"
+    },
+    "Dueling Manual Book 3": {
+      "title": "File:Dueling Manual Book 3 Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Dueling_Manual_Book_3_Gift.png?769a0f"
+    },
+    "Dust to Dust": {
+      "title": "File:Dust to Dust Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Dust_to_Dust_Gift.png?a0390f"
+    },
+    "E-Type Dimensional Dagger": {
+      "title": "File:E-Type Dimensional Dagger Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/E-Type_Dimensional_Dagger_Gift.png?76c2b8"
+    },
+    "ENTER: The B.B.": {
+      "title": "File:ENTER The B.B. Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/ENTER_The_B.B._Gift.png?c56ffe"
+    },
+    "Ebony Brooch (MD)": {
+      "title": "File:Ebony Brooch Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ebony_Brooch_Gift.png?8c40a6"
+    },
+    "Eclipse of Scarlet Moths": {
+      "title": "File:Eclipse of Scarlet Moths Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Eclipse_of_Scarlet_Moths_Gift.png?c16cf9"
+    },
+    "Economy Class Discount Voucher": {
+      "title": "File:Economy Class Discount Voucher Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Economy_Class_Discount_Voucher_Gift.png?c863b8"
+    },
+    "Eerie Effigy": {
+      "title": "File:Eerie Effigy Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Eerie_Effigy_Gift.png?d84fa4"
+    },
+    "Eldtree Snare": {
+      "title": "File:Eldtree Snare Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Eldtree_Snare_Gift.png?f1f6f0"
+    },
+    "Embers": {
+      "title": "File:Embers Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Embers_Gift.png?44a143"
+    },
+    "Emerald Elytra": {
+      "title": "File:Emerald Elytra Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Emerald_Elytra_Gift.png?f751a4"
+    },
+    "Emergency Investigator Badge": {
+      "title": "File:Emergency Investigator Badge Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Emergency_Investigator_Badge_Gift.png?502976"
+    },
+    "Employee Card": {
+      "title": "File:Employee Card Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Employee_Card_Gift.png?1218f2"
+    },
+    "Endorphin Kit": {
+      "title": "File:Endorphin Kit Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Endorphin_Kit_Gift.png?b869e5"
+    },
+    "Enh. Tattoos - The Middle": {
+      "title": "File:Enh. Tattoos - The Middle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Enh._Tattoos_-_The_Middle_Gift.png?34dba5"
+    },
+    "Enhancer Mk.4": {
+      "title": "File:Enhancer Mk.4 Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Enhancer_Mk.4_Gift.png?b835d5"
+    },
+    "Enrapturing Trance": {
+      "title": "File:Enrapturing Trance Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Enrapturing_Trance_Gift.png?3262dd"
+    },
+    "Entangled Fate": {
+      "title": "File:Entangled Fate Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Entangled_Fate_Gift.png?d6e194"
+    },
+    "Entanglement Override Sequencer": {
+      "title": "File:Entanglement Override Sequencer Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Entanglement_Override_Sequencer_Gift.png?891356"
+    },
+    "Epicenter": {
+      "title": "File:Epicenter Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Epicenter_Gift.png?a90591"
+    },
+    "Equalizer": {
+      "title": "File:Equalizer Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Equalizer_Gift.png?3710a5"
+    },
+    "Etched Clock Hands": {
+      "title": "File:Etched Clock Hands Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Etched_Clock_Hands_Gift.png?249ed9"
+    },
+    "Everlasting Chains of Bond": {
+      "title": "File:Everlasting Chains of Bond Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Everlasting_Chains_of_Bond_Gift.png?52ac48"
+    },
+    "Exquisite Artwork": {
+      "title": "File:Exquisite Artwork Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Exquisite_Artwork_Gift.png?dc883e"
+    },
+    "Faded Overcoat": {
+      "title": "File:Faded Overcoat Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Faded_Overcoat_Gift.png?9e44f0"
+    },
+    "Faded Watch Case": {
+      "title": "File:Faded Watch Case Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Faded_Watch_Case_Gift.png?18a9d7"
+    },
+    "Faint Vestige": {
+      "title": "File:Faint Vestige Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Faint_Vestige_Gift.png?96da1a"
+    },
+    "Faith": {
+      "title": "File:Faith Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Faith_Gift.png?839e85"
+    },
+    "False Halo": {
+      "title": "File:False Halo Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/False_Halo_Gift.png?b91563"
+    },
+    "Fiery Down": {
+      "title": "File:Fiery Down Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fiery_Down_Gift.png?2c4121"
+    },
+    "Filial Love": {
+      "title": "File:Filial Love Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Filial_Love_Gift.png?78e8e8"
+    },
+    "Finifugality": {
+      "title": "File:Finifugality Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Finifugality_Gift.png?7efef8"
+    },
+    "First-aid Kit": {
+      "title": "File:First-aid Kit Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/First-aid_Kit_Gift.png?cdbe9e"
+    },
+    "Flagroot Cane Sword": {
+      "title": "File:Flagroot Cane Sword Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Flagroot_Cane_Sword_Gift.png?d7a07c"
+    },
+    "Flower in the Mirror (MD)": {
+      "title": "File:Flower in the Mirror Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Flower_in_the_Mirror_Gift.png?debd1f"
+    },
+    "Fluorescent Lamp": {
+      "title": "File:Fluorescent Lamp Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fluorescent_Lamp_Gift.png?17c1b4"
+    },
+    "For You Who Love the City": {
+      "title": "File:For You Who Love the City Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/For_You_Who_Love_the_City_Gift.png?62a8eb"
+    },
+    "For the Capo": {
+      "title": "File:For the Capo Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/For_the_Capo_Gift.png?f179fb"
+    },
+    "Four-leaf Clover": {
+      "title": "File:Four-leaf Clover Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Four-leaf_Clover_Gift.png?6c05dd"
+    },
+    "Fractured Blade": {
+      "title": "File:Fractured Blade Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fractured_Blade_Gift.png?63a52c"
+    },
+    "Fragment of Allurement": {
+      "title": "File:Fragment of Allurement Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fragment_of_Allurement_Gift.png?2d1041"
+    },
+    "Fragment of Conceit": {
+      "title": "File:Fragment of Conceit Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fragment_of_Conceit_Gift.png?4ee3a7"
+    },
+    "Fragment of Decay": {
+      "title": "File:Fragment of Decay Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fragment_of_Decay_Gift.png?57e77d"
+    },
+    "Fragment of Desire": {
+      "title": "File:Fragment of Desire Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fragment_of_Desire_Gift.png?323b76"
+    },
+    "Fragment of Friction": {
+      "title": "File:Fragment of Friction Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fragment_of_Friction_Gift.png?8882e1"
+    },
+    "Fragment of Hellfire": {
+      "title": "File:Fragment of Hellfire Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fragment_of_Hellfire_Gift.png?1d5870"
+    },
+    "Fragment of Inertia": {
+      "title": "File:Fragment of Inertia Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Fragment_of_Inertia_Gift.png?c8ace0"
+    },
+    "Frozen Cries": {
+      "title": "File:Frozen Cries Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Frozen_Cries_Gift.png?b8992c"
+    },
+    "Gathering Skulls": {
+      "title": "File:Gathering Skulls Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Gathering_Skulls_Gift.png?8afc71"
+    },
+    "Gear Shrapnel": {
+      "title": "File:Gear Shrapnel Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Gear_Shrapnel_Gift.png?f1f2da"
+    },
+    "Gemstone Oscillator": {
+      "title": "File:Gemstone Oscillator Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Gemstone_Oscillator_Gift.png?905770"
+    },
+    "Gift": {
+      "title": "File:Gift Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Gift_Gift.png?26134a"
+    },
+    "Glimpse of Flames": {
+      "title": "File:Glimpse of Flames Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Glimpse_of_Flames_Gift.png?6d5255"
+    },
+    "Glyph of Glass Shards": {
+      "title": "File:Glyph of Glass Shards Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Glyph_of_Glass_Shards_Gift.png?bd9efd"
+    },
+    "Golden Hour": {
+      "title": "File:Golden Hour Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Golden_Hour_Gift.png?41ffae"
+    },
+    "Golden Urn": {
+      "title": "File:Golden Urn Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Golden_Urn_Gift.png?a9db80"
+    },
+    "Goldforged Compass": {
+      "title": "File:Goldforged Compass Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Goldforged_Compass_Gift.png?93d517"
+    },
+    "Grand Welcome": {
+      "title": "File:Grand Welcome Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Grand_Welcome_Gift.png?e01050"
+    },
+    "Grandeur": {
+      "title": "File:Grandeur Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Grandeur_Gift.png?7a64ea"
+    },
+    "Green Spirit": {
+      "title": "File:Green Spirit Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Green_Spirit_Gift.png?7672ef"
+    },
+    "Grey Coat": {
+      "title": "File:Grey Coat Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Grey_Coat_Gift.png?9586c8"
+    },
+    "Grimy Iron Stake": {
+      "title": "File:Grimy Iron Stake Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Grimy_Iron_Stake_Gift.png?e1622b"
+    },
+    "Guiding Gas Lamp": {
+      "title": "File:Guiding Gas Lamp Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Guiding_Gas_Lamp_Gift.png?758d9e"
+    },
+    "Handheld Mirror": {
+      "title": "File:Handheld Mirror Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Handheld_Mirror_Gift.png?3cf761"
+    },
+    "Hardblood Glaive": {
+      "title": "File:Hardblood Glaive Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hardblood_Glaive_Gift.png?dea586"
+    },
+    "Hardship": {
+      "title": "File:Hardship Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hardship_Gift.png?f208db"
+    },
+    "Hardwood Liquor Cup": {
+      "title": "File:Hardwood Liquor Cup Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hardwood_Liquor_Cup_Gift.png?304060"
+    },
+    "Harestride": {
+      "title": "File:Harestride Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Harestride_Gift.png?a4849f"
+    },
+    "Harmonics": {
+      "title": "File:Harmonics Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Harmonics_Gift.png?7c8e42"
+    },
+    "Harpoon Prosthetic Leg": {
+      "title": "File:Harpoon Prosthetic Leg Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Harpoon_Prosthetic_Leg_Gift.png?13cdeb"
+    },
+    "Haunted Shoes": {
+      "title": "File:Haunted Shoes Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Haunted_Shoes_Gift.png?8ff700"
+    },
+    "Headless Portrait": {
+      "title": "File:Headless Portrait Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Headless_Portrait_Gift.png?3739af"
+    },
+    "Hearts-powered Jewel": {
+      "title": "File:Hearts-powered Jewel Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hearts-powered_Jewel_Gift.png?1de5b5"
+    },
+    "Heishou Bolus - Mao": {
+      "title": "File:Heishou Bolus - Mao Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Heishou_Bolus_-_Mao_Gift.png?a16b47"
+    },
+    "Hellterfly’s Dream": {
+      "title": "File:Hellterfly’s Dream Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hellterfly%E2%80%99s_Dream_Gift.png?735213"
+    },
+    "Hemorrhagic Shock": {
+      "title": "File:Hemorrhagic Shock Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hemorrhagic_Shock_Gift.png?8236c0"
+    },
+    "High-risk Operational Gear": {
+      "title": "File:High-risk Operational Gear Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/High-risk_Operational_Gear_Gift.png?d65fb5"
+    },
+    "High-tensility Shoes": {
+      "title": "File:High-tensility Shoes Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/High-tensility_Shoes_Gift.png?f1e8ef"
+    },
+    "Hoarfrost Footprint": {
+      "title": "File:Hoarfrost Footprint Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hoarfrost_Footprint_Gift.png?d53669"
+    },
+    "Hollow Pride": {
+      "title": "File:Hollow Pride Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hollow_Pride_Gift.png?5bf0b9"
+    },
+    "Homeward": {
+      "title": "File:Homeward Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Homeward_Gift.png?e53f95"
+    },
+    "Hot ‘n Juicy Drumstick (MD)": {
+      "title": "File:Hot ‘n Juicy Drumstick Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Hot_%E2%80%98n_Juicy_Drumstick_Gift.png?d354cb"
+    },
+    "Huge Gift Sack": {
+      "title": "File:Huge Gift Sack Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Huge_Gift_Sack_Gift.png?70f21e"
+    },
+    "Illusory Hunt": {
+      "title": "File:Illusory Hunt Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Illusory_Hunt_Gift.png?77e4ff"
+    },
+    "Imitative Generator": {
+      "title": "File:Imitative Generator Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Imitative_Generator_Gift.png?f89899"
+    },
+    "Impending Wave": {
+      "title": "File:Impending Wave Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Impending_Wave_Gift.png?7568d1"
+    },
+    "Imperfect Eye of Precognition": {
+      "title": "File:Imperfect Eye of Precognition Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Imperfect_Eye_of_Precognition_Gift.png?afd051"
+    },
+    "Implicit Contract Renewal": {
+      "title": "File:Implicit Contract Renewal Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Implicit_Contract_Renewal_Gift.png?6e9014"
+    },
+    "Imposed Weight": {
+      "title": "File:Imposed Weight Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Imposed_Weight_Gift.png?cca46d"
+    },
+    "Insulator": {
+      "title": "File:Insulator Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Insulator_Gift.png?24996d"
+    },
+    "Interlinked Time": {
+      "title": "File:Interlinked Time Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Interlinked_Time_Gift.png?3f5ee6"
+    },
+    "Interlocked Cogs": {
+      "title": "File:Interlocked Cogs Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Interlocked_Cogs_Gift.png?fb37ea"
+    },
+    "Jolly Plushie": {
+      "title": "File:Jolly Plushie Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Jolly_Plushie_Gift.png?33406a"
+    },
+    "Kaleidoscope": {
+      "title": "File:Kaleidoscope Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Kaleidoscope_Gift.png?f614e6"
+    },
+    "Keenbranch": {
+      "title": "File:Keenbranch Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Keenbranch_Gift.png?439f0c"
+    },
+    "Kkomi's Mini-Gift": {
+      "title": "File:Kkomi's Mini-Gift Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Kkomi%27s_Mini-Gift_Gift.png?10cf18"
+    },
+    "La Manchaland All-day Pass (MD)": {
+      "title": "File:La Manchaland All-day Pass Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/La_Manchaland_All-day_Pass_Gift.png?2282a8"
+    },
+    "Late-bloomer’s Tattoo": {
+      "title": "File:Late-bloomer’s Tattoo Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Late-bloomer%27s_Tattoo_Gift.png?a377f4"
+    },
+    "Layered Bandages": {
+      "title": "File:Layered Bandages Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Layered_Bandages_Gift.png?8af904"
+    },
+    "Le Noir Mary Janes": {
+      "title": "File:Le Noir Mary Janes Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Le_Noir_Mary_Janes_GMS_Item.png?a16171"
+    },
+    "Leaked Enkephalin": {
+      "title": "File:Leaked Enkephalin Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Leaked_Enkephalin_Gift.png?f2c02d"
+    },
+    "Lightning Axe (MD)": {
+      "title": "File:Lightning Axe Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Lightning_Axe_Gift.png?cedf4c"
+    },
+    "Lightning Rod": {
+      "title": "File:Lightning Rod Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Lightning_Rod_Gift.png?24a2c0"
+    },
+    "Lithograph": {
+      "title": "File:Lithograph Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Lithograph_Gift.png?509731"
+    },
+    "Little and To-be-Naughty Plushie": {
+      "title": "File:Little and To-be-Naughty Plushie Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Little_and_To-be-Naughty_Plushie_Gift.png?ad268a"
+    },
+    "Lowest Star": {
+      "title": "File:Lowest Star Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Lowest_Star_Gift.png?84c19d"
+    },
+    "Lucky Pouch": {
+      "title": "File:Lucky Pouch Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Lucky_Pouch_Gift.png?3e73b1"
+    },
+    "Lunar Memory": {
+      "title": "File:Lunar Memory Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Lunar_Memory_Gift.png?2145ff"
+    },
+    "Lunar Vestige": {
+      "title": "File:Lunar Vestige Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Lunar_Vestige_Gift.png?b0abbd"
+    },
+    "Made-to-Order": {
+      "title": "File:Made-to-Order Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Made-to-Order_Gift.png?f387d0"
+    },
+    "Magical Girl's Lovely Gift": {
+      "title": "File:Magical Girl's Lovely Gift Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Magical_Girl%27s_Lovely_Gift_Gift.png?c65f59"
+    },
+    "Maison du Noir Slacks": {
+      "title": "File:Maison du Noir Slacks Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Maison_du_Noir_Slacks_GMS_Item.png?70ec36"
+    },
+    "Manor-shaped Music Box": {
+      "title": "File:Manor-shaped Music Box Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Manor-shaped_Music_Box_Gift.png?33841b"
+    },
+    "Mask of the Parade (MD)": {
+      "title": "File:Mask of the Parade Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Mask_of_the_Parade_Gift.png?b63c81"
+    },
+    "Material Interference Force Field": {
+      "title": "File:Material Interference Force Field Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Material_Interference_Force_Field_Gift.png?dd7da3"
+    },
+    "Meat Tenderizer": {
+      "title": "File:Meat Tenderizer Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Meat_Tenderizer_Gift.png?25f040"
+    },
+    "Melted Eyeball": {
+      "title": "File:Melted Eyeball Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Melted_Eyeball_Gift.png?48890f"
+    },
+    "Melted Paraffin": {
+      "title": "File:Melted Paraffin Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Melted_Paraffin_Gift.png?36c262"
+    },
+    "Melted Spring": {
+      "title": "File:Melted Spring Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Melted_Spring_Gift.png?4b2cf6"
+    },
+    "Mental Corruption Boosting Gas": {
+      "title": "File:Mental Corruption Boosting Gas Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Mental_Corruption_Boosting_Gas_Gift.png?1f737a"
+    },
+    "Metal Construct": {
+      "title": "File:Metal Construct Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Metal_Construct_Gift.png?2501ee"
+    },
+    "Metronome": {
+      "title": "File:Metronome Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Metronome_Gift.png?1b703f"
+    },
+    "Microprecision Time Accelerator": {
+      "title": "File:Microprecision Time Accelerator Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Microprecision_Time_Accelerator_Gift.png?75eb6f"
+    },
+    "Mid-range K Corp. Ampule": {
+      "title": "File:Mid-range K Corp. Ampule Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Mid-range_K_Corp._Ampule_Gift.png?5865cf"
+    },
+    "Midwinter Nightmare": {
+      "title": "File:Midwinter Nightmare Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Midwinter_Nightmare_Gift.png?bc045d"
+    },
+    "Milepost of Survival": {
+      "title": "File:Milepost of Survival Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Milepost_of_Survival_Gift.png?8d48d0"
+    },
+    "Millarca": {
+      "title": "File:Millarca Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Millarca_Gift.png?75e257"
+    },
+    "Miniature Ferris Wheel": {
+      "title": "File:Miniature Ferris Wheel Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Miniature_Ferris_Wheel_Gift.png?deecda"
+    },
+    "Miniature Telepole": {
+      "title": "File:Miniature Telepole Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Miniature_Telepole_Gift.png?8848bb"
+    },
+    "Mirror Tactile Synaesthesia": {
+      "title": "File:Mirror Tactile Synaesthesia Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Mirror_Tactile_Synaesthesia_Gift.png?47693a"
+    },
+    "Misaligned Transistor": {
+      "title": "File:Misaligned Transistor Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Misaligned_Transistor_Gift.png?d4cf4c"
+    },
+    "Modified Extraction : AEDD": {
+      "title": "File:Modified Extraction AEDD Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Modified_Extraction_AEDD_Gift.png?e64d1a"
+    },
+    "Moment of Sentencing": {
+      "title": "File:Moment of Sentencing Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Moment_of_Sentencing_Gift.png?17f141"
+    },
+    "Moon in the Water (MD)": {
+      "title": "File:Moon in the Water Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Moon_in_the_Water_Gift.png?67074a"
+    },
+    "Moonmirror Wine Cup": {
+      "title": "File:Moonmirror Wine Cup Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Moonmirror_Wine_Cup_Gift.png?dfeec1"
+    },
+    "N Corp. Service des Clous Briefcase": {
+      "title": "File:N Corp. Service des Clous Briefcase Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/N_Corp._Service_des_Clous_Briefcase_Gift.png?26eb6b"
+    },
+    "Nagel und Hammer Scriptures (MD)": {
+      "title": "File:Nagel und Hammer Scriptures 2 Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Nagel_und_Hammer_Scriptures_2_Gift.png?697ee5"
+    },
+    "Nail and Hammer": {
+      "title": "File:Nail and Hammer Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Nail_and_Hammer_Gift.png?592129"
+    },
+    "Nebulizer": {
+      "title": "File:Nebulizer Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Nebulizer_Gift.png?96a482"
+    },
+    "New Release Pamphlet": {
+      "title": "File:New Release Pamphlet Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/New_Release_Pamphlet_Gift.png?c59fc7"
+    },
+    "Nightvision Goggles": {
+      "title": "File:Nightvision Goggles Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Nightvision_Goggles_Gift.png?d7786f"
+    },
+    "Nixie Divergence": {
+      "title": "File:Nixie Divergence Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Nixie_Divergence_Gift.png?6d084b"
+    },
+    "Non-disclosure Agreement": {
+      "title": "File:Non-disclosure Agreement Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Non-disclosure_Agreement_Gift.png?8120bb"
+    },
+    "Ohra Bond": {
+      "title": "File:Ohra Bond Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ohra_Bond_Gift.png?447b66"
+    },
+    "Oil-gunked Spanner": {
+      "title": "File:Oil-gunked Spanner Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Oil-gunked_Spanner_Gift.png?6114e0"
+    },
+    "Old Dopo Robe (MD)": {
+      "title": "File:Old Dopo Robe Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Old_Dopo_Robe_Gift.png?a2b96c"
+    },
+    "Old Wooden Doll": {
+      "title": "File:Old Wooden Doll Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Old_Wooden_Doll_Gift.png?c066f6"
+    },
+    "Omni-tool": {
+      "title": "File:Omni-tool Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Omni-tool_Gift.png?cd439f"
+    },
+    "Omnivibro-octovecti-bell": {
+      "title": "File:Omnivibro-octovecti-bell Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Omnivibro-octovecti-bell_Gift.png?7d96c6"
+    },
+    "Once, A Blessing": {
+      "title": "File:Once, A Blessing Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Once%2C_A_Blessing_Gift.png?cb4950"
+    },
+    "One with the Blade": {
+      "title": "File:One with the Blade Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/One_with_the_Blade_Gift.png?47f6e3"
+    },
+    "Operation Authorization Card": {
+      "title": "File:Operation Authorization Card Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Operation_Authorization_Card_Gift.png?fbd0dd"
+    },
+    "Oracle": {
+      "title": "File:Oracle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Oracle_Gift.png?da29f7"
+    },
+    "Ornamental Horseshoe": {
+      "title": "File:Ornamental Horseshoe Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ornamental_Horseshoe_Gift.png?60c61e"
+    },
+    "Oscillating Bracelet": {
+      "title": "File:Oscillating Bracelet Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Oscillating_Bracelet_Gift.png?b3765d"
+    },
+    "Out-of-style Rouge Clothing": {
+      "title": "File:Out-of-style Rouge Clothing Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Out-of-style_Rouge_Clothing_GMS_Item.png?15e8c7"
+    },
+    "Overcharged Battery": {
+      "title": "File:Overcharged Battery Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Overcharged_Battery_Gift.png?3d0aaa"
+    },
+    "Overused Whetstone": {
+      "title": "File:Overused Whetstone Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Overused_Whetstone_Gift.png?8c97c8"
+    },
+    "Packaging Box": {
+      "title": "File:Packaging Box Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Packaging_Box_Gift.png?378aad"
+    },
+    "Packaging Ribbon": {
+      "title": "File:Packaging Ribbon Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Packaging_Ribbon_Gift.png?a1b904"
+    },
+    "Pain of Stifled Rage": {
+      "title": "File:Pain of Stifled Rage Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pain_of_Stifled_Rage_Gift.png?dcfccb"
+    },
+    "Painkiller": {
+      "title": "File:Painkiller Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Painkiller_Gift.png?8423ba"
+    },
+    "Patrolling Flashlight": {
+      "title": "File:Patrolling Flashlight Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Patrolling_Flashlight_Gift.png?1c88c5"
+    },
+    "Pendant of Nostalgia": {
+      "title": "File:Pendant of Nostalgia Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pendant_of_Nostalgia_Gift.png?47ae6d"
+    },
+    "Perpetual Generator Servos": {
+      "title": "File:Perpetual Generator Servos Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Perpetual_Generator_Servos_Gift.png?1abef6"
+    },
+    "Perversion": {
+      "title": "File:Perversion Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Perversion_Gift.png?83ed1d"
+    },
+    "Phantom Pain": {
+      "title": "File:Phantom Pain Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Phantom_Pain_Gift.png?1fbaa5"
+    },
+    "Phlebotomy Pack": {
+      "title": "File:Phlebotomy Pack Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Phlebotomy_Pack_Gift.png?4fb3b5"
+    },
+    "Piece of Relationship": {
+      "title": "File:Piece of Relationship Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Piece_of_Relationship_Gift.png?2714b5"
+    },
+    "Pink Bouquet": {
+      "title": "File:Pink Bouquet Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pink_Bouquet_Gift.png?43350d"
+    },
+    "Pink Petals": {
+      "title": "File:Pink Petals Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pink_Petals_Gift.png?f33dc8"
+    },
+    "Pinpoint Logic Circuit": {
+      "title": "File:Pinpoint Logic Circuit Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pinpoint_Logic_Circuit_Gift.png?c3eaf5"
+    },
+    "Plume of Proof": {
+      "title": "File:Plume of Proof Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Plume_of_Proof_Gift.png?eecef9"
+    },
+    "Pocket Flashcards": {
+      "title": "File:Pocket Flashcards Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pocket_Flashcards_Gift.png?d69a80"
+    },
+    "Pocket Watch : Type E": {
+      "title": "File:Pocket Watch - Type E Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pocket_Watch_-_Type_E_Gift.png?3fa19a"
+    },
+    "Pocket Watch : Type L": {
+      "title": "File:Pocket Watch - Type L Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pocket_Watch_-_Type_L_Gift.png?74005f"
+    },
+    "Pocket Watch : Type P": {
+      "title": "File:Pocket Watch - Type P Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pocket_Watch_-_Type_P_Gift.png?692cfb"
+    },
+    "Pocket Watch : Type Y": {
+      "title": "File:Pocket Watch - Type Y Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pocket_Watch_-_Type_Y_Gift.png?a6cb7c"
+    },
+    "Polarization": {
+      "title": "File:Polarization Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Polarization_Gift.png?8113dc"
+    },
+    "Pom-pom Hat": {
+      "title": "File:Pom-pom Hat Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pom-pom_Hat_Gift.png?36be6f"
+    },
+    "Portable Barrier Battery": {
+      "title": "File:Portable Barrier Battery Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Portable_Barrier_Battery_Gift.png?7dfdb0"
+    },
+    "Portable Battery Socket": {
+      "title": "File:Portable Battery Socket Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Portable_Battery_Socket_Gift.png?a8aa41"
+    },
+    "Potentialities": {
+      "title": "File:Potentialities Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Potentialities_Gift.png?c4fd19"
+    },
+    "Pre-order Discount": {
+      "title": "File:Pre-order Discount Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pre-order_Discount_Gift.png?fc6072"
+    },
+    "Prejudice": {
+      "title": "File:Prejudice Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Prejudice_Gift.png?a63cd0"
+    },
+    "Prepaid Time Receipt": {
+      "title": "File:Prepaid Time Receipt Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Prepaid_Time_Receipt_Gift.png?8ec926"
+    },
+    "Prestige Card": {
+      "title": "File:Prestige Card Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Prestige_Card_Gift.png?5de1a6"
+    },
+    "Pride of the Knight": {
+      "title": "File:Pride of the Knight Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pride_of_the_Knight_Gift.png?df8aed"
+    },
+    "Prosthetic Joint Servos": {
+      "title": "File:Prosthetic Joint Servos Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Prosthetic_Joint_Servos_Gift.png?7963dd"
+    },
+    "Providence of the Prescript": {
+      "title": "File:Providence of the Prescript Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Providence_of_the_Prescript_Gift.png?fcd293"
+    },
+    "Punctured Memory": {
+      "title": "File:Punctured Memory Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Punctured_Memory_Gift.png?fab686"
+    },
+    "Pure-white Canvas": {
+      "title": "File:Pure-white Canvas Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Pure-white_Canvas_Gift.png?e0bc43"
+    },
+    "Purloined Flame": {
+      "title": "File:Purloined Flame Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Purloined_Flame_Gift.png?77f40a"
+    },
+    "Ragged Bamboo Hat (MD)": {
+      "title": "File:Ragged Bamboo Hat Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ragged_Bamboo_Hat_Gift.png?317006"
+    },
+    "Ragged Umbrella": {
+      "title": "File:Ragged Umbrella Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ragged_Umbrella_Gift.png?b21f1e"
+    },
+    "Rags": {
+      "title": "File:Rags Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rags_Gift.png?433caf"
+    },
+    "Raincloud": {
+      "title": "File:Raincloud Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Raincloud_Gift.png?8b0957"
+    },
+    "Re-ignition Plug": {
+      "title": "File:Re-ignition Plug Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Re-ignition_Plug_Gift.png?6235f2"
+    },
+    "Rebate Token": {
+      "title": "File:Rebate Token Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rebate_Token_Gift.png?34ac9f"
+    },
+    "Recollection of a Certain Day": {
+      "title": "File:Recollection of a Certain Day Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Recollection_of_a_Certain_Day_Gift.png?6b2665"
+    },
+    "Record Logs of That Day": {
+      "title": "File:Record Logs of That Day Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Record_Logs_of_That_Day_Gift.png?41a686"
+    },
+    "Red Cloth that Closes the Heart": {
+      "title": "File:Red Cloth that Closes the Heart Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Red_Cloth_that_Closes_the_Heart_Gift.png?6a4f11"
+    },
+    "Red Necktie": {
+      "title": "File:Red Necktie Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Red_Necktie_Gift.png?f4380a"
+    },
+    "Red Order": {
+      "title": "File:Red Order Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Red_Order_Gift.png?d9388f"
+    },
+    "Red Tassel (MD)": {
+      "title": "File:Red Tassel Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Red_Tassel_Gift.png?575882"
+    },
+    "Red-stained Gossypium": {
+      "title": "File:Red-stained Gossypium Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Red-stained_Gossypium_Gift.png?8c925a"
+    },
+    "Refraction Glass Pod": {
+      "title": "File:Refraction Glass Pod Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Refraction_Glass_Pod_Gift.png?7c70f4"
+    },
+    "Regular Operational Gear": {
+      "title": "File:Regular Operational Gear Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Regular_Operational_Gear_Gift.png?e46027"
+    },
+    "Reminiscence": {
+      "title": "File:Reminiscence Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Reminiscence_Gift.png?a55113"
+    },
+    "Renewed Merch": {
+      "title": "File:Renewed Merch Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Renewed_Merch_Gift.png?9bdcee"
+    },
+    "Resolution": {
+      "title": "File:Resolution Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Resolution_Gift.png?29a2b9"
+    },
+    "Respite": {
+      "title": "File:Respite Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Respite_Gift.png?4cf825"
+    },
+    "Resplendence": {
+      "title": "File:Resplendence Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Resplendence_Gift.png?f02905"
+    },
+    "Rest": {
+      "title": "File:Rest Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rest_Gift.png?cb9fce"
+    },
+    "Reverberation": {
+      "title": "File:Reverberation Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Reverberation_Gift.png?d26f76"
+    },
+    "Role Model": {
+      "title": "File:Role Model Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Role_Model_Gift.png?dd019e"
+    },
+    "Royal Jelly Perfume": {
+      "title": "File:Royal Jelly Perfume Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Royal_Jelly_Perfume_Gift.png?422d41"
+    },
+    "Ruin": {
+      "title": "File:Ruin Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ruin_Gift.png?a6a750"
+    },
+    "Rules of the Middle": {
+      "title": "File:Rules of the Middle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rules_of_the_Middle_Gift.png?24791c"
+    },
+    "Ruptured Blood Sac": {
+      "title": "File:Ruptured Blood Sac Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Ruptured_Blood_Sac_Gift.png?75d5bd"
+    },
+    "Rusted Clock Hands": {
+      "title": "File:Rusted Clock Hands Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rusted_Clock_Hands_Gift.png?7de54d"
+    },
+    "Rusted Cutting Knife": {
+      "title": "File:Rusted Cutting Knife Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rusted_Cutting_Knife_Gift.png?8dc171"
+    },
+    "Rusted Hilt (MD)": {
+      "title": "File:Rusted Hilt Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rusted_Hilt_Gift.png?69034f"
+    },
+    "Rusted Muzzle": {
+      "title": "File:Rusted Muzzle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rusted_Muzzle_Gift.png?ece50a"
+    },
+    "Rusty Commemorative Coin": {
+      "title": "File:Rusty Commemorative Coin Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Rusty_Commemorative_Coin_Gift.png?11fc08"
+    },
+    "Sad Plushie": {
+      "title": "File:Sad Plushie Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sad_Plushie_Gift.png?1a3f54"
+    },
+    "Sanguine Fragrance Descends": {
+      "title": "File:Sanguine Fragrance Descends Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sanguine_Fragrance_Descends_Gift.png?4f7541"
+    },
+    "Scalpel": {
+      "title": "File:Scalpel Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Scalpel_Gift.png?c2537e"
+    },
+    "Sea Terror Jerky": {
+      "title": "File:Sea Terror Jerky Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sea_Terror_Jerky_Gift.png?f64cc9"
+    },
+    "Sea Terror Notes": {
+      "title": "File:Sea Terror Notes Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sea_Terror_Notes_Gift.png?d4b07c"
+    },
+    "Searing Brass": {
+      "title": "File:Searing Brass Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Searing_Brass_Gift.png?a6bd85"
+    },
+    "Searing Hammer": {
+      "title": "File:Searing Hammer Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Searing_Hammer_Gift.png?8c7f96"
+    },
+    "Secret Cookbook": {
+      "title": "File:Secret Cookbook Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Secret_Cookbook_Gift.png?3f1cb5"
+    },
+    "Shadow Bamboo Hat": {
+      "title": "File:Shadow Bamboo Hat Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Shadow_Bamboo_Hat_Gift.png?3437d1"
+    },
+    "Shadow Monster": {
+      "title": "File:Shadow Monster Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Shadow_Monster_Gift.png?d4f87d"
+    },
+    "Shadowlurking": {
+      "title": "File:Shadowlurking Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Shadowlurking_Gift.png?44e8ce"
+    },
+    "Shaoxing Wine": {
+      "title": "File:Shaoxing Wine Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Shaoxing_Wine_Gift.png?51942a"
+    },
+    "Shard of Apocalypse": {
+      "title": "File:Shard of Apocalypse Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Shard_of_Apocalypse_Gift.png?779c03"
+    },
+    "Sharp Needle & Thread (MD)": {
+      "title": "File:Sharp Needle & Thread Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sharp_Needle_%26_Thread_Gift.png?e128ee"
+    },
+    "Shatterbound Cannon": {
+      "title": "File:Shatterbound Cannon Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Shatterbound_Cannon_Gift.png?e424cd"
+    },
+    "Short Cane Sword": {
+      "title": "File:Short Cane Sword Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Short_Cane_Sword_Gift.png?785704"
+    },
+    "Silver Key Bundle": {
+      "title": "File:Silver Key Bundle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Silver_Key_Bundle_Gift.png?be4538"
+    },
+    "Silver Watch Case": {
+      "title": "File:Silver Watch Case Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Silver_Watch_Case_Gift.png?b80964"
+    },
+    "Skeletal Crumbs": {
+      "title": "File:Skeletal Crumbs Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Skeletal_Crumbs_Gift.png?8266b2"
+    },
+    "Smokes and Wires": {
+      "title": "File:Smokes and Wires Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Smokes_and_Wires_Gift.png?70808d"
+    },
+    "Smoking Gunpowder": {
+      "title": "File:Smoking Gunpowder Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Smoking_Gunpowder_Gift.png?19c902"
+    },
+    "Snake Slough": {
+      "title": "File:Snake Slough Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Snake_Slough_Gift.png?d1c06c"
+    },
+    "Snuffed Candlestick": {
+      "title": "File:Snuffed Candlestick Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Snuffed_Candlestick_Gift.png?cc1367"
+    },
+    "Snuffed Lantern": {
+      "title": "File:Snuffed Lantern Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Snuffed_Lantern_Gift.png?565859"
+    },
+    "Soda Pop": {
+      "title": "File:Soda Pop Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Soda_Pop_GMS_Item.png?9eaa72"
+    },
+    "Someone's Azure Blade": {
+      "title": "File:Someone's Azure Blade Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Someone%27s_Azure_Blade_Gift.png?a8fc61"
+    },
+    "Someone's Device": {
+      "title": "File:Someone's Device Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Someone%27s_Device_Gift.png?e001b5"
+    },
+    "Someone's Dropped Employee Card": {
+      "title": "File:Someone's Dropped Employee Card Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Someone%27s_Dropped_Employee_Card_Gift.png?2e0ded"
+    },
+    "Soothe the Dead": {
+      "title": "File:Soothe the Dead Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Soothe_the_Dead_Gift.png?df5609"
+    },
+    "Sorrowful Exhale": {
+      "title": "File:Sorrowful Exhale Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sorrowful_Exhale_Gift.png?9ab2d0"
+    },
+    "Sour Liquor Aroma": {
+      "title": "File:Sour Liquor Aroma Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sour_Liquor_Aroma_Gift.png?243011"
+    },
+    "Special Catalogue": {
+      "title": "File:Special Catalogue Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Special_Catalogue_Gift.png?d71f4a"
+    },
+    "Special Contract": {
+      "title": "File:Special Contract Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Special_Contract_Gift.png?f67a1a"
+    },
+    "Spent Use, Forming Hate": {
+      "title": "File:Spent Use, Forming Hate Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Spent_Use%2C_Forming_Hate_Gift.png?c3f3cd"
+    },
+    "Spicebush Branch": {
+      "title": "File:Spicebush Branch Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Spicebush_Branch_Gift.png?8235a2"
+    },
+    "Spicebush, Glasses, and Mailed Letter": {
+      "title": "File:Spicebush, Glasses, and Mailed Letter Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Spicebush%2C_Glasses%2C_and_Mailed_Letter_Gift.png?8b53e9"
+    },
+    "Spiderweb Entangled in Red": {
+      "title": "File:Spiderweb Entangled in Red Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Spiderweb_Entangled_in_Red_Gift.png?e85b1c"
+    },
+    "Spiked Combat Boots": {
+      "title": "File:Spiked Combat Boots Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Spiked_Combat_Boots_Gift.png?c8bf15"
+    },
+    "Squalidity": {
+      "title": "File:Squalidity Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Squalidity_Gift.png?fd76b7"
+    },
+    "Standard-duty Battery": {
+      "title": "File:Standard-duty Battery Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Standard-duty_Battery_Gift.png?e273e0"
+    },
+    "Staticky Two-way Radio": {
+      "title": "File:Staticky Two-way Radio Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Staticky_Two-way_Radio_Gift.png?e604dc"
+    },
+    "Sticky Muck": {
+      "title": "File:Sticky Muck Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sticky_Muck_Gift.png?e1f2ff"
+    },
+    "Still-warm Coffee": {
+      "title": "File:Still-warm Coffee Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Still-warm_Coffee_Gift.png?1f3810"
+    },
+    "Stolen Fixer Magazine": {
+      "title": "File:Stolen Fixer Magazine Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Stolen_Fixer_Magazine_Gift.png?7ff738"
+    },
+    "Stone Tomb": {
+      "title": "File:Stone Tomb Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Stone_Tomb_Gift.png?401672"
+    },
+    "Straight Pin of the King of Needleworks": {
+      "title": "File:Straight Pin of the King of Needleworks Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Straight_Pin_of_the_King_of_Needleworks_GMS_Item.png?1525c7"
+    },
+    "Strange Glyph Inscriptions": {
+      "title": "File:Strange Glyph Inscriptions Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Strange_Glyph_Inscriptions_Gift.png?e5ea09"
+    },
+    "Strange Glyph Talisman": {
+      "title": "File:Strange Glyph Talisman Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Strange_Glyph_Talisman_Gift.png?f1f2c0"
+    },
+    "Sublimity (MD)": {
+      "title": "File:Sublimity Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sublimity_Gift.png?8cf293"
+    },
+    "Sundered Memory": {
+      "title": "File:Sundered Memory Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sundered_Memory_Gift.png?c95039"
+    },
+    "Sunshower": {
+      "title": "File:Sunshower Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sunshower_Gift.png?7c3fc5"
+    },
+    "Surging Globe": {
+      "title": "File:Surging Globe Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Surging_Globe_Gift.png?872d07"
+    },
+    "Swarmcloud": {
+      "title": "File:Swarmcloud Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Swarmcloud_Gift.png?6cd2e8"
+    },
+    "Swift Command": {
+      "title": "File:Swift Command Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Swift_Command_Gift.png?bc7b5f"
+    },
+    "Swishing Fuel Tank": {
+      "title": "File:Swishing Fuel Tank Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Swishing_Fuel_Tank_Gift.png?fe0a58"
+    },
+    "Sword Laced with Grief": {
+      "title": "File:Sword Laced with Grief Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sword_Laced_with_Grief_Gift.png?2a9d8c"
+    },
+    "Sword Sharpened with Tears": {
+      "title": "File:Sword Sharpened with Tears Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Sword_Sharpened_with_Tears_Gift.png?4b2a9d"
+    },
+    "T-1 Perpetual Motion Machine": {
+      "title": "File:T-1 Perpetual Motion Machine Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/T-1_Perpetual_Motion_Machine_Gift.png?46b68f"
+    },
+    "T-1B Octagonal Bolt": {
+      "title": "File:T-1B Octagonal Bolt Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/T-1B_Octagonal_Bolt_Gift.png?7f1e95"
+    },
+    "T-5 Perpetual Motion Machine": {
+      "title": "File:T-5 Perpetual Motion Machine Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/T-5_Perpetual_Motion_Machine_Gift.png?e64a7a"
+    },
+    "Tailor's Scissors": {
+      "title": "File:Tailor's Scissors Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Tailor%27s_Scissors_Gift.png?c07c14"
+    },
+    "Talisman Bundle": {
+      "title": "File:Talisman Bundle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Talisman_Bundle_Gift.png?a999ba"
+    },
+    "Tangled Bones": {
+      "title": "File:Tangled Bones Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Tangled_Bones_Gift.png?e092d4"
+    },
+    "Tangled Bundle": {
+      "title": "File:Tangled Bundle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Tangled_Bundle_Gift.png?437004"
+    },
+    "Tango Marinade (MD)": {
+      "title": "File:Tango Marinade Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Tango_Marinade_Gift.png?b314a8"
+    },
+    "Tarnished Gauntlet": {
+      "title": "File:Tarnished Gauntlet Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Tarnished_Gauntlet_Gift.png?8c0dbe"
+    },
+    "Temporal Bridle": {
+      "title": "File:Temporal Bridle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Temporal_Bridle_Gift.png?28f08e"
+    },
+    "Tenacity Bolus (MD)": {
+      "title": "File:Tenacity Bolus Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Tenacity_Bolus_Gift.png?d5decb"
+    },
+    "The Abandoned Oracle": {
+      "title": "File:The Abandoned Oracle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Abandoned_Oracle_Gift.png?89bb7b"
+    },
+    "The Book of Vengeance": {
+      "title": "File:The Book of Vengeance Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Book_of_Vengeance_Gift.png?f8fa6a"
+    },
+    "The Book of Vengeance: Annex": {
+      "title": "File:The Book of Vengeance - Annex Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Book_of_Vengeance_-_Annex_Gift.png?7d26ae"
+    },
+    "The Book of the Homeland Swordplay [本國劍譜]": {
+      "title": "File:The Book of the Homeland Swordplay -本國劍譜- Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Book_of_the_Homeland_Swordplay_-%E6%9C%AC%E5%9C%8B%E5%8A%8D%E8%AD%9C-_Gift.png?f9aa84"
+    },
+    "The End of all Evil": {
+      "title": "File:The End of all Evil Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_End_of_all_Evil_Gift.png?4af9a7"
+    },
+    "The Family's Resentment": {
+      "title": "File:The Family's Resentment Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Family%27s_Resentment_Gift.png?5cdebf"
+    },
+    "The Measure of Frost": {
+      "title": "File:The Measure of Frost Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Measure_of_Frost_Gift.png?64c3cc"
+    },
+    "The Middle Styled Knuckle-dusters": {
+      "title": "File:The Middle Styled Knuckle-dusters Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Middle_Styled_Knuckle-dusters_Gift.png?9c38c4"
+    },
+    "The Spider's Thread": {
+      "title": "File:The Spider's Thread Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Spider%27s_Thread_Gift.png?5d152d"
+    },
+    "The Unchosen": {
+      "title": "File:The Unchosen Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/The_Unchosen_Gift.png?1b457a"
+    },
+    "Thermal Weapon": {
+      "title": "File:Thermal Weapon Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Thermal_Weapon_Gift.png?8e09d6"
+    },
+    "Thorny Path": {
+      "title": "File:Thorny Path Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Thorny_Path_Gift.png?285120"
+    },
+    "Thorny Rope Cuffs": {
+      "title": "File:Thorny Rope Cuffs Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Thorny_Rope_Cuffs_Gift.png?4c0098"
+    },
+    "Thrill": {
+      "title": "File:Thrill Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Thrill_Gift.png?e8ba38"
+    },
+    "Thunderbranch": {
+      "title": "File:Thunderbranch Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Thunderbranch_Gift.png?3d9c98"
+    },
+    "Today’s Expression": {
+      "title": "File:Today’s Expression Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Today%27s_Expression_Gift.png?4ba276"
+    },
+    "Token of Victory (MD)": {
+      "title": "File:Token of Victory Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Token_of_Victory_Gift.png?4be927"
+    },
+    "Tomorrow’s Fortune": {
+      "title": "File:Tomorrow’s Fortune Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Tomorrow%E2%80%99s_Fortune_Gift.png?882259"
+    },
+    "Torn Bandolier": {
+      "title": "File:Torn Bandolier Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Torn_Bandolier_Gift.png?e681ec"
+    },
+    "Torn Hems": {
+      "title": "File:Torn Hems Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Torn_Hems_Gift.png?dd65e6"
+    },
+    "Town-protecting Harpoon": {
+      "title": "File:Town-protecting Harpoon Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Town-protecting_Harpoon_Gift.png?5a16b5"
+    },
+    "Trash Crab Brain Wine": {
+      "title": "File:Trash Crab Brain Wine Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Trash_Crab_Brain_Wine_Gift.png?8b1ed5"
+    },
+    "Trauma Shield": {
+      "title": "File:Trauma Shield Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Trauma_Shield_Gift.png?515244"
+    },
+    "Trial Extraction : A.B.S": {
+      "title": "File:Trial Extraction A.B.S Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Trial_Extraction_A.B.S_Gift.png?46fd58"
+    },
+    "Trial Extraction : Lantern": {
+      "title": "File:Trial Extraction Lantern Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Trial_Extraction_Lantern_Gift.png?10fcba"
+    },
+    "Trial Plan Guide": {
+      "title": "File:Trial Plan Guide Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Trial_Plan_Guide_Gift.png?cd35b1"
+    },
+    "Tributary Cigar": {
+      "title": "File:Tributary Cigar Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Tributary_Cigar_Gift.png?e137dc"
+    },
+    "Twigs": {
+      "title": "File:Twigs Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Twigs_Gift.png?fe93f8"
+    },
+    "Twinkling Scrap": {
+      "title": "File:Twinkling Scrap Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Twinkling_Scrap_Gift.png?e1c2be"
+    },
+    "Twinkling Vestige": {
+      "title": "File:Twinkling Vestige Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Twinkling_Vestige_Gift.png?aa5f8d"
+    },
+    "UPS System": {
+      "title": "File:UPS System Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/UPS_System_Gift.png?208440"
+    },
+    "Unadorned Sword-guard": {
+      "title": "File:Unadorned Sword-guard Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Unadorned_Sword-guard_Gift.png?253f26"
+    },
+    "Unbending (MD)": {
+      "title": "File:Unbending Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Unbending_Gift.png?fb3d3d"
+    },
+    "Uncapped Defibrilator": {
+      "title": "File:Uncapped Defibrilator Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Uncapped_Defibrilator_Gift.png?caa75e"
+    },
+    "Unhatched Embers": {
+      "title": "File:Unhatched Embers Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Unhatched_Embers_Gift.png?eede05"
+    },
+    "Uniform - Liu Assoc.": {
+      "title": "File:Uniform - Liu Assoc. Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Uniform_-_Liu_Assoc._Gift.png?e52c48"
+    },
+    "Universal Instinct": {
+      "title": "File:Universal Instinct Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Universal_Instinct_Gift.png?54a529"
+    },
+    "Universal Skeleton": {
+      "title": "File:Universal Skeleton Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Universal_Skeleton_Gift.png?8a2155"
+    },
+    "Unmailed Letter": {
+      "title": "File:Unmailed Letter Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Unmailed_Letter_Gift.png?aa0db2"
+    },
+    "Unoccupied Birdcage": {
+      "title": "File:Unoccupied Birdcage Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Unoccupied_Birdcage_Gift.png?23e2a9"
+    },
+    "Value Disposal": {
+      "title": "File:Value Disposal Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Value_Disposal_Gift.png?226abf"
+    },
+    "Venomous Skin": {
+      "title": "File:Venomous Skin Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Venomous_Skin_Gift.png?c899c5"
+    },
+    "Vestiges of the King": {
+      "title": "File:Vestiges of the King Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Vestiges_of_the_King_Gift.png?6a6c63"
+    },
+    "Virtue - Ren (仁)": {
+      "title": "File:Virtue - Ren (仁) Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Virtue_-_Ren_%28%E4%BB%81%29_Gift.png?31cc82"
+    },
+    "Virtue - Yong (勇)": {
+      "title": "File:Virtue - Yong (勇) Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Virtue_-_Yong_%28%E5%8B%87%29_Gift.png?d05075"
+    },
+    "Virtue - Zhi (智)": {
+      "title": "File:Virtue - Zhi (智) Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Virtue_-_Zhi_%28%E6%99%BA%29_Gift.png?6e4772"
+    },
+    "Voodoo Doll": {
+      "title": "File:Voodoo Doll Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Voodoo_Doll_Gift.png?2d7fbb"
+    },
+    "Voracious Hammer": {
+      "title": "File:Voracious Hammer Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Voracious_Hammer_Gift.png?39e470"
+    },
+    "W Corp. Standard Issue Cap": {
+      "title": "File:W Corp. Standard Issue Cap Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/W_Corp._Standard_Issue_Cap_Gift.png?92c736"
+    },
+    "WB Flask": {
+      "title": "File:WB Flask Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/WB_Flask_Gift.png?cbab93"
+    },
+    "Walking Bass": {
+      "title": "File:Walking Bass Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Walking_Bass_Gift.png?d08448"
+    },
+    "Warning Notice": {
+      "title": "File:Warning Notice Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Warning_Notice_Gift.png?e37612"
+    },
+    "Wealth": {
+      "title": "File:Wealth Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Wealth_Gift.png?9b29ee"
+    },
+    "White Cravat": {
+      "title": "File:White Cravat Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/White_Cravat_Gift.png?709cf6"
+    },
+    "White Gossypium": {
+      "title": "File:White Gossypium Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/White_Gossypium_Gift.png?d6c457"
+    },
+    "Wholeness": {
+      "title": "File:Wholeness Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Wholeness_Gift.png?7fd2fb"
+    },
+    "Wing-shaped Waxen Candle": {
+      "title": "File:Wing-shaped Waxen Candle Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Wing-shaped_Waxen_Candle_Gift.png?de21e1"
+    },
+    "Wobbling Keg": {
+      "title": "File:Wobbling Keg Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Wobbling_Keg_Gift.png?95e2fe"
+    },
+    "Worn Hilt": {
+      "title": "File:Worn Hilt Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Worn_Hilt_Gift.png?a1147d"
+    },
+    "Wound Clerid": {
+      "title": "File:Wound Clerid Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Wound_Clerid_Gift.png?6fcb6d"
+    },
+    "Wrist Guards": {
+      "title": "File:Wrist Guards Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Wrist_Guards_Gift.png?69de00"
+    },
+    "Wuthering Heights": {
+      "title": "File:Wuthering Heights Gift.png",
+      "url": "https://limbuscompany.wiki.gg/images/Wuthering_Heights_Gift.png?fcb47d"
+    }
+  }
+}

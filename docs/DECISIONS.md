@@ -82,6 +82,18 @@
 - 결정: 앱은 시작할 때 `wikiKey`를 못 찾거나 4×4가 아닌 퍼즐을 `console.error` 후 그 세트만 뺀다. 저장된 진행은 현재 목록에 없는 세트 것도 지우지 않고 다음 저장에 그대로 싣는다. 해시가 다르거나 모양이 틀린 진행만 그 세트를 초기화한다 (D-009 보강). 키워드 한국어 표기는 `src/game/labels.ts`의 `KEYWORD_KO` 한 곳에 둔다 (영어 대응은 `docs/DATA.md` 4절).
 - 이유: 데이터 갱신 때 키 하나가 깨져도 게임 전체가 안 뜨면 안 된다. 그때 건너뛴 세트의 진행을 저장이 지워 버리면, 데이터를 고쳐도 복구할 수 없다.
 
+### D-019. 아이콘 URL은 data:fetch에서 스냅샷으로 저장하고 data:build는 네트워크를 쓰지 않는다 — 확정 (2026-12-09)
+- 결정: `scripts/fetch-icons.ts`가 위키 스냅샷의 기프트 전부(결합 여부와 상관없이)를 `api.php` imageinfo로 50개씩 조회해 `data/raw/icons-<YYYY-MM-DD>.json`에 저장한다. 형식은 `{ wikiSnapshot, wikiSha256, fetchedAt, icons: { <wikiKey>: { title, url | null } } }`(키는 코드 단위 순, 2칸 들여쓰기, LF). `wikiSha256`은 위키 스냅샷 내용을 LF로 맞춘 뒤 계산한 sha256이다(Windows 체크아웃은 CRLF). URL은 위키가 준 그대로(`%2C`·`%E2%80%98` 인코딩과 `?해시` 포함) 저장한다. 파일 제목은 `File:<imgname ?? name> Gift.png`이고 `wikiKey`는 쓰지 않는다(`(MD)`가 붙어 있어서). 기본 이름으로 못 찾은 것만 2차로 강화판(`+`, `++`)에만 있는 `imgname`을 시도한다. 페이지에 `missing` 표시가 있어도 `imageinfo`에 URL이 있으면 쓴다. 응답이 JSON이 아니거나 `continue`·`error`가 있으면 멈춘다.
+- `npm run data:fetch [로컬라이즈 커밋해시]`는 `fetch-wiki.ts` → `fetch-localize.ts` → `fetch-icons.ts`를 자식 프로세스로 차례로 돌린다. T2·T3 스크립트를 고치지 않기 위해서다. 커밋 해시 인자는 위키를 받기 전에 40자 형식인지 검사한다. `npm run data:build`는 `data/raw/`의 최신 위키·아이콘 스냅샷과 추출본(하나)만 읽고, 아이콘 스냅샷이 없으면 실패한다. 아이콘 스냅샷의 `wikiSha256`이 결합에 쓰는 위키 스냅샷 내용과 다르거나 없으면 보고 맨 앞에 경고한다. 파일 이름만 비교하면 같은 날짜에 덮어쓴 위키 스냅샷을 못 가린다(예: 다시 받다가 아이콘 조회만 실패한 경우).
+- 이유: 빌드를 네트워크 없이 재현할 수 있게 한다. 아이콘 URL 뒤의 해시는 위키가 파일을 바꾸면 달라지므로, 언제 받은 값인지 스냅샷 날짜로 남긴다.
+- 결과: 위키 스냅샷은 같은 날짜에 다시 받으면 덮어쓴다. 로컬라이즈 추출본은 커밋 해시를 안 주면 최신으로 바뀌고 이전 것이 지워진다(D-016). 스냅샷을 바꾸면 `parse-wiki.test.ts`·`build-data.test.ts`의 고정 개수를 다시 센다.
+
+### D-020. gifts.json은 같은 입력이면 같은 바이트이고, 결합 실패 기프트는 넣지 않는다 — 확정 (2026-12-09)
+- 결정: `generatedAt`은 빌드 시각이 아니라 `sources` 파일 이름에 든 날짜 중 가장 늦은 것(YYYY-MM-DD)이다. `sources`는 이름순, `gifts`는 `id` 오름차순, 각 `Gift`의 필드 순서는 `docs/DATA.md` 5절, 2칸 들여쓰기·LF·끝 줄바꿈. 값이 없는 선택 필드(`themePack`·`fusionOf`, 빈 `descKo`)는 키를 넣지 않는다. `nameKo`·`nameEn`·`descKo`는 클라이언트 추출본 값 그대로(공백도 그대로)다.
+- 결합: `resolveGiftId`(D-016)로만 붙인다. 붙지 않으면 이유를 `ambiguous`(여러 ID) / `spelling`(기호·공백·따옴표·`&`를 무시하면 후보가 있음, 자동으로 붙이지 않음) / `md`(`(MD)` 키인데 이름이 없음) / `notInClient` 순으로 판정해 출력한다. `ambiguous`의 후보는 `resolveGiftId`와 같은 규칙으로 낸다(9xxx가 있으면 9xxx만). `id`·`nameKo`가 없으므로 실패한 기프트는 `gifts.json`에 넣지 않는다. 위키 기프트 둘이 같은 ID에 붙거나 `wikiKey`가 정규화 뒤 겹치면 빌드가 실패한다.
+- 이유: 다시 만들어도 diff가 없어야 데이터가 실제로 바뀐 커밋만 남는다. 빌드 시각을 넣으면 매번 바뀐다.
+- 결과: 커밋된 `gifts.json`이 지금 스냅샷으로 다시 만든 것과 같은지 테스트가 확인한다. Windows 체크아웃(CRLF)도 통과하게 줄바꿈은 맞춰서 비교한다.
+
 ## 아직 안 정한 것
 
 - O-1. 배포 위치: GitHub Pages / Cloudflare Pages / 안 함. 공개 배포 전에 O-4를 먼저 확인한다.

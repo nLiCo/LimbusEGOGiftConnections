@@ -85,12 +85,81 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 
 ## 3단계
 
-### T4. 데이터 결합·아이콘 URL — 대기 (선행: T2, T3)
+### T4. 데이터 결합·아이콘 URL — 완료 (선행: T2, T3)
 
 - 범위: `scripts/build-data.ts`, `scripts/fetch-icons.ts`, `src/data/gifts.json`
+  - 실제로 더 바꾼 것: `scripts/data-fetch.ts`·`scripts/data-build.ts`(T2·T3에서 미룬 npm 스크립트 연결, 사람이 T4에 맡김), `data/raw/icons-2026-12-09.json`, 테스트 두 개, `docs/DATA.md` 3절 한 줄(아이콘 스냅샷 설명)
 - 위키 항목과 클라이언트 이름을 영어 이름으로 결합하고, 아이콘 URL을 `api.php`로 50개씩 조회한다 (`docs/DATA.md` 3절).
 - 결합 실패 목록을 출력하고, 실패가 있으면 이유별로 분류한다.
 - 완료: 퍼즐용 48개 전부 결합·아이콘 있음, `gifts.json`에 생성 날짜와 원본 파일 이름 포함
+- 결과 (2026-12-09):
+  - 만든 것: `scripts/build-data.ts`(결합, 순수 함수 + `data/raw/` 읽기), `scripts/fetch-icons.ts`(아이콘 조회), `scripts/data-fetch.ts`·`scripts/data-build.ts`(스텁을 실제 연결로 바꿈), `data/raw/icons-2026-12-09.json`, `src/data/gifts.json`, 테스트 `scripts/build-data.test.ts`·`scripts/fetch-icons.test.ts`.
+  - `npm run data:fetch [로컬라이즈 커밋해시]`: `fetch-wiki.ts` → `fetch-localize.ts` → `fetch-icons.ts`를 자식 프로세스로 차례로 돌린다. `npm run data:build`: 네트워크 없이 `data/raw/`의 위키(최신 날짜)·추출본(하나)·아이콘 스냅샷(최신 날짜)을 결합한다 (D-019, D-020).
+  - 입력: `wiki-egogift-2026-12-09.lua`(475개) + `localize-231a8bcfc347273e7769b70ebc4f9f3e2fecaa5a.json`(576개) + `icons-2026-12-09.json`(475개). 결합 456개, 실패 19개. `gifts.json`은 456개, `generatedAt` `2026-12-09`. 두 번 만들어 바이트가 같음을 확인했다.
+  - 결합 실패 이유별 개수: 이름이 여러 ID에 걸림 0, 따옴표·철자 차이 0, (MD)판 이름 없음 0, 클라이언트 추출본에 없음 19. 19개는 아래 두 구역 전부다. 로컬라이즈 저장소 HEAD가 아직 `231a8bc`이고(2026-12-09 `git ls-remote`), 받은 원본의 모든 `EGOgift*.json`에도 이 영어 이름이 없다. 클라이언트 텍스트가 올라오면 `npm run data:fetch` 후 다시 만든다.
+    - `MD8 / Mirror of Sisyphe` 10개: Out-of-style Rouge Clothing, Soda Pop, Maison du Noir Slacks, Le Noir Mary Janes, Straight Pin of the King of Needleworks, Cartilage, Blanket, Blossom Scissors, Wuthering Heights, The Measure of Frost
+    - `Walpurgisnacht No. 10 - The Wedge in the Wake of Dawnbreak` 9개: Role Model, Carefully-selected Medicinal Herbs, Hollow Pride, Pride of the Knight, Sword Laced with Grief, White Cravat, Black Tricorne, Backup Body Adaptation Device, Broken Spearhead
+  - 클라이언트 쪽에서 결합되지 않은 ID는 120개이고 전부 9xxx 미만(스토리 던전판)이다. 9xxx는 전부 붙었다.
+  - 아이콘: 위키 475개 전부 기본 이름(`imgname ?? name`)으로 URL을 받았다. 아이콘 없음(`icon: null`) 0개. T2가 넘긴 강화판 전용 imgname 6개는 기본 이름 실패 때만 쓰는 대안으로 넣었고, 2026-12-09에는 한 번도 쓰이지 않았다.
+  - 위키 `nameEn`과 클라이언트 `nameEn`은 결합된 456개에서 전부 같았다. `Gift.nameEn`에는 클라이언트 값을 넣는다.
+  - 확인: `npm run data:fetch -- 231a8bcfc347273e7769b70ebc4f9f3e2fecaa5a`로 연결을 돌려 봤다(짧은 해시는 아무것도 받기 전에 거절한다). 위키·추출본 스냅샷은 내용이 같았고(줄바꿈만 LF로 다시 씀) git에서 되돌렸다. 아이콘 스냅샷은 바이트가 같았다.
+- 퍼즐용 48개 (T7 이관용, `src/data/gifts.json`에서 스크립트로 뽑음). 48개 모두 결합됐고 아이콘 URL이 있다. `docs/PUZZLES.md` 표와 티어·키워드·한국어 이름이 다른 것은 없다. 표의 영어 이름과 wikiKey가 다른 것은 헬스치킨 4개와 핏빛 갈기(`(MD)` 붙음), 뜨거운 육즙 다리살(둥근 따옴표 `‘`)이다.
+
+  | 세트 | 난이도 | wikiKey | id | nameKo | tier | keyword |
+  |---|---|---|---|---|---|---|
+  | 1 | 0 | `Fragment of Hellfire` | 9105 | 업화 조각 | IV | burn |
+  | 1 | 0 | `Fragment of Decay` | 9126 | 잠식 조각 | IV | sinking |
+  | 1 | 0 | `Fragment of Inertia` | 9116 | 타성 조각 | IV | tremor |
+  | 1 | 0 | `Fragment of Conceit` | 9131 | 교만 조각 | IV | poise |
+  | 1 | 1 | `Bone Stake` | 9118 | 뼈 말뚝 | I | rupture |
+  | 1 | 1 | `Skeletal Crumbs` | 9061 | 유골 부스러기 | II | sinking |
+  | 1 | 1 | `Tangled Bones` | 9174 | 뒤엉킨 뼛조각 | II | sinking |
+  | 1 | 1 | `Gathering Skulls` | 9030 | 수집하는 해골 | II | pierce |
+  | 1 | 2 | `Nightvision Goggles` | 9057 | 야간투시경 | II | charge |
+  | 1 | 2 | `Portable Battery Socket` | 9052 | 휴대용 전지 소켓 | II | charge |
+  | 1 | 2 | `Miniature Telepole` | 9181 | 미니어처 전봇대 | II | charge |
+  | 1 | 2 | `Lightning Rod` | 9072 | 피뢰침 | III | charge |
+  | 1 | 3 | `Standard-duty Battery` | 9033 | 근무용 통상 배터리 | III | rupture |
+  | 1 | 3 | `Thunderbranch` | 9023 | 벼락가지 | III | rupture |
+  | 1 | 3 | `Barbed Lasso` | 9047 | 가시 올가미 | II | rupture |
+  | 1 | 3 | `Smoking Gunpowder` | 9117 | 유연 화약 | II | rupture |
+  | 2 | 0 | `Rebate Token` | 9185 | 리베이트 토큰 | II | none |
+  | 2 | 0 | `New Release Pamphlet` | 9186 | 신상품 팜플렛 | II | none |
+  | 2 | 0 | `Special Catalogue` | 9187 | 특별 카탈로그 | II | none |
+  | 2 | 0 | `Pre-order Discount` | 9188 | 사전 예약 할인권 | III | none |
+  | 2 | 1 | `Broken Revolver` | 9064 | 부서진 리볼버 | I | rupture |
+  | 2 | 1 | `Broken Glasses` | 9423 | 깨진 안경 | II | none |
+  | 2 | 1 | `Broken Compass` | 9095 | 고장난 나침반 | III | sinking |
+  | 2 | 1 | `Broken Violin` | 9431 | 부서진 바이올린 | III | none |
+  | 2 | 2 | `Punctured Memory` | 9147 | 구멍난 기억 | IV | pierce |
+  | 2 | 2 | `Sundered Memory` | 9142 | 잘려나간 기억 | IV | slash |
+  | 2 | 2 | `Crushed Memory` | 9152 | 바스라진 기억 | IV | blunt |
+  | 2 | 2 | `Lunar Memory` | 9083 | 달의 기억 | V | none |
+  | 2 | 3 | `Recollection of a Certain Day` | 9177 | 어느 날의 기억 | II | poise |
+  | 2 | 3 | `Reminiscence` | 9179 | 추억 | III | poise |
+  | 2 | 3 | `Pendant of Nostalgia` | 9063 | 추억의 펜던트 | I | poise |
+  | 2 | 3 | `Four-leaf Clover` | 9056 | 네잎클로버 | III | poise |
+  | 3 | 0 | `Voodoo Doll` | 9035 | 저주 인형 | I | none |
+  | 3 | 0 | `Old Wooden Doll` | 9129 | 낡은 목각 인형 | II | poise |
+  | 3 | 0 | `Little and To-be-Naughty Plushie` | 9029 | 작고 나쁠 인형 | II | bleed |
+  | 3 | 0 | `Jolly Plushie` | 9765 | 기쁜 봉제인형 | IV | poise |
+  | 3 | 1 | `Rusted Muzzle` | 9089 | 녹슨 입마개 | I | bleed |
+  | 3 | 1 | `Arrested Hymn` | 9106 | 억류된 찬송 | I | bleed |
+  | 3 | 1 | `Awe` | 9108 | 경외심 | II | bleed |
+  | 3 | 1 | `Bloody Mist` | 9090 | 피안개 | IV | bleed |
+  | 3 | 2 | `Hot ‘n Juicy Drumstick (MD)` | 9701 | 뜨거운 육즙 다리살 | III | burn |
+  | 3 | 2 | `Dry-to-the-Bone Breast (MD)` | 9702 | 목이 뻑뻑 가슴살 | III | rupture |
+  | 3 | 2 | `Tango Marinade (MD)` | 9703 | 탱고 닭양념장 | III | none |
+  | 3 | 2 | `Contaminated Needle & Thread (MD)` | 9704 | 오염된 실과 바늘 | II | bleed |
+  | 3 | 3 | `Phlebotomy Pack` | 9004 | 혈액 포집팩 | I | none |
+  | 3 | 3 | `Bloody Gadget` | 9010 | 블러디 가젯 | I | none |
+  | 3 | 3 | `Blood-red Mane (MD)` | 9414 | 핏빛 갈기 | II | none |
+  | 3 | 3 | `Blood, Sweat, and Tears` | 9015 | 고혈 | II | tremor |
+
+- T7·T12에 넘길 것:
+  - `gifts.json`은 약 330KB다(`descKo` 포함). T7은 번들에 퍼즐에 쓰인 기프트만 넣는다.
+  - 커밋된 `gifts.json`이 `data/raw/` 최신 스냅샷으로 다시 만든 결과와 같은지 테스트가 본다(`build-data.test.ts`). 새로 받으면 `npm run data:build`를 같이 돌린다. 결합 개수(456·19)를 고정한 테스트는 2026-12-09 파일 이름을 직접 지정해서 새 날짜 스냅샷을 받아도 그대로다. 단 로컬라이즈 추출본은 하나만 두므로(D-016) 새로 받으면 그 테스트의 파일 이름과 개수를 고친다.
+  - T12는 `buildGiftData`에서 `Gift` 객체를 만든 뒤 `themePack`·`fusionOf`를 붙이면 된다. 필드 순서는 DATA.md 5절이다(`icon`, `descKo` 다음).
 
 ### T7. 기존 3세트 이관 — 대기 (선행: T4, T5, T6)
 
