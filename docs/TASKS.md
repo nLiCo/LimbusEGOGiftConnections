@@ -32,7 +32,10 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 
 ## 2단계 (병렬)
 
-### T2. 위키 모듈 수집·파싱 — 대기 (선행: T1)
+### T2. 위키 모듈 수집·파싱 — 완료 (선행: T1)
+
+- 결과 (2026-12-09): Node 기본 `fetch`로 200을 받았다. `scripts/fetch-wiki.ts`, `scripts/parse-wiki.ts`(`parseWikiEgoGift`, `stripWikiMarkup`, 출력 타입 `WikiGift`), `data/raw/wiki-egogift-2026-12-09.lua`. 기본 항목 728개, 규칙 적용 후 475개 (D-015). `data-fetch.ts` 연결은 T3과 함께 한다.
+- T4에 넘길 것: 파서는 `+`판을 버리므로 `+`판에만 있는 `imgname`은 출력에 없다. 기본판과 다른 경우가 6개다 (`Hellterfly’s Dream`→`Hellterfly's Dream`, `Sour Liquor Aroma`→`Sour Liquid Aroma`, `Temporal Bridle`→`Tangled Bundle`, `Plume of Proof`→`Plue of Proof`, `Mask of the Parade (MD)`→`Mask of the Parade (MD)`, `Contempt of the Gaze of Contempt`→`Contempt of the Gaze of the Contempt`). 위키 오타로 보이는 것도 있어 상속하지 않았다. 아이콘 조회가 실패하면 이 이름을 확인한다.
 
 - 범위: `scripts/fetch-wiki.ts`, `scripts/parse-wiki.ts`, `data/raw/wiki-egogift-<날짜>.lua`, 테스트
 - 사용자 PC의 Node로 `?action=raw`가 받아지는지 먼저 확인한다. 막히면 브라우저 콘솔용 받기 스크립트와 저장 방법을 `docs/DATA.md`에 적는다.
