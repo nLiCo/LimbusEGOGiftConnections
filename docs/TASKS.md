@@ -64,7 +64,7 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 - 데이터가 아직 없으니 테스트는 손으로 만든 가짜 기프트 16개로 쓴다: 정답이 하나인 경우, 둘인 경우, 우연한 4개 묶음이 있는 경우, 스냅샷과 현재값이 다른 경우(키워드만 바뀜, 한국어 이름만 바뀜 각각), wikiKey를 못 찾는 경우.
 - 완료: 다섯 경우를 각각 통과·실패·실패·실패·실패로 판정. `--stamp`가 `verifiedAt`·`snapshot`만 바꾸고 나머지 필드와 순서는 그대로 둠
 
-### T6. 게임 UI — 대기 (선행: T1)
+### T6. 게임 UI — 완료 (선행: T1)
 
 - 범위: `src/` 아래 UI 파일(`src/puzzle/` 제외), `src/styles.css`, `src/fixtures/sample-puzzle.ts`(임시 데이터)
 - `prototype/index.html`을 모듈로 나눠 옮긴다. CSS·문구·동작은 그대로 쓰고, 아래만 바꾼다.
@@ -74,6 +74,14 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 - 임시 데이터는 `src/types.ts`의 `Puzzle` + `Gift` 형식으로 만든다. wikiKey → `Gift` 찾기는 임시 함수로 두고 T7에서 실제 데이터로 바꾼다.
 - `puzzleHash`는 T5가 만든다. T5가 안 끝났으면 같은 시그니처의 임시 함수를 두고 T7에서 바꾼다.
 - 완료: 360·400·760px에서 가로 스크롤 없음, 정답·오답·하나 차이·중복 제출·패배·새로고침 복원·세트 추가 뒤 기존 진행 유지·퍼즐 수정 뒤 그 세트만 초기화 흐름이 Vitest + DOM 테스트(또는 Playwright)로 확인됨
+- 결과 (T7이 알아 둘 것):
+  - 진입점은 `mount(root, { puzzles, gifts })` (`src/ui/app.ts`). `src/main.ts`가 `SAMPLE_PUZZLES`·`SAMPLE_GIFTS`를 넘긴다. T7은 이 두 인자와 `puzzleHash` import(`src/game/puzzle-hash.ts` 임시 구현 → `src/puzzle/hash.ts`)만 바꾸면 된다. `findGift`/`resolvePuzzle`은 `src/game/resolve.ts`.
+  - `src/fixtures/sample-puzzle.ts`는 프로토타입 세 세트다. 프로토타입에 없는 값(id 음수, wikiKey·nameEn `fixture:` 접두, sin `wrath`)은 가짜다. `sample-puzzle.test.ts`가 프로토타입과 내용이 같은지 대조한다. T7 뒤 지운다.
+  - 키워드 한국어 표기는 `src/game/labels.ts`의 `KEYWORD_KO`. 영어 키워드와의 대응 11개는 `docs/DATA.md` 4절 표와 대조했다. 세 세트 48개 기프트의 실제 티어·키워드는 `gifts.json`과 대조하지 않았으니 T7에서 프로토타입과 맞춰 본다.
+  - 풀 수 없는 퍼즐(wikiKey 못 찾음, 4×4 아님)은 `console.error` 후 그 세트만 뺀다. 게임 전체를 막지 않는다 (D-018).
+  - 저장본은 현재 목록에 없는 세트도 지우지 않고 들고 간다 (D-018). 해시가 다르거나 모양이 틀린 진행만 그 세트를 초기화한다 (`src/game/storage.ts`).
+  - 360·400·760px 확인은 Orca 내장 브라우저에서 세트 3개 × (초기·전부 정답·패배)로 했다. 요소 오른쪽 끝도 쟀다 (body `overflow-x:clip`이 `scrollWidth`에 넘침을 숨길 수 있어서).
+  - DOM 테스트에 happy-dom을 devDependencies에 추가했다.
 
 ## 3단계
 
