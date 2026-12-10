@@ -388,7 +388,7 @@ Orca 워크트리 하나에 작업 하나를 맡긴다. 같은 단계의 작업�
 
 ### T13. 판 만드는 방법론 정리 — 완료 (2026-12-10)
 
-- 범위: `docs/PUZZLE_DESIGN.md`("세트 만드는 순서" 절, 머리 안내 한 줄), `scripts/puzzles-draft.ts`·`scripts/puzzles-draft-effects.ts`와 각 테스트(새 파일), `package.json`(`puzzles:draft` 항목 추가), `AGENTS.md`(명령표 한 줄), `docs/DECISIONS.md`(D-035·D-036), `docs/TASKS.md`. `puzzles/`·`src/`·`src/data/`·`prototype/`은 고치지 않았다.
+- 범위: `docs/PUZZLE_DESIGN.md`("세트 만드는 순서" 절, 머리 안내 한 줄), `scripts/puzzles-draft.ts`·`scripts/puzzles-draft-effects.ts`와 각 테스트(새 파일), `package.json`(`puzzles:draft` 항목 추가), `AGENTS.md`(명령표 한 줄), `docs/DECISIONS.md`(D-035·D-036, D-037 초안), `docs/PRD.md`(이름 패턴 줄, 2026-12-11 사람 지시), `docs/TASKS.md`. `puzzles/`·`src/`·`src/data/`·`prototype/`은 고치지 않았다.
 - 결과
   - 순서: `docs/PUZZLE_DESIGN.md` "세트 만드는 순서"에 0~8단계와 단계별 점검 목록을 적었다. 단계는 판 종류 정하기, 묶음 후보 고르기, 판 파일 쓰기, 개수 맞추기, 효과 라벨 대조, 힌트 두 장과 `level`, BokGak·기존 세트 겹침, 퍼즐 파일 만들고 검증, 근거 모으기다. 목표 시간 합은 30분이다. T13 줄의 여섯 가지와 세트끼리 겹침 기준을 모두 다룬다. 도구가 보지 않는 것(효과 라벨의 참·거짓, 이름 뜻 함정, '확인' 줄, `level`, 위키 밖 획득 경로)은 따로 적었다.
   - 도구 (D-035): `npm run puzzles:draft -- sets | pack [테마팩] | fusion | find <글자> | board <판 파일|퍼즐 JSON> [--grep <글자>]... [--draft | --out <새 경로>]`. T8의 일회용 스크립트 셋(이름→wikiKey, 설명문 훑기, 개수 세기)을 `board`가 대신한다. `board`는 여기에 공통 속성·이름 겹침(함정·`loose` 후보), BokGak 검사(D-028), 힌트 두 장 검사(D-022 판정 조건, 융합 재료·결과, 출처, 이름 겹침을 `level` 순서와 함께), 기존 세트 겹침, 검증기 규칙 1~6을 더한다. 초안은 라벨 단어로 `strict`를 짐작한다 ('테마팩'→`themePack`, '융합'→`fusionOnly`, 키워드 이름→`keyword`, 따옴표 글자→`nameHas`, '○○은 아님'→`notKeyword`, 나머지→`members`). 읽기 전용이고 `--out`은 `puzzles/`·`src/data/`·이미 있는 파일을 거절한다.
