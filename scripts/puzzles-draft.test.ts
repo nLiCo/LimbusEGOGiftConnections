@@ -11,6 +11,7 @@ import {
   conditionKind,
   conditionSubject,
   draftPuzzle,
+  exclusiveFusionPacks,
   findReport,
   fusionReport,
   guessCondition,
@@ -21,7 +22,10 @@ import {
   resolveName,
   runDraft,
   setsReport,
+  sameCriterionPairs,
   sharedNamePart,
+  solveFlow,
+  trapDirections,
   type Board,
 } from './puzzles-draft.ts';
 
@@ -243,6 +247,77 @@ describe('boardReport', () => {
     expect(out).toContain('묶음이 다른 카드끼리 이름 겹침 (2자 이상): 없음');
   });
 
+  it('함정 방향: 집 묶음이 미끼 묶음보다 나중에 풀리면 주의, 먼저면 괜찮음 (D-037)', () => {
+    const g = gifts();
+    g[8]!.fusionOf = [X, Z]; // 화상 묶음(level 2)의 자두가 융합 묶음(level 0) 조건에도 맞는다
+    const b = board(PLAN, g);
+    expect(trapDirections(b.groups!).map((t) => [t.card.nameKo, t.home, t.bait, t.ok])).toEqual([['자두', 2, 0, false]]);
+    expect(report(b, [], [], g)).toContain('주의: 자두 집 묶음 2(level 2) → 미끼 묶음 0(level 0 융합으로만 나옴)');
+    // 융합 묶음을 화상 묶음 뒤로 보내면 집이 먼저 풀린다
+    const fusion = '# 융합으로만 나옴\n가람\n나래\n다솜\n라온';
+    const burn = '# 화상 기프트\n자두\n차돌\n카드\n타조';
+    const swapped = PLAN.replace(fusion, '@@').replace(burn, fusion).replace('@@', burn);
+    expect(trapDirections(board(swapped, g).groups!).every((t) => t.ok)).toBe(true);
+    // 티어·무키워드 공통점은 함정 근거로 보지 않는다
+    expect(trapDirections(board().groups!)).toEqual([]);
+    // 데이터 전체(byId)를 주면 테마팩 재료로 만든 융합도 그 테마팩 묶음의 함정으로 본다 (세트 9 첫 판 이전칠자)
+    const base = report(board());
+    expect(base).toContain('함정 방향 (D-037, 집이 미끼 묶음보다 먼저 풀려야 한다. 마지막 8장의 두 묶음 사이는 무관): 2개');
+    expect(base).toContain('괜찮음: 가람 집 묶음 0(level 0) → 미끼 묶음 1(level 1 팩 테마팩 고유 기프트)');
+    expect(base).toContain('괜찮음: 나래 집 묶음 0(level 0) → 미끼 묶음 1(level 1 팩 테마팩 고유 기프트)');
+    expect(base).toContain('팩 재료로 만든 융합: 다른 카드 가람[묶음 0], 나래[묶음 0]');
+    // 마지막 8장의 두 묶음(level 2·3) 사이는 집이 더 어려워도 괜찮음
+    const g2 = gifts();
+    g2[12]!.keyword = 'burn'; // 코스트 묶음(level 3)의 파도가 화상 묶음(level 2) 조건에도 맞는다
+    expect(trapDirections(board(PLAN, g2).groups!).map((t) => [t.card.nameKo, t.home, t.bait, t.ok])).toEqual([['파도', 3, 2, true]]);
+  });
+
+  it('같은 기준 묶음 (D-038): 같은 조건 축, 둘 다 편성 전용, 라벨 같은 낱말', () => {
+    const b = board();
+    expect(sameCriterionPairs(b.groups!)).toEqual([]);
+    expect(report(b)).toContain('같은 기준 묶음 (D-038, 한 세트에 하나만): 없음');
+    // 키워드 조건 둘 (A: 충전·파열, B: 화상·화상 아님)
+    const kw = draftPuzzle(board(), []);
+    kw.groups[3]!.predicate = { strict: { notKeyword: 'burn', members: kw.groups[3]!.members } };
+    const pk = boardFromPuzzle(kw, gifts()).board!;
+    expect(sameCriterionPairs(pk.groups!)).toEqual([{ a: 2, b: 3, why: ['둘 다 키워드 조건'] }]);
+    // 라벨 같은 낱말 ('기프트'·'있는'·'효과가'·'고유'는 빼고 본다)
+    const lab = board(PLAN.replace('# 화상 기프트', '# 체력을 회복하는 기프트').replace('# 코스트를 얻는 기프트', '# 정신력을 회복하는 기프트'));
+    expect(sameCriterionPairs(lab.groups!)).toEqual([{ a: 2, b: 3, why: ["라벨에 같은 낱말 '회복하는'"] }]);
+    // 넷 다 편성 전용인 묶음 둘
+    const g = gifts();
+    for (const i of [8, 9, 10, 11]) g[i]!.descKo = '[편성 4번 인격 전용 효과] x';
+    for (const i of [12, 13, 14, 15]) g[i]!.descKo = '[편성 6번 인격 전용 효과] x';
+    const out = report(board(PLAN, g), [], [], g);
+    expect(out).toContain('확인: 묶음 2(화상 기프트) · 묶음 3(코스트를 얻는 기프트) — 둘 다 편성 전용 효과');
+  });
+
+  it('풀이 흐름 (D-037): 단계별 후보 수, 마지막 8장 교차 함정, 첫 줄 뒤 남는 함정', () => {
+    const plain = solveFlow(board().groups!);
+    expect(plain.order).toEqual([0, 1, 2, 3]);
+    expect(plain.stages.map((m) => [...m.values()])).toEqual([[4, 4, 4, 4], [4, 4, 4], [4, 4]]);
+    expect(plain.cross).toEqual([]);
+    expect(plain.liveTraps).toEqual([]);
+    const out = report(board());
+    expect(out).toContain('괜찮음: 첫 줄 묶음 0(융합으로만 나옴) 후보가 딱 4장');
+    expect(out).toContain('참고: 12장 단계에 함정이 없다');
+    expect(out).toContain('주의: 마지막 8장에 두 묶음 조건에 다 맞는 카드가 없다');
+    expect(out).toContain('주의: 첫 줄 뒤에 남는 함정이 없다');
+    // 화상 묶음의 자두가 융합이면 첫 줄 후보가 5장, 코스트 묶음 loose에 화상 카드를 적으면 마지막 8장 교차 함정
+    const g = gifts();
+    g[8]!.fusionOf = [X, Z];
+    const p = draftPuzzle(board(PLAN, g), []);
+    p.groups[3]!.predicate = { strict: { members: p.groups[3]!.members }, loose: { members: [...p.groups[3]!.members, 'Fake 11'] } };
+    const f = solveFlow(boardFromPuzzle(p, g).board!.groups!);
+    expect(f.stages[0]!.get(0)).toBe(5);
+    expect(f.cross.map((c) => c.nameKo)).toEqual(['타조']);
+    expect(f.liveTraps.map((c) => c.nameKo)).toEqual(['자두', '타조']);
+    const out2 = report(boardFromPuzzle(p, g).board!, [], [], g);
+    expect(out2).toContain('주의: 첫 줄 묶음 0(융합으로만 나옴) 후보가 5장');
+    expect(out2).toContain('괜찮음: 마지막 두 묶음 사이 교차 함정 타조');
+    expect(out2).toContain('첫 줄 뒤에도 남는 함정 2장 (1~3장 권장');
+  });
+
   it('묶음이 다른 카드끼리 이름이 겹치면 loose 후보로 낸다', () => {
     const g = gifts();
     g[3]!.nameKo = '큰 바다';
@@ -264,6 +339,17 @@ describe('boardReport', () => {
     expect(out).toContain("걸림: 재료와이[묶음 3] — '팩 BokGak'에만 있다");
   });
 
+  it('재료가 모두 그 테마팩인 전용 융합은 그 테마팩 묶음이 있는 판에서 걸린다 (D-039)', () => {
+    const g = gifts();
+    const byId = new Map(g.map((x) => [x.id, x]));
+    expect(exclusiveFusionPacks(g[0]!, byId)).toEqual([]); // 가람 = 마루(팩) + 재료엑스(테마팩 없음)
+    g[1]!.fusionOf = [9004, Y]; // 나래 = 마루(팩) + 재료와이(팩 BokGak)
+    expect(exclusiveFusionPacks(g[1]!, byId)).toEqual(['팩']);
+    const out = report(board(PLAN, g), [], [], g);
+    expect(out).toContain("걸림: 나래[묶음 0] — 재료가 모두 '팩' 기프트인 전용 융합이다");
+    expect(out).not.toContain('걸림: 가람');
+  });
+
   it('힌트 카드가 더 높은 level 묶음의 카드로 만든 융합이면 주의, 낮으면 괜찮음 (세트 5 리뷰)', () => {
     const out = report(board());
     expect(out).toContain('주의: 가람[묶음 0] = 융합(재료에 마루[묶음 1])');
@@ -277,7 +363,9 @@ describe('boardReport', () => {
     const swapped = PLAN.replace(fusion, '@@').replace(pack, fusion).replace('@@', pack);
     const out2 = report(board(swapped));
     expect(out2).toContain('괜찮음: 가람[묶음 1] = 융합(재료에 마루[묶음 0])');
-    expect(out2).not.toMatch(/주의: 가람/);
+    expect(out2).not.toContain('주의: 가람[묶음 1] = 융합');
+    // 대신 가람(융합, level 1)이 팩 묶음(level 0)의 함정이라 함정 방향이 주의다
+    expect(out2).toContain('주의: 가람 집 묶음 1(level 1) → 미끼 묶음 0(level 0 팩 테마팩 고유 기프트)');
   });
 
   it('판정 조건에 맞는 힌트 카드는 D-022 실패, 이름이 겹치면 확인', () => {
@@ -298,16 +386,15 @@ describe('boardReport', () => {
     const out = report(board(), [old1, old2]);
     expect(out).toContain('묶음 0 [출처·융합] 융합으로만 나옴');
     expect(out).toContain('같은 종류: 세트 1·2 (2/2) — 직전 2세트 연속(1·2)');
-    expect(out).not.toContain('연속 세 세트를 넘는다');
-    expect(out).toContain('주의(D-036) 같은 라벨: 세트 1');
-    expect(out).toContain("주의(D-036) 같은 대상: 세트 1 '팩 테마팩 고유 기프트', 세트 2 '팩 테마팩 고유 기프트'");
-    expect(out).toContain('주의(D-036) 같은 구성: 세트 1·2');
+    expect(out).toContain('참고 같은 라벨: 세트 1');
+    expect(out).toContain("참고 같은 대상: 세트 1 '팩 테마팩 고유 기프트', 세트 2 '팩 테마팩 고유 기프트'");
+    expect(out).toContain('참고 같은 구성: 세트 1·2');
     const old3: Puzzle = { ...old2, id: '03-old', no: 3 };
     const out3 = report(board(), [old1, old2, old3]);
-    expect(out3).toContain('직전 3세트 연속(1·2·3). 주의(D-036): 연속 세 세트를 넘는다');
-    // 테마팩 묶음은 연속이어도 주의 대신 안내만 낸다. 같은 테마팩이면 '같은 대상'이 따로 잡는다
-    expect(out3).toContain('직전 3세트 연속(1·2·3). 테마팩이 다르면 이어 써도 된다 (D-036)');
-    expect(out3).toContain("주의(D-036) 같은 대상: 세트 1 '팩 테마팩 고유 기프트'");
+    // 세트끼리 겹침은 참고만 낸다 (D-036, 2026-12-11). 연속이어도 주의가 없다
+    expect(out3).toContain('직전 3세트 연속(1·2·3)');
+    expect(out3).not.toContain('주의(D-036)');
+    expect(out3).toContain("참고 같은 대상: 세트 1 '팩 테마팩 고유 기프트'");
     expect(out).toContain("세트 1 '융합으로만 나옴'의 카드 1장: 가람");
     // no를 주면 그보다 앞 번호 세트만 본다
     const b = board(PLAN.replace('id: 07-fake', 'id: 07-fake\nno: 2'));

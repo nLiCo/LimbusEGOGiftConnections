@@ -1,0 +1,173 @@
+{
+  "id": "08-jeongsin",
+  "no": 8,
+  "title": "정신 차려",
+  "groups": [
+    {
+      "level": 0,
+      "label": "시간살인시간 테마팩 고유 기프트",
+      "note": "시계 둘에 낙수의 잔·경고장까지 시간살인시간",
+      "members": [
+        "Silver Watch Case",
+        "Rusted Clock Hands",
+        "Chalice of Trickle-down",
+        "Warning Notice"
+      ],
+      "predicate": {
+        "strict": {
+          "themePack": "시간살인시간"
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "편성 1번에 효과가 있는 기프트",
+      "note": "아직 따뜻한 커피는 정신력도 회복하지만 편성 1번 전용",
+      "members": [
+        "Mid-range K Corp. Ampule",
+        "Ashen Constellation's Blessing",
+        "Baekja Water Dropper",
+        "Still-warm Coffee"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Mid-range K Corp. Ampule",
+            "Ashen Constellation's Blessing",
+            "Baekja Water Dropper",
+            "Still-warm Coffee"
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "정신력을 회복하는 기프트",
+      "note": "커피도 정신력을 회복하지만 편성 1번 묶음. 넝마·머나먼 별은 침잠이지만 여기",
+      "members": [
+        "Crown of Thorns",
+        "Chief Butler's Secret Arts",
+        "Rags",
+        "Distant Star"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Crown of Thorns",
+            "Chief Butler's Secret Arts",
+            "Rags",
+            "Distant Star"
+          ]
+        },
+        "loose": {
+          "members": [
+            "Crown of Thorns",
+            "Chief Butler's Secret Arts",
+            "Rags",
+            "Distant Star",
+            "Still-warm Coffee"
+          ]
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "침잠 기프트",
+      "note": "넝마·머나먼 별도 침잠이지만 정신력 회복 묶음. 미적 감각·파란 별조각의 정신력은 적의 것",
+      "members": [
+        "Eldtree Snare",
+        "Midwinter Nightmare",
+        "Blue Starshard",
+        "Artistic Sense"
+      ],
+      "predicate": {
+        "strict": {
+          "keyword": "sinking"
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-11",
+  "snapshot": {
+    "Silver Watch Case": {
+      "tier": "II",
+      "keyword": "tremor",
+      "nameKo": "은빛 시계 케이스"
+    },
+    "Rusted Clock Hands": {
+      "tier": "II",
+      "keyword": "tremor",
+      "nameKo": "녹슨 시계침"
+    },
+    "Chalice of Trickle-down": {
+      "tier": "III",
+      "keyword": "tremor",
+      "nameKo": "낙수의 잔"
+    },
+    "Warning Notice": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "경고장"
+    },
+    "Mid-range K Corp. Ampule": {
+      "tier": "IV",
+      "keyword": "none",
+      "nameKo": "보급형 K사 앰플"
+    },
+    "Ashen Constellation's Blessing": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "잿빛 별자리의 가호"
+    },
+    "Baekja Water Dropper": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "백자연적"
+    },
+    "Still-warm Coffee": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "아직 따뜻한 커피"
+    },
+    "Crown of Thorns": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "가시나무 관"
+    },
+    "Chief Butler's Secret Arts": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "치프 버틀러의 비급서"
+    },
+    "Rags": {
+      "tier": "I",
+      "keyword": "sinking",
+      "nameKo": "넝마"
+    },
+    "Distant Star": {
+      "tier": "III",
+      "keyword": "sinking",
+      "nameKo": "머나먼 별"
+    },
+    "Eldtree Snare": {
+      "tier": "I",
+      "keyword": "sinking",
+      "nameKo": "고목 함정"
+    },
+    "Midwinter Nightmare": {
+      "tier": "III",
+      "keyword": "sinking",
+      "nameKo": "한겨울 밤의 악몽"
+    },
+    "Blue Starshard": {
+      "tier": "III",
+      "keyword": "sinking",
+      "nameKo": "파란 별조각"
+    },
+    "Artistic Sense": {
+      "tier": "IV",
+      "keyword": "sinking",
+      "nameKo": "미적 감각"
+    }
+  }
+}

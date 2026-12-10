@@ -1,0 +1,182 @@
+{
+  "id": "07-pyeonseongpyo",
+  "no": 7,
+  "title": "편성표",
+  "groups": [
+    {
+      "level": 0,
+      "label": "진동 기프트",
+      "note": "이름에 진동은 없어도 넷 다 진동",
+      "members": [
+        "Reverberation",
+        "Downpour",
+        "Green Spirit",
+        "Mirror Tactile Synaesthesia"
+      ],
+      "predicate": {
+        "strict": {
+          "keyword": "tremor"
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "절차탁춘 테마팩 고유 기프트",
+      "note": "덕목 - 인은 체력을 회복하지만 절차탁춘 고유",
+      "members": [
+        "Red Cloth that Closes the Heart",
+        "Virtue - Zhi (智)",
+        "Bloodflame Sword",
+        "Virtue - Ren (仁)"
+      ],
+      "predicate": {
+        "strict": {
+          "themePack": "절차탁춘"
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "체력을 회복하는 기프트",
+      "note": "덕목 - 인도 체력을 회복하지만 절차탁춘. 연료통은 편성 2·4번이지만 체력 회복 쪽",
+      "members": [
+        "Grey Coat",
+        "Prejudice",
+        "Layered Bandages",
+        "Swishing Fuel Tank"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Grey Coat",
+            "Prejudice",
+            "Layered Bandages",
+            "Swishing Fuel Tank"
+          ]
+        },
+        "loose": {
+          "members": [
+            "Grey Coat",
+            "Prejudice",
+            "Layered Bandages",
+            "Swishing Fuel Tank",
+            "Virtue - Ren (仁)"
+          ]
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "편성 4번에 효과가 있는 기프트",
+      "note": "찰랑이는 연료통도 편성 4번에 효과가 있지만 체력 회복 묶음. 메스·대못·연육 망치는 강화하면 5번까지 넓어진다",
+      "members": [
+        "Scalpel",
+        "Carpenter's Nail",
+        "Meat Tenderizer",
+        "Moment of Sentencing"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Scalpel",
+            "Carpenter's Nail",
+            "Meat Tenderizer",
+            "Moment of Sentencing"
+          ]
+        },
+        "loose": {
+          "members": [
+            "Scalpel",
+            "Carpenter's Nail",
+            "Meat Tenderizer",
+            "Moment of Sentencing",
+            "Swishing Fuel Tank"
+          ]
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-11",
+  "snapshot": {
+    "Reverberation": {
+      "tier": "II",
+      "keyword": "tremor",
+      "nameKo": "잔향"
+    },
+    "Downpour": {
+      "tier": "IV",
+      "keyword": "tremor",
+      "nameKo": "폭우"
+    },
+    "Green Spirit": {
+      "tier": "I",
+      "keyword": "tremor",
+      "nameKo": "초록빛 결실"
+    },
+    "Mirror Tactile Synaesthesia": {
+      "tier": "II",
+      "keyword": "tremor",
+      "nameKo": "거울 촉각 공감각"
+    },
+    "Red Cloth that Closes the Heart": {
+      "tier": "III",
+      "keyword": "slash",
+      "nameKo": "마음을 닫는 붉은 천"
+    },
+    "Virtue - Zhi (智)": {
+      "tier": "II",
+      "keyword": "rupture",
+      "nameKo": "덕목 - 지(智)"
+    },
+    "Bloodflame Sword": {
+      "tier": "II",
+      "keyword": "burn",
+      "nameKo": "혈염도"
+    },
+    "Virtue - Ren (仁)": {
+      "tier": "II",
+      "keyword": "rupture",
+      "nameKo": "덕목 - 인(仁)"
+    },
+    "Grey Coat": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "잿빛 코트"
+    },
+    "Prejudice": {
+      "tier": "I",
+      "keyword": "none",
+      "nameKo": "편견"
+    },
+    "Layered Bandages": {
+      "tier": "I",
+      "keyword": "bleed",
+      "nameKo": "덧붙인 반창고"
+    },
+    "Swishing Fuel Tank": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "찰랑이는 연료통"
+    },
+    "Scalpel": {
+      "tier": "I",
+      "keyword": "slash",
+      "nameKo": "수술용 메스"
+    },
+    "Carpenter's Nail": {
+      "tier": "I",
+      "keyword": "pierce",
+      "nameKo": "목공용 대못"
+    },
+    "Meat Tenderizer": {
+      "tier": "I",
+      "keyword": "blunt",
+      "nameKo": "연육 망치"
+    },
+    "Moment of Sentencing": {
+      "tier": "III",
+      "keyword": "slash",
+      "nameKo": "선고의 순간"
+    }
+  }
+}
