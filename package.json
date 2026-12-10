@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "data:fetch": "tsx scripts/data-fetch.ts",
     "data:build": "tsx scripts/data-build.ts",
-    "puzzles:check": "tsx scripts/puzzles-check.ts"
+    "puzzles:check": "tsx scripts/puzzles-check.ts",
+    "puzzles:draft": "tsx scripts/puzzles-draft.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.7",
