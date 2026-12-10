@@ -48,6 +48,44 @@ export function descSlots(desc = ''): number[] {
 /** 편성 전용 표기는 없지만 '편성'(예: 편성 순서가 가장 빠른)을 따지는 설명 */
 export const mentionsFormation = (desc = ''): boolean => /편성/.test(desc);
 
+// ── 소속 ──
+
+const FACTION_SECOND = new Set(['협회', '광신도', '후보', '신체파', '야수파', '컴퍼니']);
+const FACTION_STOP = new Set(['같은', '해당', '동일한', '모든', '다른', '무작위', '전장에', '있는']);
+
+/**
+ * 설명문에서 "<소속> 소속"의 소속 이름 (중지, 섕크 협회, N사 광신도, 흑수 - 묘, 약지 신체파 …).
+ * "검계 또는 흑운회 소속"은 둘 다 낸다. 같은·해당·동일한 같은 말은 소속이 아니라 뺀다.
+ */
+export function descFactions(desc = ''): string[] {
+  const text = desc.replace(/<\/?noparse>/g, '').replace(/\s+/g, ' ');
+  const out = new Set<string>();
+  for (const m of text.matchAll(/([^.()[\]]{0,30}?)\s*소속/g)) {
+    const words = m[1]!.trim().split(' ').filter((w) => w.length > 0);
+    const take = (end: number): string | undefined => {
+      if (end < 0) return undefined;
+      let w = words[end]!.replace(/^[-–[(]+/, '');
+      // "흑수 - 묘"처럼 앞말도 이름일 때만 하위 소속이다. "코인 위력 +1 - 중지"의 '-'는 목록 기호다
+      if (end >= 2 && words[end - 1] === '-' && /^[가-힣A-Za-z]+$/.test(words[end - 2]!) && words[end - 2] !== '부여') return `${words[end - 2]} - ${w}`;
+      if (FACTION_SECOND.has(w) && end >= 1) w = `${words[end - 1]} ${w}`;
+      return w;
+    };
+    const last = words.length - 1;
+    const name = take(last);
+    if (!name || FACTION_STOP.has(name) || /^\d+$/.test(name)) continue;
+    out.add(name);
+    const wordsUsed = name.split(' ').length;
+    if (words[last - wordsUsed] === '또는') {
+      const other = take(last - wordsUsed - 1);
+      if (other && !FACTION_STOP.has(other)) out.add(other);
+    }
+  }
+  return [...out];
+}
+
+/** 소속 계열: "흑수 - 묘" → "흑수", "약지 신체파" → "약지" */
+export const factionFamily = (name: string): string => (/-/.test(name) ? name.split(/\s*-\s*/)[0]! : /\s(신체파|야수파)$/.test(name) ? name.split(' ')[0]! : name);
+
 // ── 위키 강화판 ──
 
 export interface WikiVariant {
@@ -130,6 +168,8 @@ export function upgradeChange(vs: WikiVariant[] | undefined): UpgradeChange {
 
 export interface GiftEffects {
   tags: string[];
+  /** 설명문에 나오는 소속 계열 */
+  factions: string[];
   slots: number[];
   formation: boolean;
   upgrade: UpgradeChange;
@@ -145,6 +185,7 @@ export function giftEffects(g: Gift, wiki?: WikiIndex): GiftEffects {
   const vs = wiki?.get(normalizeKey(g.wikiKey));
   return {
     tags: descTags(g.descKo),
+    factions: [...new Set(descFactions(g.descKo).map(factionFamily))],
     slots: descSlots(g.descKo),
     formation: mentionsFormation(g.descKo),
     upgrade: upgradeChange(vs),
@@ -220,9 +261,28 @@ export function slotsReport(gifts: Gift[], wiki: WikiIndex | undefined, slot?: s
   return [...out, ...wikiNote(wiki)];
 }
 
+/** `factions` — 소속 계열 목록, 또는 한 소속의 기프트 */
+export function factionsReport(gifts: Gift[], name?: string): string[] {
+  const want = name?.trim();
+  const byFam = new Map<string, Gift[]>();
+  for (const g of gifts) for (const f of new Set(descFactions(g.descKo).map(factionFamily))) byFam.set(f, [...(byFam.get(f) ?? []), g]);
+  if (!want) {
+    const rows = [...byFam].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'ko'));
+    return ['설명문에 "<소속> 소속"으로 나오는 소속 계열 (장수 순). 묶음은 4장 이상이어야 한다', ...rows.map(([f, l]) => `  ${f} ${l.length}`)];
+  }
+  const list = byFam.get(want) ?? byFam.get(factionFamily(want)) ?? [];
+  if (list.length === 0) return [`'${want}' 소속이 나오는 설명문이 없다. 인자 없이 factions를 돌려 이름을 확인한다.`];
+  const out = [`'${factionFamily(want)}' 소속이 나오는 기프트 ${list.length}장 (괄호는 설명문의 소속 이름, 테마팩·융합 표시)`];
+  for (const g of list) {
+    const names = descFactions(g.descKo).filter((n) => factionFamily(n) === factionFamily(want));
+    out.push(`  ${short(g)} = ${g.wikiKey} (${names.join('·')})${g.themePacks?.length ? ` | ${g.themePacks.join(', ')}` : ''}${g.fusionOf ? ' | 융합' : ''}`);
+  }
+  return out;
+}
+
 /** 판 보고서 9절. groupOf: Gift.id → 묶음 인덱스, labels: 묶음 라벨 (묶음이 없으면 null) */
 export function effectBoardLines(cards: Gift[], groupOf: Map<number, number>, labels: string[] | null, wiki: WikiIndex | undefined): string[] {
-  const out = ['== 9. 상태 효과·편성 번호 (기본판 설명 표기, 강화판은 위키 + 항목) =='];
+  const out = ['== 9. 상태 효과·편성 번호·소속 (기본판 설명 표기, 강화판은 위키 + 항목) =='];
   const fx = new Map(cards.map((g) => [g.id, giftEffects(g, wiki)]));
   const where = (g: Gift): string => {
     const gi = groupOf.get(g.id);
@@ -231,7 +291,8 @@ export function effectBoardLines(cards: Gift[], groupOf: Map<number, number>, la
   for (const g of cards) {
     const e = fx.get(g.id)!;
     const slot = e.slots.length > 0 ? `편성 ${fmtSlots(e.slots)}` : e.formation ? '편성 문구' : '-';
-    out.push(`  ${groupOf.get(g.id) ?? '-'} | ${g.nameKo} | ${slot} | ${e.tags.map((t) => `[${t}]`).join(' ') || '-'}`);
+    const fac = e.factions.length > 0 ? ` | 소속 ${e.factions.join('·')}` : '';
+    out.push(`  ${groupOf.get(g.id) ?? '-'} | ${g.nameKo} | ${slot} | ${e.tags.map((t) => `[${t}]`).join(' ') || '-'}${fac}`);
   }
   // 값 → 카드 (편성 번호와 상태 효과 ID를 같은 표에서 센다)
   const by = new Map<string, Gift[]>();
@@ -239,6 +300,7 @@ export function effectBoardLines(cards: Gift[], groupOf: Map<number, number>, la
     const e = fx.get(g.id)!;
     for (const s of e.slots) by.set(`편성 ${s}번`, [...(by.get(`편성 ${s}번`) ?? []), g]);
     for (const t of e.tags) by.set(`[${t}]`, [...(by.get(`[${t}]`) ?? []), g]);
+    for (const f of e.factions) by.set(`소속 ${f}`, [...(by.get(`소속 ${f}`) ?? []), g]);
   }
   const multi = [...by].filter(([, s]) => s.length >= 2).sort((a, b) => b[1].length - a[1].length);
   out.push(`  판 위 2장 이상인 값 (★ = 정확히 4장): ${multi.length === 0 ? '없음' : multi.map(([v, s]) => `${v} ${s.length}${s.length === 4 ? '★' : ''}`).join(' · ')}`);

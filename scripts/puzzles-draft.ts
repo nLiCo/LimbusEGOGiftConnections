@@ -6,6 +6,7 @@
 //   npm run puzzles:draft -- pack [테마팩]                  테마팩 목록 / 그 테마팩(원판·BokGak)의 고유 기프트와 그걸 재료로 쓰는 융합
 //   npm run puzzles:draft -- fusion                        융합으로만 나오는 기프트와 재료
 //   npm run puzzles:draft -- tags [ID]                      설명문의 상태 효과 ID 목록 / 그 ID의 기프트를 쓰임별로 (강화판 변화 포함)
+//   npm run puzzles:draft -- factions [소속]                설명문의 소속 계열 목록 / 그 소속이 나오는 기프트
 //   npm run puzzles:draft -- slots [번호]                   편성 N번 전용 효과 장수 / 그 번호의 기프트 (강화판 변화 포함)
 //   npm run puzzles:draft -- board <판.txt|퍼즐.json> [--grep <글자>]... [--draft | --out <새 경로>]
 import { existsSync, readdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
@@ -15,7 +16,7 @@ import { KEYWORD_KO } from '../src/game/labels.ts';
 import { normalizeKey } from '../src/keys.ts';
 import { matchesCondition, validatePuzzle } from '../src/puzzle/validate.ts';
 import type { Condition, Gift, GiftData, Keyword, Puzzle } from '../src/types.ts';
-import { effectBoardLines, latestWikiPath, parseWikiVariants, slotsReport, tagsReport, type WikiIndex } from './puzzles-draft-effects.ts';
+import { descSlots, effectBoardLines, factionsReport, latestWikiPath, parseWikiVariants, slotsReport, tagsReport, type WikiIndex } from './puzzles-draft-effects.ts';
 
 // ── 판 파일 읽기 ──
 
@@ -271,6 +272,11 @@ export function setsReport(puzzles: Puzzle[]): string[] {
       out.push(`    ${g.level} [${conditionKind(g.predicate.strict)}${s ? `: ${s}` : ''}] ${g.label}`);
     }
   }
+  out.push('첫 두 줄(level 0·1)의 종류 — 같은 틀이 반복되는지 본다 (D-037)');
+  for (const p of sorted) {
+    const first = [...p.groups].sort((a, b) => a.level - b.level).slice(0, 2);
+    out.push(`  세트 ${p.no}: ${first.map((g) => `${g.level} ${conditionKind(g.predicate.strict)} '${g.label}'`).join(' / ')}`);
+  }
   out.push('종류별로 쓴 세트');
   for (const k of KINDS) {
     const nos = sorted.filter((p) => p.groups.some((g) => conditionKind(g.predicate.strict) === k)).map((p) => p.no);
@@ -390,11 +396,21 @@ export function labelNameParts(names: string[], label: string): string[] {
   return [...found].filter((s) => ![...found].some((t) => t !== s && t.includes(s)));
 }
 
-/** 묶음 넷이 공유하는 속성. 라벨에 쓴 이름 글자만 이름 속성으로 본다 (흔한 글자 소음 줄이기). */
-export function groupAttrs(group: BoardGroup): Attr[] {
+/**
+ * 묶음 넷이 공유하는 속성. 라벨에 쓴 이름 글자만 이름 속성으로 본다 (흔한 글자 소음 줄이기).
+ * byId(데이터 전체)를 주면 테마팩 묶음에 "그 테마팩 재료로 만든 융합"도 붙인다. 테마팩을 아는 사람에게는 그 테마팩 카드처럼 보인다
+ * (세트 4 고위험 작전용 장비, 세트 9 첫 판 이전칠자). 힌트 검사는 따로 (d)로 보므로 visible은 false다.
+ */
+export function groupAttrs(group: BoardGroup, byId?: Map<number, Gift>): Attr[] {
   const gs = group.gifts;
   const attrs: Attr[] = [];
-  for (const p of commonPacks(gs)) attrs.push({ text: `테마팩 ${p}(원판·BokGak 포함)`, test: (g) => (g.themePacks ?? []).some((q) => packFamily(q) === p), visible: true });
+  for (const p of commonPacks(gs)) {
+    attrs.push({ text: `테마팩 ${p}(원판·BokGak 포함)`, test: (g) => (g.themePacks ?? []).some((q) => packFamily(q) === p), visible: true });
+    if (byId) {
+      const fromPack = (g: Gift): boolean => (g.fusionOf ?? []).some((id) => (byId.get(id)?.themePacks ?? []).some((q) => packFamily(q) === p));
+      attrs.push({ text: `${p} 재료로 만든 융합`, test: fromPack, visible: false });
+    }
+  }
   if (gs.every(isFusion)) attrs.push({ text: '융합으로만 나옴', test: isFusion, visible: true });
   if (gs.every((g) => g.keyword === gs[0]!.keyword)) {
     const k = gs[0]!.keyword;
@@ -415,7 +431,7 @@ function attrLines(ctx: Ctx): string[] {
   const out = ['== 3. 묶음별 공통 속성과 그 속성을 가진 판 위 다른 카드 (함정·loose 후보) =='];
   groups.forEach((grp, gi) => {
     out.push(`  묶음 ${gi} (level ${grp.level}) ${grp.label}`);
-    const attrs = groupAttrs(grp);
+    const attrs = groupAttrs(grp, ctx.byId);
     if (attrs.length === 0) out.push('    공통 속성 없음 (효과·뜻 묶음이면 --grep으로 설명문을 대조한다)');
     for (const a of attrs) {
       const others = ctx.board.cards.filter((g) => !grp.gifts.includes(g) && a.test(g));
@@ -434,7 +450,94 @@ function attrLines(ctx: Ctx): string[] {
     }),
   );
   out.push(`  묶음이 다른 카드끼리 이름 겹침 (2자 이상): ${pairs.length === 0 ? '없음' : `${pairs.length}쌍. 그럴듯하면 loose에 적는다`}`, ...pairs);
+  out.push(...trapDirectionLines(ctx), ...sameCriterionLines(groups));
   return out;
+}
+
+const LABEL_STOP = new Set(['기프트', '있는', '효과가', '고유']);
+
+/**
+ * 한 세트 안에서 같은 기준으로 나뉜 묶음 쌍 (D-038).
+ * A 같은 축에서 값만 다름(편성 4번·6번, 체력·정신력 회복, 두 키워드), B 같은 축의 맞짝(화상·화상 아님)을 잡는다.
+ * 조건의 축(키워드·이름 글자·테마팩·티어), 넷 다 편성 전용인지, 라벨이 같은 낱말을 쓰는지로 본다. C(주제만 가까움)는 사람이 가른다.
+ */
+export function sameCriterionPairs(groups: BoardGroup[]): { a: number; b: number; why: string[] }[] {
+  const axes = (c: Condition): string[] => [
+    ...(c.keyword !== undefined || c.notKeyword !== undefined ? ['키워드'] : []),
+    ...(c.nameHas !== undefined ? ['이름 글자'] : []),
+    ...(c.themePack !== undefined ? ['테마팩'] : []),
+    ...(c.tier !== undefined || c.tierMin !== undefined || c.tierMax !== undefined ? ['티어'] : []),
+  ];
+  const words = (label: string): Set<string> => new Set(label.split(/[\s,·'‘’"“”]+/).filter((w) => w.length >= 2 && !LABEL_STOP.has(w)));
+  const allSlots = (g: BoardGroup): boolean => g.gifts.every((x) => descSlots(x.descKo).length > 0);
+  const out: { a: number; b: number; why: string[] }[] = [];
+  groups.forEach((ga, a) =>
+    groups.forEach((gb, b) => {
+      if (b <= a) return;
+      const why: string[] = [];
+      const ax = axes(ga.strict).filter((x) => axes(gb.strict).includes(x));
+      if (ax.length > 0) why.push(`둘 다 ${ax.join('·')} 조건`);
+      if (allSlots(ga) && allSlots(gb)) why.push('둘 다 편성 전용 효과');
+      const wb = words(gb.label);
+      const shared = [...words(ga.label)].filter((w) => wb.has(w));
+      if (shared.length > 0) why.push(`라벨에 같은 낱말 ${shared.map((w) => `'${w}'`).join(', ')}`);
+      if (why.length > 0) out.push({ a, b, why });
+    }),
+  );
+  return out;
+}
+
+function sameCriterionLines(groups: BoardGroup[]): string[] {
+  const pairs = sameCriterionPairs(groups);
+  return [
+    `  같은 기준 묶음 (D-038, 한 세트에 하나만): ${pairs.length === 0 ? '없음' : `${pairs.length}쌍`}`,
+    ...pairs.map(({ a, b, why }) => `    확인: 묶음 ${a}(${groups[a]!.label}) · 묶음 ${b}(${groups[b]!.label}) — ${why.join(', ')}. 같은 축에서 값만 다르거나(A) 맞짝(B)이면 하나를 바꾼다. 주제만 가깝고 효과가 다르면(C) 둔다`),
+  ];
+}
+
+/**
+ * 함정·후보 판정에 쓰는 공통 속성: 출처(테마팩·융합·테마팩 재료 융합)와 라벨에 쓴 이름 글자.
+ * 티어·키워드는 뺀다. 키워드가 묶음 규칙이면 strict 조건이 이미 잡고, 규칙이 아닌데 넷이 우연히 같은 키워드면
+ * 다른 묶음 카드를 함정으로 보는 것은 과하다 (세트 9: 중지 소속 넷이 모두 타격). 그 경우는 2절 '값만으로 갈림'이 따로 본다.
+ */
+const trapAttr = (a: Attr): boolean => !a.text.startsWith('티어') && !a.text.startsWith('키워드');
+
+/**
+ * 함정 방향 (D-037). level은 실제로 골라내는 난이도(예상 풀이 순서)다.
+ * 미끼 묶음의 조건(strict·loose)이나 출처·키워드·라벨 글자 공통 속성에 맞는 다른 묶음 카드를 함정으로 보고,
+ * 그 카드의 집 묶음이 미끼 묶음보다 먼저 풀리는지 본다. 집이 나중이면 미끼 묶음을 고르는 데 더 어려운 지식이 든다.
+ * 마지막 8장의 두 묶음(풀이 순서 3·4번째) 사이는 함께 풀리므로 방향을 따지지 않는다.
+ */
+export function trapDirections(groups: BoardGroup[], byId?: Map<number, Gift>): { card: Gift; home: number; bait: number; ok: boolean }[] {
+  const out: { card: Gift; home: number; bait: number; ok: boolean }[] = [];
+  const order = groups.map((_, i) => i).sort((a, b) => (hintBefore(groups, a, b) ? -1 : 1));
+  const lastTwo = new Set(order.slice(2));
+  const hintBefore2 = (hi: number, bi: number): boolean => (lastTwo.has(hi) && lastTwo.has(bi)) || hintBefore(groups, hi, bi);
+  groups.forEach((b, bi) => {
+    // 티어와 무키워드는 함정 근거로 보지 않는다 (카드에 안 보이거나 너무 흔하다)
+    const attrs = groupAttrs(b, byId).filter(trapAttr);
+    const conds = [b.strict, b.loose ?? b.strict];
+    groups.forEach((h, hi) => {
+      if (hi === bi) return;
+      for (const c of h.gifts) {
+        if (conds.some((cd) => matchesCondition(c, cd)) || attrs.some((a) => a.test(c))) out.push({ card: c, home: hi, bait: bi, ok: hintBefore2(hi, bi) });
+      }
+    });
+  });
+  return out;
+}
+
+function trapDirectionLines(ctx: Ctx): string[] {
+  const groups = ctx.board.groups!;
+  const traps = trapDirections(groups, ctx.byId);
+  const head = `  함정 방향 (D-037, 집이 미끼 묶음보다 먼저 풀려야 한다. 마지막 8장의 두 묶음 사이는 무관): ${traps.length === 0 ? '조건·공통 속성으로 잡힌 함정 없음' : `${traps.length}개`}`;
+  const lines = traps.map(({ card, home, bait, ok }) => {
+    const text = `${card.nameKo} 집 묶음 ${home}(level ${groups[home]!.level}) → 미끼 묶음 ${bait}(level ${groups[bait]!.level} ${groups[bait]!.label})`;
+    return ok
+      ? `    괜찮음: ${text}`
+      : `    주의: ${text}. 미끼 묶음을 고르려면 더 어려운 집 묶음 지식이 든다. 겉 단서로 집이 보이지 않으면 미끼 묶음의 level을 집보다 높인다`;
+  });
+  return [head, ...lines];
 }
 
 function grepLines(ctx: Ctx, terms: string[]): string[] {
@@ -450,8 +553,16 @@ function grepLines(ctx: Ctx, terms: string[]): string[] {
   return out;
 }
 
+/** 테마팩 전용 융합: 재료가 모두 그 테마팩(원판·BokGak) 기프트인 융합 결과가 속하는 테마팩들 (D-039) */
+export function exclusiveFusionPacks(g: Gift, byId: Map<number, Gift>): string[] {
+  const ids = g.fusionOf ?? [];
+  if (ids.length === 0) return [];
+  const fams = ids.map((id) => new Set((byId.get(id)?.themePacks ?? []).map(packFamily)));
+  return [...fams[0]!].filter((f) => fams.every((x) => x.has(f)));
+}
+
 function bokgakLines(ctx: Ctx): string[] {
-  const out = ['== 5. BokGak판에만 있는 기프트 (D-028) =='];
+  const out = ['== 5. BokGak판 전용 기프트·테마팩 전용 융합 (D-028·D-039) =='];
   const used = new Set<string>();
   if (ctx.board.groups) {
     for (const g of ctx.board.groups) {
@@ -468,6 +579,7 @@ function bokgakLines(ctx: Ctx): string[] {
     for (const g of ctx.board.cards) {
       const packs = (g.themePacks ?? []).map((q) => q.trim());
       if (packs.includes(`${p} BokGak`) && !packs.includes(p)) hits.push(`  걸림: ${mark(ctx, g)} — '${p} BokGak'에만 있다. '${p}' 묶음이 있는 판에는 두지 않는다`);
+      if (exclusiveFusionPacks(g, ctx.byId).includes(p)) hits.push(`  걸림: ${mark(ctx, g)} — 재료가 모두 '${p}' 기프트인 전용 융합이다. 플레이어에게는 '${p}' 기프트라 '${p}' 묶음이 있는 판에는 두지 않는다 (D-039)`);
     }
   }
   out.push(...(hits.length > 0 ? hits : [`  없음 (본 테마팩: ${[...used].join(', ') || '없음'})`]));
@@ -515,7 +627,7 @@ function hintLines(ctx: Ctx): string[] {
           out.push(`  실패(D-022): ${me}가 ${there}의 판정 조건에도 맞는다. npm test가 잡는다`);
         }
         // (b) 눈에 보이는 공통 속성 (출처·라벨 글자)
-        for (const a of groupAttrs(other).filter((x) => x.visible)) {
+        for (const a of groupAttrs(other, ctx.byId).filter((x) => x.visible)) {
           if (a.test(c)) push(`${me} → ${there}의 '${a.text}'에도 맞는다${why}`, higher);
         }
         for (const x of other.gifts) {
@@ -546,7 +658,7 @@ function overlapLines(ctx: Ctx, puzzles: Puzzle[]): string[] {
   // 번호가 있으면 그보다 앞 세트하고만 비교한다 (그 세트를 만들 때 있던 세트)
   const no = ctx.board.no;
   const others = puzzles.filter((p) => p.id !== ctx.board.id && (no === undefined || p.no < no));
-  const out = [`== 7. 기존 세트와 겹침 (권고, 실패 아님${no === undefined ? '' : `, 세트 ${no}보다 앞 번호만`}) ==`];
+  const out = [`== 7. 기존 세트와 겹침 (참고만, D-036${no === undefined ? '' : `, 세트 ${no}보다 앞 번호만`}) ==`];
   if (others.length === 0) return [...out, '  기존 세트 없음'];
   const ex = existingGroups(others);
   const nos = [...new Set(others.map((p) => p.no))].sort((a, b) => a - b);
@@ -566,26 +678,23 @@ function overlapLines(ctx: Ctx, puzzles: Puzzle[]): string[] {
       out.push(`  묶음 ${gi} [${kind}${subject ? `: ${subject}` : ''}] ${grp.label}`);
       const run = streak(kindNos);
       const runText = run.length === 0 ? '' : ` — 직전 ${run.length}세트 연속(${run.join('·')})`;
-      // 테마팩은 테마팩이 다르면 이어 써도 된다. 같은 테마팩은 아래 '같은 대상'이 잡는다 (D-036)
-      const over =
-        run.length < 3 ? '' : kind === '출처·테마팩' ? '. 테마팩이 다르면 이어 써도 된다 (D-036)' : '. 주의(D-036): 연속 세 세트를 넘는다. 다른 종류로 바꾼다';
-      out.push(`    같은 종류: ${kindNos.length === 0 ? '없음' : `세트 ${kindNos.join('·')} (${kindNos.length}/${nos.length})`}${runText}${over}`);
+      out.push(`    같은 종류: ${kindNos.length === 0 ? '없음' : `세트 ${kindNos.join('·')} (${kindNos.length}/${nos.length})`}${runText}`);
       if (kind === '사람 판단(효과·뜻)' && sameKind.length > 0) out.push(`      라벨: ${sameKind.map((e) => `세트 ${e.setNo} '${e.label}'`).join(', ')}`);
       const sameLabel = ex.filter((e) => squash(e.label) === squash(grp.label));
-      if (sameLabel.length > 0) out.push(`    주의(D-036) 같은 라벨: ${sameLabel.map((e) => `세트 ${e.setNo}`).join(', ')}`);
+      if (sameLabel.length > 0) out.push(`    참고 같은 라벨: ${sameLabel.map((e) => `세트 ${e.setNo}`).join(', ')}`);
       const sameSubject = subject ? sameKind.filter((e) => e.subject === subject) : [];
-      if (sameSubject.length > 0) out.push(`    주의(D-036) 같은 대상: ${sameSubject.map((e) => `세트 ${e.setNo} '${e.label}'`).join(', ')}`);
+      if (sameSubject.length > 0) out.push(`    참고 같은 대상: ${sameSubject.map((e) => `세트 ${e.setNo} '${e.label}'`).join(', ')}`);
     });
     const comp = (ks: Kind[]): string => [...ks].sort().join(' + ');
     const mine = comp(groups.map((g) => conditionKind(g.strict)));
     const same = others.filter((p) => comp(p.groups.map((g) => conditionKind(g.predicate.strict))) === mine);
-    out.push(`  판 구성: ${mine}${same.length > 0 ? ` — 주의(D-036) 같은 구성: 세트 ${same.map((p) => p.no).join('·')}` : ''}`);
+    out.push(`  판 구성: ${mine}${same.length > 0 ? ` — 참고 같은 구성: 세트 ${same.map((p) => p.no).join('·')}` : ''}`);
   }
   const reuse = ex
     .map((e) => ({ e, shared: ctx.board.cards.filter((g) => e.keys.includes(normalizeKey(g.wikiKey))) }))
     .filter((r) => r.shared.length > 0);
   if (reuse.length === 0) out.push('  기존 세트에 나온 카드: 없음');
-  for (const r of reuse) out.push(`  ${r.shared.length >= 2 ? '주의(D-036): ' : ''}세트 ${r.e.setNo} '${r.e.label}'의 카드 ${r.shared.length}장: ${r.shared.map((g) => g.nameKo).join(', ')}`);
+  for (const r of reuse) out.push(`  ${r.shared.length >= 2 ? '참고: ' : ''}세트 ${r.e.setNo} '${r.e.label}'의 카드 ${r.shared.length}장: ${r.shared.map((g) => g.nameKo).join(', ')}`);
   return out;
 }
 
@@ -640,6 +749,71 @@ export function boardReport(board: Board, gifts: Gift[], puzzles: Puzzle[], opts
   out.push(...overlapLines(ctx, puzzles));
   if (board.groups) out.push(...validatorLines(board, gifts, puzzles));
   out.push(...effectBoardLines(board.cards, ctx.groupOf, board.groups?.map((g) => g.label) ?? null, opts.wiki));
+  if (board.groups) out.push(...flowLines(board.groups, ctx.byId));
+  return out;
+}
+
+/** 함정 판정에 쓰는 묶음 조건: strict·loose와 출처·키워드·라벨 글자 공통 속성 (티어·무키워드 제외) */
+function candidateTest(g: BoardGroup, byId?: Map<number, Gift>): (c: Gift) => boolean {
+  const conds = [g.strict, g.loose ?? g.strict];
+  const attrs = groupAttrs(g, byId).filter(trapAttr);
+  return (c) => g.gifts.includes(c) || conds.some((cd) => matchesCondition(c, cd)) || attrs.some((a) => a.test(c));
+}
+
+export interface SolveFlow {
+  /** 예상 풀이 순서 (묶음 인덱스, level 순, 같으면 배열 순) */
+  order: number[];
+  /** 단계마다 남은 묶음별 후보 수. stages[0]은 16장, [1]은 12장, [2]는 8장 */
+  stages: Map<number, number>[];
+  /** 마지막 8장에서 두 묶음의 조건에 다 맞는 카드 */
+  cross: Gift[];
+  /** 첫 줄(level 0 묶음)이 풀린 뒤에도 남는 함정 카드 */
+  liveTraps: Gift[];
+}
+
+/** 풀이 흐름 (D-037): 쉬운 줄 하나 → 12장에서 딱 4장인 묶음 → 마지막 8장에서 교차 함정 */
+export function solveFlow(groups: BoardGroup[], byId?: Map<number, Gift>): SolveFlow {
+  const order = groups.map((_, i) => i).sort((a, b) => (hintBefore(groups, a, b) ? -1 : 1));
+  const tests = groups.map((g) => candidateTest(g, byId));
+  const stages = [0, 1, 2].map((k) => {
+    const left = order.slice(k);
+    const pool = left.flatMap((gi) => groups[gi]!.gifts);
+    return new Map(left.map((gi) => [gi, pool.filter(tests[gi]!).length]));
+  });
+  const [a, b] = [order[2]!, order[3]!];
+  const cross = [...groups[a]!.gifts.filter(tests[b]!), ...groups[b]!.gifts.filter(tests[a]!)];
+  const live = trapDirections(groups, byId).filter((t) => t.home !== order[0]).map((t) => t.card);
+  return { order, stages, cross, liveTraps: [...new Set(live)] };
+}
+
+function flowLines(groups: BoardGroup[], byId?: Map<number, Gift>): string[] {
+  const f = solveFlow(groups, byId);
+  const name = (gi: number): string => `묶음 ${gi}(${groups[gi]!.label})`;
+  const counts = (m: Map<number, number>): string => [...m].map(([gi, n]) => `${name(gi)} ${n}장`).join(', ');
+  const out = ['== 10. 풀이 흐름 (D-037: 쉬운 줄 → 12장에서 딱 4장 → 마지막 8장 교차 함정) =='];
+  out.push('  후보 = 그 묶음 조건(strict·loose)이나 출처·키워드·라벨 글자 공통 속성에 맞는 남은 카드. 효과 묶음은 loose에 함정을 적어야 센다');
+  const s0 = f.stages[0]!.get(f.order[0]!)!;
+  out.push(`  16장: ${counts(f.stages[0]!)}`);
+  out.push(s0 === 4 ? `    괜찮음: 첫 줄 ${name(f.order[0]!)} 후보가 딱 4장` : `    주의: 첫 줄 ${name(f.order[0]!)} 후보가 ${s0}장. 첫 줄은 처음부터 딱 4장이어야 쉽게 빠진다`);
+  const s1 = f.stages[1]!.get(f.order[1]!)!;
+  const others1 = f.order.slice(2).map((gi) => f.stages[1]!.get(gi)!);
+  out.push(`  12장: ${counts(f.stages[1]!)}`);
+  out.push(s1 === 4 ? `    괜찮음: ${name(f.order[1]!)} 후보가 딱 4장` : `    주의: ${name(f.order[1]!)} 후보가 ${s1}장. 12장 단계에서 딱 4장인 묶음이 다음 줄이 된다`);
+  out.push(others1.some((n) => n > 4) ? '    괜찮음: 남은 묶음 중 후보가 4장보다 많은 묶음이 있다 (함정이 살아 있다)' : '    참고: 12장 단계에 함정이 없다. 남은 묶음이 모두 딱 4장이다');
+  out.push(`  8장: ${counts(f.stages[2]!)}`);
+  out.push(
+    f.cross.length > 0
+      ? `    괜찮음: 마지막 두 묶음 사이 교차 함정 ${f.cross.map((c) => c.nameKo).join(', ')}`
+      : '    주의: 마지막 8장에 두 묶음 조건에 다 맞는 카드가 없다. 마지막 고민거리가 지식뿐이다',
+  );
+  const n = f.liveTraps.length;
+  out.push(
+    n >= 1 && n <= 3
+      ? `  첫 줄 뒤에도 남는 함정 ${n}장 (1~3장 권장, 실수 4번보다 적게): ${f.liveTraps.map((c) => c.nameKo).join(', ')}`
+      : n === 0
+        ? '  주의: 첫 줄 뒤에 남는 함정이 없다. level 0에 집이 있는 함정은 첫 줄과 함께 사라진다'
+        : `  주의: 첫 줄 뒤에도 남는 함정 ${n}장. 실수 4번에 비해 많다 (1~3장 권장): ${f.liveTraps.map((c) => c.nameKo).join(', ')}`,
+  );
   return out;
 }
 
@@ -743,6 +917,7 @@ const USAGE = [
   '  fusion                                 융합으로만 나오는 기프트와 재료',
   '  tags [ID]                              상태 효과 ID 목록 / 그 ID의 기프트 (쓰임별, 강화판 변화)',
   '  slots [번호]                           편성 N번 전용 효과 / 그 번호의 기프트 (강화판 변화)',
+  '  factions [소속]                        설명문의 소속 계열 / 그 소속이 나오는 기프트',
   '  board <판.txt|퍼즐.json> [--grep <글자>]... [--draft | --out <새 경로>]',
 ].join('\n');
 
@@ -782,6 +957,8 @@ export function runDraft(argv: string[], opts: DraftCliOptions, log: (l: string)
       return print(tagsReport(gifts, loadWiki(), rest.join(' ')));
     case 'slots':
       return print(slotsReport(gifts, loadWiki(), rest.join(' ')));
+    case 'factions':
+      return print(factionsReport(gifts, rest.join(' ')));
     case 'board':
       break;
     default:

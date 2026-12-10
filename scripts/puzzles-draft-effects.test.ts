@@ -4,9 +4,12 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { Gift } from '../src/types.ts';
 import {
+  descFactions,
   descSlots,
   descTags,
   effectBoardLines,
+  factionFamily,
+  factionsReport,
   giftEffects,
   latestWikiPath,
   mentionsFormation,
@@ -156,5 +159,36 @@ describe('판 보고서 9절', () => {
     expect(out).toContain('  - | 메스 | 편성 4번 | [Agility]');
     expect(out).toContain('위키 스냅샷이 없어');
     expect(out).not.toContain('강화판 확인:');
+  });
+});
+
+describe('소속', () => {
+  it('설명문에서 소속 이름을 뽑고 계열로 묶는다', () => {
+    expect(descFactions('중지 소속 인격은 효과가 강화되어 코인 위력 +2')).toEqual(['중지']);
+    expect(descFactions('코인 위력 +1 - 중지 소속 인격일 경우 효과를 대신하여')).toEqual(['중지']);
+    expect(descFactions('턴 당 1회) 섕크 협회 소속 인격은 신속 1 얻음')).toEqual(['섕크 협회']);
+    expect(descFactions('위력 +3 N사 광신도 소속 인격')).toEqual(['N사 광신도']);
+    expect(descFactions('턴 종료 시 흑수 - 묘 소속이면')).toEqual(['흑수 - 묘']);
+    expect(descFactions('흑수-유 소속 인격이')).toEqual(['흑수-유']);
+    expect(descFactions('얻음. 검계 또는 흑운회 소속 인격')).toEqual(['흑운회', '검계']);
+    expect(descFactions('같은 소속의 인격이 피격 시, 해당 소속')).toEqual([]);
+    expect(factionFamily('흑수 - 묘')).toBe('흑수');
+    expect(factionFamily('흑수-유')).toBe('흑수');
+    expect(factionFamily('약지 신체파')).toBe('약지');
+    expect(factionFamily('섕크 협회')).toBe('섕크 협회');
+  });
+
+  it('factions 보고서와 판 보고서 9절의 소속 값', () => {
+    const fx = [
+      gift(11, '규율', '타격 기본 스킬의 코인 위력 +1, 중지 소속 인격은 효과가 강화'),
+      gift(12, '장부', '중지 소속 인격이 턴 시작 시 [HitResultUp] 1 얻음'),
+      gift(13, '삿갓', '턴 종료 시 흑수 - 묘 소속이면 [Agility] 2 얻음'),
+    ];
+    expect(factionsReport(fx).join('\n')).toContain('  중지 2');
+    expect(factionsReport(fx, '흑수 - 묘').join('\n')).toContain("'흑수' 소속이 나오는 기프트 1장");
+    expect(factionsReport(fx, '없음')[0]).toContain('없다');
+    const out = effectBoardLines(fx, new Map([[11, 0], [12, 0], [13, 1]]), ['a', 'b'], undefined).join('\n');
+    expect(out).toContain('  0 | 규율 | - | - | 소속 중지');
+    expect(out).toContain('소속 중지 2');
   });
 });
