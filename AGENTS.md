@@ -37,6 +37,7 @@ T1(스캐폴딩) 완료 후 유효하다. T1이 실제 스크립트 이름을 �
 | `npm run data:fetch` | 위키 원본과 로컬라이즈 추출본을 `data/raw/`에 날짜별로 저장 (로컬라이즈 원본은 `data/cache/`, D-013) |
 | `npm run data:build` | 원본을 결합해 `src/data/gifts.json` 생성 |
 | `npm run puzzles:check` | 모든 퍼즐의 정답 유일성·함정 규칙 검증 |
+| `npm run puzzles:draft -- <명령>` | 세트 작성 도우미 (읽기 전용, D-035). 후보 찾기·판 보고서·초안. 쓰는 순서는 `docs/PUZZLE_DESIGN.md` "세트 만드는 순서" |
 
 ## 폴더 구조 (목표)
 
