@@ -1,0 +1,188 @@
+{
+  "id": "09-jungji",
+  "no": 9,
+  "title": "중지",
+  "groups": [
+    {
+      "level": 0,
+      "label": "중지 소속을 챙기는 기프트",
+      "note": "중지의 규율·앙갚음 장부 : 번외도 코인 위력을 올리고 번외는 체력도 회복하지만 중지 묶음",
+      "members": [
+        "The Book of Vengeance",
+        "Stolen Fixer Magazine",
+        "Rules of the Middle",
+        "The Book of Vengeance: Annex"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "The Book of Vengeance",
+            "Stolen Fixer Magazine",
+            "Rules of the Middle",
+            "The Book of Vengeance: Annex"
+          ]
+        }
+      }
+    },
+    {
+      "level": 1,
+      "label": "코인 위력을 올리는 기프트",
+      "note": "중지의 규율·번외도 코인 위력을 올리지만 중지 묶음. 마에스트로 링은 출혈이지만 여기",
+      "members": [
+        "The Abandoned Oracle",
+        "Imperfect Eye of Precognition",
+        "A Maestro's Ring-Turned-Artwork",
+        "Imitative Generator"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "The Abandoned Oracle",
+            "Imperfect Eye of Precognition",
+            "A Maestro's Ring-Turned-Artwork",
+            "Imitative Generator"
+          ]
+        },
+        "loose": {
+          "members": [
+            "The Abandoned Oracle",
+            "Imperfect Eye of Precognition",
+            "A Maestro's Ring-Turned-Artwork",
+            "Imitative Generator",
+            "Rules of the Middle",
+            "The Book of Vengeance: Annex"
+          ]
+        }
+      }
+    },
+    {
+      "level": 2,
+      "label": "체력을 회복하는 기프트",
+      "note": "번외도 체력을 회복하지만 중지 묶음. 혈향도래는 출혈이지만 여기",
+      "members": [
+        "Homeward",
+        "First-aid Kit",
+        "Compression Bandage",
+        "Sanguine Fragrance Descends"
+      ],
+      "predicate": {
+        "strict": {
+          "members": [
+            "Homeward",
+            "First-aid Kit",
+            "Compression Bandage",
+            "Sanguine Fragrance Descends"
+          ]
+        },
+        "loose": {
+          "members": [
+            "Homeward",
+            "First-aid Kit",
+            "Compression Bandage",
+            "Sanguine Fragrance Descends",
+            "The Book of Vengeance: Annex"
+          ]
+        }
+      }
+    },
+    {
+      "level": 3,
+      "label": "출혈 기프트",
+      "note": "마에스트로 링(코인 위력)과 혈향도래(체력 회복)도 출혈이지만 다른 묶음",
+      "members": [
+        "Grimy Iron Stake",
+        "Rusted Cutting Knife",
+        "Millarca",
+        "Ruptured Blood Sac"
+      ],
+      "predicate": {
+        "strict": {
+          "keyword": "bleed"
+        }
+      }
+    }
+  ],
+  "verifiedAt": "2026-12-11",
+  "snapshot": {
+    "The Book of Vengeance": {
+      "tier": "IV",
+      "keyword": "blunt",
+      "nameKo": "앙갚음 장부"
+    },
+    "Stolen Fixer Magazine": {
+      "tier": "III",
+      "keyword": "blunt",
+      "nameKo": "도둑맞은 해결사 잡지"
+    },
+    "Rules of the Middle": {
+      "tier": "IV",
+      "keyword": "blunt",
+      "nameKo": "중지의 규율"
+    },
+    "The Book of Vengeance: Annex": {
+      "tier": "IV",
+      "keyword": "blunt",
+      "nameKo": "앙갚음 장부 : 번외"
+    },
+    "The Abandoned Oracle": {
+      "tier": "IV",
+      "keyword": "sinking",
+      "nameKo": "남겨진 신탁"
+    },
+    "Imperfect Eye of Precognition": {
+      "tier": "IV",
+      "keyword": "tremor",
+      "nameKo": "불완전한 예지안"
+    },
+    "A Maestro's Ring-Turned-Artwork": {
+      "tier": "IV",
+      "keyword": "bleed",
+      "nameKo": "작품이 된 마에스트로 링"
+    },
+    "Imitative Generator": {
+      "tier": "III",
+      "keyword": "charge",
+      "nameKo": "모조발전기"
+    },
+    "Homeward": {
+      "tier": "II",
+      "keyword": "none",
+      "nameKo": "귀로"
+    },
+    "First-aid Kit": {
+      "tier": "III",
+      "keyword": "none",
+      "nameKo": "휴대용 구급상자"
+    },
+    "Compression Bandage": {
+      "tier": "II",
+      "keyword": "blunt",
+      "nameKo": "압박 붕대"
+    },
+    "Sanguine Fragrance Descends": {
+      "tier": "III",
+      "keyword": "bleed",
+      "nameKo": "혈향도래"
+    },
+    "Grimy Iron Stake": {
+      "tier": "I",
+      "keyword": "bleed",
+      "nameKo": "늘어붙은 쇠말뚝"
+    },
+    "Rusted Cutting Knife": {
+      "tier": "III",
+      "keyword": "bleed",
+      "nameKo": "녹슨 커터 나이프"
+    },
+    "Millarca": {
+      "tier": "II",
+      "keyword": "bleed",
+      "nameKo": "밀라르카"
+    },
+    "Ruptured Blood Sac": {
+      "tier": "III",
+      "keyword": "bleed",
+      "nameKo": "찢어진 피주머니"
+    }
+  }
+}
