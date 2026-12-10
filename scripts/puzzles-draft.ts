@@ -5,6 +5,8 @@
 //   npm run puzzles:draft -- find <글자>                    이름·wikiKey·설명문에서 찾기 (데이터 전체)
 //   npm run puzzles:draft -- pack [테마팩]                  테마팩 목록 / 그 테마팩(원판·BokGak)의 고유 기프트와 그걸 재료로 쓰는 융합
 //   npm run puzzles:draft -- fusion                        융합으로만 나오는 기프트와 재료
+//   npm run puzzles:draft -- tags [ID]                      설명문의 상태 효과 ID 목록 / 그 ID의 기프트를 쓰임별로 (강화판 변화 포함)
+//   npm run puzzles:draft -- slots [번호]                   편성 N번 전용 효과 장수 / 그 번호의 기프트 (강화판 변화 포함)
 //   npm run puzzles:draft -- board <판.txt|퍼즐.json> [--grep <글자>]... [--draft | --out <새 경로>]
 import { existsSync, readdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
@@ -13,6 +15,7 @@ import { KEYWORD_KO } from '../src/game/labels.ts';
 import { normalizeKey } from '../src/keys.ts';
 import { matchesCondition, validatePuzzle } from '../src/puzzle/validate.ts';
 import type { Condition, Gift, GiftData, Keyword, Puzzle } from '../src/types.ts';
+import { effectBoardLines, latestWikiPath, parseWikiVariants, slotsReport, tagsReport, type WikiIndex } from './puzzles-draft-effects.ts';
 
 // ── 판 파일 읽기 ──
 
@@ -620,9 +623,11 @@ function validatorLines(board: Board, gifts: Gift[], puzzles: Puzzle[]): string[
 
 export interface BoardOptions {
   grep?: string[];
+  /** 위키 강화판 색인. 없으면 9절에서 강화판 확인을 건너뛴다 */
+  wiki?: WikiIndex;
 }
 
-/** 판 보고서 전체. 묶음이 없으면 1·2·4·5·7절만 낸다. */
+/** 판 보고서 전체. 묶음이 없으면 1·2·4·5·7·9절만 낸다. */
 export function boardReport(board: Board, gifts: Gift[], puzzles: Puzzle[], opts: BoardOptions = {}): string[] {
   const ctx = makeCtx(board, gifts);
   const head = `판: ${board.title ?? '(제목 없음)'} — 카드 ${board.cards.length}장, ${board.groups ? '4묶음' : '묶음 없음(후보 목록)'}${board.fromPuzzle ? ', 퍼즐 JSON의 판정 조건' : ''}`;
@@ -634,6 +639,7 @@ export function boardReport(board: Board, gifts: Gift[], puzzles: Puzzle[], opts
   if (board.groups) out.push(...hintLines(ctx));
   out.push(...overlapLines(ctx, puzzles));
   if (board.groups) out.push(...validatorLines(board, gifts, puzzles));
+  out.push(...effectBoardLines(board.cards, ctx.groupOf, board.groups?.map((g) => g.label) ?? null, opts.wiki));
   return out;
 }
 
@@ -724,6 +730,8 @@ export interface DraftCliOptions {
   root: string;
   giftsPath: string;
   puzzlesDir: string;
+  /** 위키 스냅샷 폴더. 없으면 <root>/data/raw */
+  rawDir?: string;
   cwd?: string;
 }
 
@@ -733,6 +741,8 @@ const USAGE = [
   '  find <글자>                             이름·wikiKey·설명문에서 찾기',
   '  pack [테마팩]                           테마팩 목록 / 그 테마팩의 고유 기프트',
   '  fusion                                 융합으로만 나오는 기프트와 재료',
+  '  tags [ID]                              상태 효과 ID 목록 / 그 ID의 기프트 (쓰임별, 강화판 변화)',
+  '  slots [번호]                           편성 N번 전용 효과 / 그 번호의 기프트 (강화판 변화)',
   '  board <판.txt|퍼즐.json> [--grep <글자>]... [--draft | --out <새 경로>]',
 ].join('\n');
 
@@ -749,6 +759,10 @@ export function runDraft(argv: string[], opts: DraftCliOptions, log: (l: string)
   }
   const gifts = (JSON.parse(readText(opts.giftsPath)) as GiftData).gifts;
   const puzzles = loadPuzzles(opts.puzzlesDir, log);
+  const loadWiki = (): WikiIndex | undefined => {
+    const path = latestWikiPath(opts.rawDir ?? join(opts.root, 'data', 'raw'));
+    return path ? parseWikiVariants(readText(path)) : undefined;
+  };
   const print = (lines: string[]): number => {
     for (const l of lines) log(l);
     return 0;
@@ -764,6 +778,10 @@ export function runDraft(argv: string[], opts: DraftCliOptions, log: (l: string)
       return print(packReport(gifts, rest.join(' ')));
     case 'fusion':
       return print(fusionReport(gifts));
+    case 'tags':
+      return print(tagsReport(gifts, loadWiki(), rest.join(' ')));
+    case 'slots':
+      return print(slotsReport(gifts, loadWiki(), rest.join(' ')));
     case 'board':
       break;
     default:
@@ -827,7 +845,7 @@ export function runDraft(argv: string[], opts: DraftCliOptions, log: (l: string)
     writeFileSync(resolve(opts.cwd ?? process.cwd(), outPath!), json);
     log(`초안을 썼다: ${outPath}`);
   }
-  return print(boardReport(board, gifts, puzzles, { grep }));
+  return print(boardReport(board, gifts, puzzles, { grep, wiki: loadWiki() }));
 }
 
 const root = fileURLToPath(new URL('..', import.meta.url));

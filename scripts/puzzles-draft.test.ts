@@ -455,6 +455,33 @@ describe('runDraft (CLI)', () => {
     expect(run('board', 'short.txt', '--draft').out).toContain('4묶음 × 4장일 때만');
   });
 
+  it('tags·slots와 판 보고서 9절: rawDir의 위키 스냅샷으로 강화판을 본다', () => {
+    const g = gifts();
+    g[12]!.descKo = '[편성 4번 인격 전용 효과] [Agility] 1 얻음';
+    writeFileSync(giftsPath, JSON.stringify({ generatedAt: '2026-12-11', sources: [], gifts: g }));
+    const raw = join(root, 'raw');
+    mkdirSync(raw);
+    writeFileSync(
+      join(raw, 'wiki-egogift-2026-12-09.lua'),
+      [
+        '\t["Fake 12"] = { name = "Fake 12", desc = "[Effects apply only to #4 Deployed Identity]", tier = "EX" },',
+        '\t["Fake 12+"] = { name = "Fake 12+", desc = "[Effects apply only to #4, #5 Deployed Identities]", tier = "EX" },',
+      ].join('\n'),
+    );
+    const runRaw = (...argv: string[]) => {
+      const lines: string[] = [];
+      const code = runDraft(argv, { root, giftsPath, puzzlesDir, rawDir: raw, cwd: root }, (l) => lines.push(l));
+      return { code, out: lines.join('\n') };
+    };
+    expect(runRaw('slots', '4').out).toContain('파도(EX) = Fake 12 [4번] — 강화하면 바뀜: 기본 4번 → +1 4·5번');
+    expect(runRaw('tags', 'Agility').out).toContain('  얻음: 1장\n    파도(EX) = Fake 12');
+    const board = runRaw('board', 'plan.txt').out;
+    expect(board).toContain('== 9. 상태 효과·편성 번호');
+    expect(board).toContain('파도[묶음 3] — 편성 기본 4번 → +1 4·5번');
+    // 위키 스냅샷이 없으면 강화판 확인을 건너뛴다고 알린다
+    expect(run('slots').out).toContain('위키 스냅샷이 없어');
+  });
+
   it('find·pack·fusion·sets', () => {
     expect(run('find', '코스트').out).toContain("설명문에 '코스트': 5개");
     expect(run('find').code).toBe(1);
