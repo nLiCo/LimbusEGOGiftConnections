@@ -140,6 +140,74 @@ function shapeProblems(puzzle: unknown): string[] {
 
 const label = (g: Gift): string => `${g.wikiKey}(${g.nameKo})`;
 
+// ── 판 검사 (경고 A·B, D-040). puzzles:draft 판 보고서 2절·6절도 이 함수들을 쓴다 ──
+
+/** 판 검사에 쓰는 묶음 모양. 검증기는 퍼즐에서, 판 보고서는 판 파일에서 만든다. */
+export interface GroupView {
+  level: number;
+  strict: Condition;
+  /** members 순서 그대로. 처음 두 장이 힌트 (D-014) */
+  gifts: Gift[];
+}
+
+/** 묶음 i가 묶음 j보다 먼저 힌트로 나오는가. level이 같으면 배열 순서 (D-017) */
+export function hintBefore(groups: readonly { level: number }[], i: number, j: number): boolean {
+  return groups[i]!.level < groups[j]!.level || (groups[i]!.level === groups[j]!.level && i < j);
+}
+
+export interface ExactFour {
+  value: string;
+  set: Gift[];
+  /** 그 넷과 같은 묶음 인덱스. 없으면 -1 (규칙 4 실패) */
+  group: number;
+  /** 그 묶음의 strict가 이 값 자체(keyword·tier)인가 */
+  labelIsValue: boolean;
+}
+
+/**
+ * 판 카드에서 티어 또는 키워드 값별로 정확히 4장인 값. 무키워드(none)도 한 값으로 센다 (규칙 4와 같다).
+ * 순서는 카드 순서대로 값이 처음 나온 순서다.
+ */
+export function exactFourValues(cards: Gift[], groups: GroupView[] | null, field: 'tier' | 'keyword'): ExactFour[] {
+  const by = new Map<string, Gift[]>();
+  for (const g of cards) by.set(g[field], [...(by.get(g[field]) ?? []), g]);
+  return [...by]
+    .filter(([, set]) => set.length === PER_SLOT)
+    .map(([value, set]) => {
+      const group = groups ? groups.findIndex((grp) => set.every((x) => grp.gifts.includes(x))) : -1;
+      const strict = group >= 0 ? groups![group]!.strict : undefined;
+      const labelIsValue = strict !== undefined && (field === 'keyword' ? strict.keyword === value : strict.tier === value);
+      return { value, set, group, labelIsValue };
+    });
+}
+
+export interface HintFusion {
+  /** 힌트 카드의 묶음 */
+  group: number;
+  card: Gift;
+  /** 재료 카드와 그 묶음 (판 위 다른 묶음) */
+  material: Gift;
+  materialGroup: number;
+  /** 재료 묶음이 힌트 묶음보다 늦게 힌트로 나온다 = 힌트 때 아직 안 풀려 있을 수 있다 */
+  materialLater: boolean;
+}
+
+/** 각 묶음 처음 두 장 중, 판 위 다른 묶음 카드를 재료(fusionOf)로 하나라도 쓴 융합. 재료 하나마다 한 줄 */
+export function hintFusions(groups: GroupView[]): HintFusion[] {
+  const out: HintFusion[] = [];
+  groups.forEach((grp, gi) => {
+    for (const card of grp.gifts.slice(0, 2)) {
+      groups.forEach((other, oj) => {
+        if (oj === gi) return;
+        for (const material of other.gifts) {
+          if ((card.fusionOf ?? []).includes(material.id)) out.push({ group: gi, card, material, materialGroup: oj, materialLater: hintBefore(groups, gi, oj) });
+        }
+      });
+    }
+  });
+  return out;
+}
+
 export function validatePuzzle(puzzle: Puzzle, gifts: Gift[]): ValidationResult {
   const errors: Issue[] = [];
   const warnings: string[] = [];
@@ -244,6 +312,23 @@ export function validatePuzzle(puzzle: Puzzle, gifts: Gift[]): ValidationResult 
   for (const { value, set } of overlaps('tier')) fail(4, `티어 ${value} 기프트가 정확히 4개다. 의도한 묶음이 아닌 다른 정답이 된다: ${set.map(label).join(', ')}`);
   for (const { value, set } of overlaps('keyword')) fail(4, `키워드 ${value} 기프트가 정확히 4개다. 의도한 묶음이 아닌 다른 정답이 된다: ${set.map(label).join(', ')}`);
   for (const { value, set } of overlaps('sin')) warnings.push(`죄악 속성 ${value} 기프트가 정확히 4개다: ${set.map(label).join(', ')}`);
+
+  // ── 경고 A·B (실패 아님, D-040) ──
+  const views: GroupView[] = groups.map((g, s) => ({ level: g.level, strict: g.predicate.strict, gifts: resolved[s]! }));
+  const glabel = (s: number): string => `묶음 ${s}(${groups[s]!.label})`;
+  for (const field of ['tier', 'keyword'] as const) {
+    const name = field === 'tier' ? '티어' : '키워드';
+    for (const f of exactFourValues(flat, views, field)) {
+      if (f.group < 0 || f.labelIsValue) continue;
+      warnings.push(`${name} ${f.value} 기프트가 정확히 4개이고 ${glabel(f.group)}과 같다. 라벨 조건이 이 ${name}가 아니라서 ${name}만으로 묶음이 갈린다: ${f.set.map(label).join(', ')}`);
+    }
+  }
+  for (const h of hintFusions(views)) {
+    if (!h.materialLater) continue;
+    warnings.push(
+      `${glabel(h.group)}의 힌트 카드 ${label(h.card)}은(는) ${glabel(h.materialGroup)}의 ${label(h.material)}을(를) 재료로 만든 융합이다. 그 묶음(level ${groups[h.materialGroup]!.level})이 힌트 때 아직 안 풀려 있을 수 있다`,
+    );
+  }
 
   // ── 규칙 7: 스냅샷 (D-010) ──
   if (puzzle.snapshot === undefined) {

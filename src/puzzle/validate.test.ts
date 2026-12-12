@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Condition, Gift } from '../types.ts';
 import { basePuzzle, clone, fakeGifts, key } from './testkit.ts';
-import { countPartitions, makeSnapshot, matchesCondition, validatePuzzle } from './validate.ts';
+import { countPartitions, exactFourValues, hintFusions, makeSnapshot, matchesCondition, validatePuzzle } from './validate.ts';
 
 const gift = (over: Partial<Gift> = {}): Gift => ({ ...fakeGifts()[0]!, ...over });
 /** 규칙 1~6 결과만 본다. 스냅샷이 없는 퍼즐도 이 규칙들은 따로 확인할 수 있다. */
@@ -369,6 +369,115 @@ describe('validatePuzzle: 규칙 4·5·6 (우연한 겹침)', () => {
     const r = check16(basePuzzle(), gifts);
     expect(r.ok).toBe(true);
     expect(r.warnings.some((w) => w.includes('wrath'))).toBe(true);
+  });
+});
+
+describe('validatePuzzle: 경고 A (값만으로 묶음이 갈림, D-040)', () => {
+  const warnA = (r: ReturnType<typeof validatePuzzle>): string[] => r.warnings.filter((w) => w.includes('만으로 묶음이 갈린다'));
+
+  it('조건이 그 값이면 경고하지 않는다 (기준 퍼즐: 화상 4장 = 화상 묶음, V티어 4장 = V티어 묶음)', () => {
+    expect(warnA(check16(basePuzzle(), fakeGifts()))).toEqual([]);
+  });
+
+  it('티어 4장이 한 묶음과 같은데 그 묶음 조건이 티어가 아니면 경고한다. 실패는 아니다', () => {
+    const p = basePuzzle();
+    p.groups[3]!.predicate = { strict: { members: [key(12), key(13), key(14), key(15)] } };
+    const r = check16(p, fakeGifts());
+    expect(r.ok).toBe(true);
+    expect(warnA(r)).toEqual([
+      '티어 V 기프트가 정확히 4개이고 묶음 3(티어 V)과 같다. 라벨 조건이 이 티어가 아니라서 티어만으로 묶음이 갈린다: Fake Gift 12(가짜12), Fake Gift 13(가짜13), Fake Gift 14(가짜14), Fake Gift 15(가짜15)',
+    ]);
+  });
+
+  it('키워드도 같다', () => {
+    const p = basePuzzle();
+    p.groups[0]!.predicate = { strict: { members: [key(0), key(1), key(2), key(3)] } };
+    const w = warnA(check16(p, fakeGifts()));
+    expect(w).toHaveLength(1);
+    expect(w[0]).toContain('키워드 burn 기프트가 정확히 4개이고 묶음 0(화상)과 같다');
+  });
+
+  it('무키워드(none)도 한 값으로 센다. 조건이 keyword none이면 경고하지 않는다', () => {
+    const gifts = fakeGifts();
+    gifts[12]!.keyword = 'none';
+    gifts[15]!.keyword = 'none'; // none: 12·13·14·15 = 티어 V 묶음
+    expect(warnA(check16(basePuzzle(), gifts))).toEqual([expect.stringContaining('키워드 none 기프트가 정확히 4개이고 묶음 3(티어 V)')]);
+    const p = basePuzzle();
+    p.groups[3]!.predicate = { strict: { tier: 'V', keyword: 'none' } };
+    expect(warnA(check16(p, gifts))).toEqual([]);
+  });
+
+  it('tierMin·tierMax는 그 값으로 보지 않는다 (판 보고서 2절과 같다)', () => {
+    const p = basePuzzle();
+    p.groups[3]!.predicate = { strict: { tierMin: 'V' } };
+    expect(warnA(check16(p, fakeGifts()))).toHaveLength(1);
+  });
+
+  it('4장이 묶음과 다르면 경고가 아니라 규칙 4 실패만 낸다', () => {
+    const gifts = fakeGifts();
+    gifts[4]!.tier = 'III'; // III: 3·4·7 → 3장
+    gifts[5]!.tier = 'III'; // III: 3·4·5·7 → 4장, 한 묶음이 아님
+    const r = check16(basePuzzle(), gifts);
+    expect(ruleNumbers(r)).toContain(4);
+    expect(warnA(r)).toEqual([]);
+  });
+
+  it('exactFourValues: 정확히 4장인 값과 묶음·라벨 여부', () => {
+    const gifts = fakeGifts();
+    const groups = basePuzzle().groups.map((g, s) => ({ level: g.level, strict: g.predicate.strict, gifts: gifts.slice(s * 4, s * 4 + 4) }));
+    expect(exactFourValues(gifts, groups, 'tier').map((f) => [f.value, f.group, f.labelIsValue])).toEqual([['V', 3, true]]);
+    expect(exactFourValues(gifts, groups, 'keyword').map((f) => [f.value, f.group, f.labelIsValue])).toEqual([['burn', 0, true]]);
+    expect(exactFourValues(gifts, null, 'tier').map((f) => [f.value, f.group])).toEqual([['V', -1]]);
+  });
+});
+
+describe('validatePuzzle: 경고 B (힌트 두 장이 다른 묶음 재료로 만든 융합, D-040)', () => {
+  const warnB = (r: ReturnType<typeof validatePuzzle>): string[] => r.warnings.filter((w) => w.includes('재료로 만든 융합'));
+
+  it('힌트 카드가 level이 더 높은 묶음 카드를 재료로 만든 융합이면 경고한다. 실패는 아니다', () => {
+    const gifts = fakeGifts();
+    gifts[4]!.fusionOf = [gifts[0]!.id, gifts[12]!.id]; // 묶음 1의 첫 장. 재료 하나는 묶음 0(낮음), 하나는 묶음 3(높음)
+    const r = check16(basePuzzle(), gifts);
+    expect(r.ok).toBe(true);
+    expect(warnB(r)).toEqual([
+      '묶음 1(사람이 고른 넷)의 힌트 카드 Fake Gift 4(가짜4)은(는) 묶음 3(티어 V)의 Fake Gift 12(가짜12)을(를) 재료로 만든 융합이다. 그 묶음(level 3)이 힌트 때 아직 안 풀려 있을 수 있다',
+    ]);
+  });
+
+  it('재료가 level이 더 낮은 묶음 카드면 경고하지 않는다', () => {
+    const gifts = fakeGifts();
+    gifts[12]!.fusionOf = [gifts[4]!.id]; // 묶음 3의 첫 장, 재료는 묶음 1
+    expect(warnB(check16(basePuzzle(), gifts))).toEqual([]);
+  });
+
+  it('처음 두 장이 아니거나, 재료가 판 밖이거나 같은 묶음이면 경고하지 않는다', () => {
+    const gifts = fakeGifts();
+    gifts[6]!.fusionOf = [gifts[12]!.id]; // 묶음 1의 셋째 장
+    gifts[5]!.fusionOf = [123456]; // 판 밖 재료
+    gifts[8]!.fusionOf = [gifts[9]!.id]; // 같은 묶음
+    expect(warnB(check16(basePuzzle(), gifts))).toEqual([]);
+  });
+
+  it('level이 같으면 groups 순서로 뒤 묶음을 더 늦게 본다 (D-017)', () => {
+    const gifts = fakeGifts();
+    gifts[4]!.fusionOf = [gifts[12]!.id]; // 묶음 1 → 묶음 3 재료
+    gifts[13]!.fusionOf = [gifts[5]!.id]; // 묶음 3 → 묶음 1 재료
+    const p = basePuzzle();
+    p.groups.forEach((g) => (g.level = 1));
+    const w = warnB(check16(p, gifts));
+    expect(w).toHaveLength(1);
+    expect(w[0]).toContain('묶음 1(사람이 고른 넷)의 힌트 카드 Fake Gift 4');
+  });
+
+  it('hintFusions는 방향과 상관없이 모두 내고 materialLater로 가른다', () => {
+    const gifts = fakeGifts();
+    gifts[4]!.fusionOf = [gifts[12]!.id];
+    gifts[12]!.fusionOf = [gifts[4]!.id];
+    const groups = basePuzzle().groups.map((g, s) => ({ level: g.level, strict: g.predicate.strict, gifts: gifts.slice(s * 4, s * 4 + 4) }));
+    expect(hintFusions(groups).map((h) => [h.card.id, h.material.id, h.materialGroup, h.materialLater])).toEqual([
+      [gifts[4]!.id, gifts[12]!.id, 3, true],
+      [gifts[12]!.id, gifts[4]!.id, 1, false],
+    ]);
   });
 });
 

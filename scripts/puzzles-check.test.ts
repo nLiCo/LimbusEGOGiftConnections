@@ -117,6 +117,21 @@ describe('runCheck', () => {
     expect(r.code).toBe(1);
     expect(r.out).toContain('no');
   });
+
+  it('경고 A·B가 있어도 실패가 아니면 종료 코드 0 (D-040)', () => {
+    const gifts = fakeGifts();
+    gifts[4]!.fusionOf = [gifts[12]!.id];
+    writeGifts(gifts);
+    const p = stampedPuzzle();
+    p.groups[3]!.predicate = { strict: { members: [key(12), key(13), key(14), key(15)] } };
+    writePuzzle(p);
+    const r = run();
+    expect(r.code).toBe(0);
+    expect(r.out).toContain('fake-set.json: 통과');
+    expect(r.out).toContain('  경고: 티어 V 기프트가 정확히 4개이고 묶음 3(티어 V)과 같다');
+    expect(r.out).toContain('  경고: 묶음 1(사람이 고른 넷)의 힌트 카드 Fake Gift 4(가짜4)은(는) 묶음 3(티어 V)의 Fake Gift 12(가짜12)을(를) 재료로 만든 융합이다');
+    expect(r.out).toContain('통과 1, 실패 0');
+  });
 });
 
 describe('runCheck --stamp', () => {

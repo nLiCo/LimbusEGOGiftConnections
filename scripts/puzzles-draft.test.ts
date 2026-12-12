@@ -352,7 +352,7 @@ describe('boardReport', () => {
 
   it('힌트 카드가 더 높은 level 묶음의 카드로 만든 융합이면 주의, 낮으면 괜찮음 (세트 5 리뷰)', () => {
     const out = report(board());
-    expect(out).toContain('주의: 가람[묶음 0] = 융합(재료에 마루[묶음 1])');
+    expect(out).toContain('주의: 가람[묶음 0] = 융합(재료에 마루[묶음 1]) → 묶음 1(level 1 팩 테마팩 고유 기프트)를 가리킬 수 있다 — 그 묶음이 힌트 때 아직 안 풀려 있을 수 있다 (puzzles:check 경고)');
     expect(out).toContain("주의: 나래[묶음 0] = '팩' 계열(재료와이)로 만든 융합");
     expect(out).toContain('참고: 마루[묶음 1] → 가람[묶음 0]의 융합 재료');
     // 융합 묶음과 팩 묶음의 순서를 바꾸면 팩 묶음이 먼저 풀린다
@@ -364,6 +364,7 @@ describe('boardReport', () => {
     const out2 = report(board(swapped));
     expect(out2).toContain('괜찮음: 가람[묶음 1] = 융합(재료에 마루[묶음 0])');
     expect(out2).not.toContain('주의: 가람[묶음 1] = 융합');
+    expect(out2).not.toContain('(puzzles:check 경고)');
     // 대신 가람(융합, level 1)이 팩 묶음(level 0)의 함정이라 함정 방향이 주의다
     expect(out2).toContain('주의: 가람 집 묶음 1(level 1) → 미끼 묶음 0(level 0 팩 테마팩 고유 기프트)');
   });
