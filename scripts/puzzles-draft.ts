@@ -14,7 +14,7 @@ import { join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { KEYWORD_KO } from '../src/game/labels.ts';
 import { normalizeKey } from '../src/keys.ts';
-import { matchesCondition, validatePuzzle } from '../src/puzzle/validate.ts';
+import { exactFourValues, hintBefore, hintFusions, matchesCondition, validatePuzzle } from '../src/puzzle/validate.ts';
 import type { Condition, Gift, GiftData, Keyword, Puzzle } from '../src/types.ts';
 import { descSlots, effectBoardLines, factionsReport, latestWikiPath, parseWikiVariants, slotsReport, tagsReport, type WikiIndex } from './puzzles-draft-effects.ts';
 
@@ -345,24 +345,23 @@ function countLines(ctx: Ctx): string[] {
     const name = field === 'tier' ? '티어' : field === 'keyword' ? '키워드' : '죄악';
     const shown = [...by].sort((a, b) => b[1].length - a[1].length).map(([v, s]) => `${field === 'keyword' ? kwKo(v as Keyword) : v} ${s.length}${s.length === 4 ? '★' : ''}`);
     out.push(`  ${name}: ${shown.join(' · ')}`);
-    for (const [v, set] of by) {
-      if (set.length !== 4) continue;
+    if (field === 'sin') {
+      for (const [v, set] of by) if (set.length === 4) out.push(`    경고(D-005, 실패 아님): 죄악 ${v} 4장 — ${set.map((x) => x.nameKo).join(', ')}`);
+      continue;
+    }
+    // 판정은 검증기와 같은 함수 (규칙 4, 경고 A — D-040)
+    for (const { value: v, set, group: gi, labelIsValue } of exactFourValues(ctx.board.cards, groups, field)) {
       const shownV = field === 'keyword' ? kwKo(v as Keyword) : v;
-      const gi = groups ? groups.findIndex((grp) => set.every((x) => grp.gifts.includes(x))) : -1;
       const names = set.map((x) => x.nameKo).join(', ');
-      if (field === 'sin') {
-        out.push(`    경고(D-005, 실패 아님): 죄악 ${shownV} 4장 — ${names}`);
-      } else if (!groups) {
+      if (!groups) {
         out.push(`    주의: ${name} ${shownV} 4장 — ${names}. 이 넷이 한 묶음이 아니면 규칙 4 실패, 한 묶음이면 그 값만으로 묶음이 갈린다`);
       } else if (gi < 0) {
         out.push(`    실패(규칙 4): ${name} ${shownV} 4장이 다른 정답이 된다 — ${names}`);
       } else {
-        const strict = groups[gi]!.strict;
-        const expected = (field === 'keyword' && strict.keyword === v) || (field === 'tier' && strict.tier === v);
         out.push(
-          expected
+          labelIsValue
             ? `    괜찮음: ${name} ${shownV} 4장 = 묶음 ${gi}(${groups[gi]!.label}), 라벨 기준과 같다`
-            : `    주의: ${name} ${shownV} 4장 = 묶음 ${gi}(${groups[gi]!.label}). 검증기는 통과하지만 ${name}만으로 이 묶음이 갈린다. 다른 묶음에 같은 ${name}를 한 장 넣거나 이 묶음의 한 장을 바꾼다`,
+            : `    주의: ${name} ${shownV} 4장 = 묶음 ${gi}(${groups[gi]!.label}). 검증기는 통과하지만 ${name}만으로 이 묶음이 갈린다 (puzzles:check 경고). 다른 묶음에 같은 ${name}를 한 장 넣거나 이 묶음의 한 장을 바꾼다`,
         );
       }
     }
@@ -586,9 +585,6 @@ function bokgakLines(ctx: Ctx): string[] {
   return out;
 }
 
-/** 묶음 j보다 i가 먼저 힌트로 나오는가. level이 같으면 배열 순서 (D-017) */
-const hintBefore = (groups: BoardGroup[], i: number, j: number): boolean => groups[i]!.level < groups[j]!.level || (groups[i]!.level === groups[j]!.level && i < j);
-
 /** 두 이름이 공유하는 가장 긴 부분 문자열 (공백 빼고 2자 이상). 없으면 '' */
 export function sharedNamePart(a: string, b: string): string {
   const x = a.replace(/\s+/g, '');
@@ -606,6 +602,7 @@ export function sharedNamePart(a: string, b: string): string {
 function hintLines(ctx: Ctx): string[] {
   const groups = ctx.board.groups!;
   const out = ['== 6. 힌트 두 장 (각 묶음의 처음 두 장, D-014·D-022) =='];
+  const fusions = hintFusions(groups);
   let warn = 0;
   let check = 0;
   const push = (line: string, risky: boolean): void => {
@@ -630,9 +627,11 @@ function hintLines(ctx: Ctx): string[] {
         for (const a of groupAttrs(other, ctx.byId).filter((x) => x.visible)) {
           if (a.test(c)) push(`${me} → ${there}의 '${a.text}'에도 맞는다${why}`, higher);
         }
+        // (c) 융합 결과 쪽: 다른 묶음 카드를 재료로 만든 융합 (세트 5 리뷰). 검증기 경고 B와 같은 함수 (D-040)
+        for (const f of fusions.filter((f) => f.card === c && f.materialGroup === oj)) {
+          push(`${me} = 융합(재료에 ${f.material.nameKo}[묶음 ${oj}]) → ${there}를 가리킬 수 있다${why}${f.materialLater ? ' (puzzles:check 경고)' : ''}`, f.materialLater);
+        }
         for (const x of other.gifts) {
-          // (c) 융합 결과 쪽: 다른 묶음 카드를 재료로 만든 융합 (세트 5 리뷰)
-          if ((c.fusionOf ?? []).includes(x.id)) push(`${me} = 융합(재료에 ${x.nameKo}[묶음 ${oj}]) → ${there}를 가리킬 수 있다${why}`, higher);
           // 재료 쪽: 다른 묶음 카드의 재료. 융합 결과처럼 보이지는 않아 참고만 (세트 4 LCB 판단)
           if ((x.fusionOf ?? []).includes(c.id)) out.push(`  참고: ${me} → ${x.nameKo}[묶음 ${oj}]의 융합 재료. 재료 카드는 융합 결과처럼 보이지 않아 보통 괜찮다`);
           // (e) 이름 겹침 (T8 세트 5: 자율 작동식 관절과 의체관절 서보모터)
